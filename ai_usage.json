@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7360,
+  "total_calls": 7363,
   "tiers": {
     "groq": 6056,
-    "gemini": 1304
+    "gemini": 1307
   },
   "log": [
-    {
-      "timestamp": "2026-11-16T05:30:04.500534+00:00",
-      "tier": "gemini",
-      "article": "Hamas condemns deadly Israeli attack on civilian checkpoint"
-    },
-    {
-      "timestamp": "2026-11-16T05:30:31.279418+00:00",
-      "tier": "gemini",
-      "article": "Fresh Saudi air raids across Yemen kill 2, wound 8"
-    },
-    {
-      "timestamp": "2026-11-16T15:12:14.181051+00:00",
-      "tier": "gemini",
-      "article": "Europe\u2019s stance on Ukraine, Kiev\u2019s strike on Crimean Bridge: Kremlin\u2019s comment"
-    },
     {
       "timestamp": "2026-11-16T15:12:39.329391+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-11-28T09:57:54.294707+00:00",
       "tier": "gemini",
       "article": "Two Iranian oil tankers recovered from US naval forces"
+    },
+    {
+      "timestamp": "2026-11-29T01:05:26.091953+00:00",
+      "tier": "gemini",
+      "article": "Video shows aftermath of deadly air strike at Myanmar wedding venue"
+    },
+    {
+      "timestamp": "2026-11-29T01:05:55.134244+00:00",
+      "tier": "gemini",
+      "article": "Four people, including two children, killed in Ukrainian strike on Makeyevka"
+    },
+    {
+      "timestamp": "2026-11-29T01:06:26.986062+00:00",
+      "tier": "gemini",
+      "article": "Netanyahu reportedly ready to let Eisenkot serve as PM first"
     }
   ]
 }
