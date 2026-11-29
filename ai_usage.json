@@ -2,22 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7363,
+  "total_calls": 7365,
   "tiers": {
     "groq": 6056,
-    "gemini": 1307
+    "gemini": 1309
   },
   "log": [
-    {
-      "timestamp": "2026-11-16T15:12:39.329391+00:00",
-      "tier": "gemini",
-      "article": "Yemeni army liberates entire western coast as Saudi-backed forces redeploy to &#039;defend&#039; Aden"
-    },
-    {
-      "timestamp": "2026-11-16T15:13:04.802468+00:00",
-      "tier": "gemini",
-      "article": "Israeli Aggression Continues: Drone Strikes Hit Nabatieh Town, Warplanes Target Baalbek, Two Abducted in Shebaa - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-11-16T15:13:35.627982+00:00",
       "tier": "gemini",
@@ -507,6 +497,16 @@
       "timestamp": "2026-11-29T01:06:26.986062+00:00",
       "tier": "gemini",
       "article": "Netanyahu reportedly ready to let Eisenkot serve as PM first"
+    },
+    {
+      "timestamp": "2026-11-29T09:59:55.632822+00:00",
+      "tier": "gemini",
+      "article": "Yemen\u2019s Health Ministry reports one civilian martyred, three others injured, including a woman in a Saudi airstrike targeting the Bani Al-Harith district of the capital, Sanaa - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-11-29T10:00:55.493916+00:00",
+      "tier": "gemini",
+      "article": "Ukraine prepares to &#039;completely destroy&#039; Crimea bridge, employs Israeli technology: Report"
     }
   ]
 }
