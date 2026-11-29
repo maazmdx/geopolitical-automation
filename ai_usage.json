@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7365,
+  "total_calls": 7369,
   "tiers": {
     "groq": 6056,
-    "gemini": 1309
+    "gemini": 1313
   },
   "log": [
-    {
-      "timestamp": "2026-11-16T15:13:35.627982+00:00",
-      "tier": "gemini",
-      "article": "Will the \u201cFramework Agreement\u201d replace UN Resolution 1701?"
-    },
-    {
-      "timestamp": "2026-11-17T00:04:24.831855+00:00",
-      "tier": "gemini",
-      "article": "West can't take down Russia's hypersonic missiles as claimed \u2014 expert"
-    },
-    {
-      "timestamp": "2026-11-17T00:04:54.389528+00:00",
-      "tier": "gemini",
-      "article": "Yemeni Military Media: Footage Shows Strikes against Saudi-aligned Enemy Troop Concentrations on Al-Madaribah and Ras Al-Ara Fronts - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-17T00:05:27.858474+00:00",
-      "tier": "gemini",
-      "article": "Russia, UAE develop cooperation in air defense area \u2014 Russian Security Council"
-    },
     {
       "timestamp": "2026-11-17T00:05:55.649716+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-11-29T10:00:55.493916+00:00",
       "tier": "gemini",
       "article": "Ukraine prepares to &#039;completely destroy&#039; Crimea bridge, employs Israeli technology: Report"
+    },
+    {
+      "timestamp": "2026-11-29T18:39:45.415695+00:00",
+      "tier": "gemini",
+      "article": "Two injured, one missing after US drone strikes Iranian fishing boat"
+    },
+    {
+      "timestamp": "2026-11-29T18:40:17.340163+00:00",
+      "tier": "gemini",
+      "article": "IAEA cannot ask for inspections without condemning US attack"
+    },
+    {
+      "timestamp": "2026-11-29T18:40:50.081086+00:00",
+      "tier": "gemini",
+      "article": "Iran could use Starlink to attack US facilities in Middle East \u2014 WP"
+    },
+    {
+      "timestamp": "2026-11-29T18:41:18.033195+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports"
     }
   ]
 }
