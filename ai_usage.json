@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7369,
+  "total_calls": 7372,
   "tiers": {
     "groq": 6056,
-    "gemini": 1313
+    "gemini": 1316
   },
   "log": [
-    {
-      "timestamp": "2026-11-17T00:05:55.649716+00:00",
-      "tier": "gemini",
-      "article": "Houthis gain ground near vital Red Sea shipping chokepoint"
-    },
-    {
-      "timestamp": "2026-11-17T10:22:39.565184+00:00",
-      "tier": "gemini",
-      "article": "1 killed, 10 injured in Israeli settler attacks on Ariha"
-    },
-    {
-      "timestamp": "2026-11-17T10:23:04.442406+00:00",
-      "tier": "gemini",
-      "article": "Saudi warplanes launch a series of airstrikes targeting several areas across Yemen\u2019s Sanaa and Saada: Yemeni media - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-11-17T10:23:29.340868+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-11-29T18:41:18.033195+00:00",
       "tier": "gemini",
       "article": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports"
+    },
+    {
+      "timestamp": "2026-11-30T01:51:23.246002+00:00",
+      "tier": "gemini",
+      "article": "Yemen\u2019s Ansarallah has turned Saudi Arabia highly vulnerable"
+    },
+    {
+      "timestamp": "2026-11-30T01:51:50.618143+00:00",
+      "tier": "gemini",
+      "article": "Yemeni army issues evacuation order for \u2018all Saudi ports\u2019"
+    },
+    {
+      "timestamp": "2026-11-30T01:52:20.658674+00:00",
+      "tier": "gemini",
+      "article": "US drone hits a fishing boat near Iran\u2019s Sirik Island: Army"
     }
   ]
 }
