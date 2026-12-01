@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7380,
+  "total_calls": 7384,
   "tiers": {
     "groq": 6056,
-    "gemini": 1324
+    "gemini": 1328
   },
   "log": [
-    {
-      "timestamp": "2026-11-18T12:47:00.068548+00:00",
-      "tier": "gemini",
-      "article": "US strikes missile launch site on Iran\u2019s Qeshm Island \u2014 Axios correspondent"
-    },
-    {
-      "timestamp": "2026-11-18T12:47:28.757999+00:00",
-      "tier": "gemini",
-      "article": "Ukraine mourns mother, athlete and drone operator killed in Russian strike"
-    },
-    {
-      "timestamp": "2026-11-18T12:47:51.242675+00:00",
-      "tier": "gemini",
-      "article": "Two killed in Israeli drone strikes across Gaza"
-    },
-    {
-      "timestamp": "2026-11-18T12:48:18.622031+00:00",
-      "tier": "gemini",
-      "article": "How the EU\u2019s \u2018authoritarian network\u2019 sanctioned RT\u2019s Chay Bowes (VIDEO)"
-    },
     {
       "timestamp": "2026-11-18T21:45:21.523601+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-01T01:27:11.654457+00:00",
       "tier": "gemini",
       "article": "Ukrainian kamikaze drone crashes and explodes in T\u00fcrkiye"
+    },
+    {
+      "timestamp": "2026-12-01T18:51:56.097115+00:00",
+      "tier": "gemini",
+      "article": "60 Riyadh-backed militiamen killed, 150 injured across Saudi border: report"
+    },
+    {
+      "timestamp": "2026-12-01T18:52:29.626367+00:00",
+      "tier": "gemini",
+      "article": "UN finds evidence of Israeli war crimes in Lebanon carried out since March"
+    },
+    {
+      "timestamp": "2026-12-01T18:53:06.705774+00:00",
+      "tier": "gemini",
+      "article": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test"
+    },
+    {
+      "timestamp": "2026-12-01T18:53:34.688984+00:00",
+      "tier": "gemini",
+      "article": "IRGC Navy says it maintains full intelligence and operational control over Strait of Hormuz"
     }
   ]
 }
