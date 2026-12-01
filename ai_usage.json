@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7376,
+  "total_calls": 7380,
   "tiers": {
     "groq": 6056,
-    "gemini": 1320
+    "gemini": 1324
   },
   "log": [
-    {
-      "timestamp": "2026-11-17T20:39:09.676230+00:00",
-      "tier": "gemini",
-      "article": "US Army takes \u2018urgent\u2019 action to build concrete bunkers across the Middle East"
-    },
-    {
-      "timestamp": "2026-11-18T03:24:47.730841+00:00",
-      "tier": "gemini",
-      "article": "Ecuadorian fishermen sue Trump administration over drone strike"
-    },
-    {
-      "timestamp": "2026-11-18T03:25:16.831327+00:00",
-      "tier": "gemini",
-      "article": "Six Palestinians killed in Israeli attacks on Gaza over past day \u2014 Health Ministry"
-    },
-    {
-      "timestamp": "2026-11-18T03:25:48.959762+00:00",
-      "tier": "gemini",
-      "article": "\u2018Sword above law\u2019 hints Hitler, ISIL in rejecting intl. law"
-    },
     {
       "timestamp": "2026-11-18T12:47:00.068548+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-11-30T11:17:32.197741+00:00",
       "tier": "gemini",
       "article": "Russia formed trend to use AI, robotization in tanks productions"
+    },
+    {
+      "timestamp": "2026-12-01T01:25:48.164212+00:00",
+      "tier": "gemini",
+      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-01T01:26:15.585542+00:00",
+      "tier": "gemini",
+      "article": "\u2018Not an accident\u2019: Russian missiles hit Poland as Ukraine\u2019s allies wrap first major postwar force drill"
+    },
+    {
+      "timestamp": "2026-12-01T01:26:42.773565+00:00",
+      "tier": "gemini",
+      "article": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes"
+    },
+    {
+      "timestamp": "2026-12-01T01:27:11.654457+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian kamikaze drone crashes and explodes in T\u00fcrkiye"
     }
   ]
 }
