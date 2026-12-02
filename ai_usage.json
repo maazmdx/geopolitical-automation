@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7384,
+  "total_calls": 7388,
   "tiers": {
     "groq": 6056,
-    "gemini": 1328
+    "gemini": 1332
   },
   "log": [
-    {
-      "timestamp": "2026-11-18T21:45:21.523601+00:00",
-      "tier": "gemini",
-      "article": "Four killed as Russian strikes hit Ukraine\u2019s Odesa"
-    },
-    {
-      "timestamp": "2026-11-18T21:45:52.485041+00:00",
-      "tier": "gemini",
-      "article": "Kuwait says it repelled first Iranian attack in two months after US strikes island"
-    },
-    {
-      "timestamp": "2026-11-18T21:46:14.614608+00:00",
-      "tier": "gemini",
-      "article": "Houthis claim cruise missile strike on airport and financial center in Riyadh"
-    },
-    {
-      "timestamp": "2026-11-19T02:59:24.029220+00:00",
-      "tier": "gemini",
-      "article": "Seven killed, four wounded in Ukrainian attacks on LPR over past 24 hours \u2014 LPR head"
-    },
     {
       "timestamp": "2026-11-19T02:59:54.293310+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-01T18:53:34.688984+00:00",
       "tier": "gemini",
       "article": "IRGC Navy says it maintains full intelligence and operational control over Strait of Hormuz"
+    },
+    {
+      "timestamp": "2026-12-02T15:59:30.705966+00:00",
+      "tier": "gemini",
+      "article": "At least six killed in Russian strike on Ukraine\u2019s Kharkiv"
+    },
+    {
+      "timestamp": "2026-12-02T15:59:50.002206+00:00",
+      "tier": "gemini",
+      "article": "Iran will destroy regional infrastructure if its energy facilities attacked: Top commander"
+    },
+    {
+      "timestamp": "2026-12-02T16:00:07.431865+00:00",
+      "tier": "gemini",
+      "article": "Burned churches, broken homes, and a West Bank pushed toward the edge"
+    },
+    {
+      "timestamp": "2026-12-02T16:00:27.997890+00:00",
+      "tier": "gemini",
+      "article": "NATO's new Arctic force drills with Finnish troops for first time"
     }
   ]
 }
