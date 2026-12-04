@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7392,
+  "total_calls": 7395,
   "tiers": {
     "groq": 6056,
-    "gemini": 1336
+    "gemini": 1339
   },
   "log": [
-    {
-      "timestamp": "2026-11-19T12:42:59.746329+00:00",
-      "tier": "gemini",
-      "article": "Before Shenzhen, Trump\u2019s bargaining power is at its lowest point in years"
-    },
-    {
-      "timestamp": "2026-11-19T22:01:03.986550+00:00",
-      "tier": "gemini",
-      "article": "Congresswoman calls for end to Iran war funding"
-    },
-    {
-      "timestamp": "2026-11-19T22:01:34.593639+00:00",
-      "tier": "gemini",
-      "article": "MBDA and German startup Atmos team up to study space-based strike weapons"
-    },
     {
       "timestamp": "2026-11-19T22:01:57.673395+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-03T18:03:17.151643+00:00",
       "tier": "gemini",
       "article": "Why are full-time employed Americans turning to food banks?"
+    },
+    {
+      "timestamp": "2026-12-04T09:36:34.527001+00:00",
+      "tier": "gemini",
+      "article": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+    },
+    {
+      "timestamp": "2026-12-04T09:36:52.727356+00:00",
+      "tier": "gemini",
+      "article": "Four civilians killed, eight injured in Ukrainian overnight attack on Kherson Region"
+    },
+    {
+      "timestamp": "2026-12-04T09:37:16.635039+00:00",
+      "tier": "gemini",
+      "article": "IRGC Navy: Tanker suffers explosion after hitting sea mine in Strait of Hormuz"
     }
   ]
 }
