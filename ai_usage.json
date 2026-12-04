@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7395,
+  "total_calls": 7399,
   "tiers": {
     "groq": 6056,
-    "gemini": 1339
+    "gemini": 1343
   },
   "log": [
-    {
-      "timestamp": "2026-11-19T22:01:57.673395+00:00",
-      "tier": "gemini",
-      "article": "Houthis claim strikes on four sites in Saudi Arabia, warn investors"
-    },
-    {
-      "timestamp": "2026-11-19T22:02:35.669002+00:00",
-      "tier": "gemini",
-      "article": "Putin, Trump, Xi conclude historic three-way talks at APEC summit: AS IT HAPPENED"
-    },
-    {
-      "timestamp": "2026-11-20T03:02:31.244254+00:00",
-      "tier": "gemini",
-      "article": "Al-Manar Correspondent: Israeli Airstrikes Target Al-Shaara Area in Eastern Lebanon Mountain Range - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-20T03:03:06.937060+00:00",
-      "tier": "gemini",
-      "article": "ICE agents pepper-spray pregnant US citizen during California protest"
-    },
     {
       "timestamp": "2026-11-20T12:37:16.602806+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-04T09:37:16.635039+00:00",
       "tier": "gemini",
       "article": "IRGC Navy: Tanker suffers explosion after hitting sea mine in Strait of Hormuz"
+    },
+    {
+      "timestamp": "2026-12-04T18:49:43.134476+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian strikes on LPR leave one civilian killed, three injured \u2014 LPR head"
+    },
+    {
+      "timestamp": "2026-12-04T18:50:04.465464+00:00",
+      "tier": "gemini",
+      "article": "Syrian navy chief killed in reported Ansarallah strike at Saudi base"
+    },
+    {
+      "timestamp": "2026-12-04T18:50:33.413603+00:00",
+      "tier": "gemini",
+      "article": "Death toll from protests in Indonesia rises to 62 \u2014 agency"
+    },
+    {
+      "timestamp": "2026-12-04T18:50:54.375394+00:00",
+      "tier": "gemini",
+      "article": "US general outlines Gaza peacekeeping deployment of 500 troops"
     }
   ]
 }
