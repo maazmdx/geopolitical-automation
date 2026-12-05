@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7399,
+  "total_calls": 7403,
   "tiers": {
     "groq": 6056,
-    "gemini": 1343
+    "gemini": 1347
   },
   "log": [
-    {
-      "timestamp": "2026-11-20T12:37:16.602806+00:00",
-      "tier": "gemini",
-      "article": "Ansarullah condemns Saudi airstrike on boat off Yemen coast that killed 19 civilians"
-    },
-    {
-      "timestamp": "2026-11-20T12:37:49.277943+00:00",
-      "tier": "gemini",
-      "article": "\"List of Iranian Child Victims of Terrorism\" to be unveiled"
-    },
-    {
-      "timestamp": "2026-11-20T21:43:39.338917+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian attacks kills two civilians, injure five others in LPR in past day"
-    },
-    {
-      "timestamp": "2026-11-21T03:01:49.713836+00:00",
-      "tier": "gemini",
-      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-11-21T03:02:22.355953+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-04T18:50:54.375394+00:00",
       "tier": "gemini",
       "article": "US general outlines Gaza peacekeeping deployment of 500 troops"
+    },
+    {
+      "timestamp": "2026-12-05T02:20:35.694451+00:00",
+      "tier": "gemini",
+      "article": "Iran exposes limits of US air defenses, drives West Asia &#039;missile race&#039;: Report"
+    },
+    {
+      "timestamp": "2026-12-05T02:20:55.902269+00:00",
+      "tier": "gemini",
+      "article": "Arab coalition takes down Houthi ballistic missile flying toward Riyadh"
+    },
+    {
+      "timestamp": "2026-12-05T02:21:16.562274+00:00",
+      "tier": "gemini",
+      "article": "Baqaei to Europe: Where were you when Iran was targeted by US and Israel?"
+    },
+    {
+      "timestamp": "2026-12-05T02:21:41.653681+00:00",
+      "tier": "gemini",
+      "article": "Saudis seek to end support for Aden-based regime"
     }
   ]
 }
