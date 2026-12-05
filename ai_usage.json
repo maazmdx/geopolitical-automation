@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7403,
+  "total_calls": 7407,
   "tiers": {
     "groq": 6056,
-    "gemini": 1347
+    "gemini": 1351
   },
   "log": [
-    {
-      "timestamp": "2026-11-21T03:02:22.355953+00:00",
-      "tier": "gemini",
-      "article": "IRGC warns US military bases in Europe\u00a0"
-    },
-    {
-      "timestamp": "2026-11-21T12:16:41.774258+00:00",
-      "tier": "gemini",
-      "article": "Russian troops strike gathering of Ukrainian army commanders \u2014 top brass"
-    },
-    {
-      "timestamp": "2026-11-21T12:17:04.281149+00:00",
-      "tier": "gemini",
-      "article": "Iran\u2019s Kanoon urges UNICEF to pursue justice for war-hit children"
-    },
-    {
-      "timestamp": "2026-11-21T12:17:30.885067+00:00",
-      "tier": "gemini",
-      "article": "Houthis say they attacked power plant, port in Saudi Arabia"
-    },
     {
       "timestamp": "2026-11-21T20:25:16.788282+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-05T02:21:41.653681+00:00",
       "tier": "gemini",
       "article": "Saudis seek to end support for Aden-based regime"
+    },
+    {
+      "timestamp": "2026-12-05T13:03:48.686660+00:00",
+      "tier": "gemini",
+      "article": "Houthis launch missile strike on Saudi port of Farasan"
+    },
+    {
+      "timestamp": "2026-12-05T13:04:08.263668+00:00",
+      "tier": "gemini",
+      "article": "US F-16s shoots down one of their own in Hormuz Strait: spox"
+    },
+    {
+      "timestamp": "2026-12-05T13:04:27.507065+00:00",
+      "tier": "gemini",
+      "article": "At least 31 Ukrainian drones downed over Kursk Region, six injured in attacks \u2014 governor"
+    },
+    {
+      "timestamp": "2026-12-05T13:04:48.488153+00:00",
+      "tier": "gemini",
+      "article": "Tehran ECO summit to strenghten regional cooperation"
     }
   ]
 }
