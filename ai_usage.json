@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7407,
+  "total_calls": 7411,
   "tiers": {
     "groq": 6056,
-    "gemini": 1351
+    "gemini": 1355
   },
   "log": [
-    {
-      "timestamp": "2026-11-21T20:25:16.788282+00:00",
-      "tier": "gemini",
-      "article": "Israeli strike on vehicle distributing food aid in Gaza kills three"
-    },
-    {
-      "timestamp": "2026-11-21T20:25:40.696997+00:00",
-      "tier": "gemini",
-      "article": "Russian strike kills two, wounds 60, in Zelenskyy\u2019s hometown"
-    },
-    {
-      "timestamp": "2026-11-22T01:58:21.855280+00:00",
-      "tier": "gemini",
-      "article": "UK shamelessly admits to offensive cyber strikes on Iran, three other nations"
-    },
-    {
-      "timestamp": "2026-11-22T01:58:45.956006+00:00",
-      "tier": "gemini",
-      "article": "Saudi airstrikes kill 41 Yemeni civilians, including 11 children, over 24 hours"
-    },
     {
       "timestamp": "2026-11-22T01:59:09.115935+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-05T13:04:48.488153+00:00",
       "tier": "gemini",
       "article": "Tehran ECO summit to strenghten regional cooperation"
+    },
+    {
+      "timestamp": "2026-12-05T21:47:33.230831+00:00",
+      "tier": "gemini",
+      "article": "Fort Hood shooter Nidal Hasan executed by firing squad"
+    },
+    {
+      "timestamp": "2026-12-05T21:47:52.455764+00:00",
+      "tier": "gemini",
+      "article": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution"
+    },
+    {
+      "timestamp": "2026-12-05T21:48:10.124529+00:00",
+      "tier": "gemini",
+      "article": "IRGC unveils upgraded Paveh cruise missile with swarm-attack capability"
+    },
+    {
+      "timestamp": "2026-12-05T21:48:29.699252+00:00",
+      "tier": "gemini",
+      "article": "US F-16 goes down near Iran, pilot rescued by drone boat"
     }
   ]
 }
