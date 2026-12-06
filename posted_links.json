@@ -1,4 +1,39 @@
 {
+  "8060ccd6c6d1300d53e1273c025f46fdf34040d328713f1323324fd108c9b03e": {
+    "url": "BellumActaNews/179078",
+    "title": "Hezbollah Supporters Gather in Western Bekaa Town of Sohmor Amid Regional Tensions",
+    "published": "2026-12-06T03:10:38.938384+00:00"
+  },
+  "979a89179cb79a38be8e4d39bfab1ca1c503bed88723b930c8051626f2c6ae33": {
+    "url": "BellumActaNews/179080",
+    "title": "Comprehensive Global Intelligence and Verified Conflict Reporting Updates",
+    "published": "2026-12-06T03:09:17.186210+00:00"
+  },
+  "b22b6c0de9040d7b7d07ca94ef9ef262c0ff6564c42a11bf9b09f4366f24e34e": {
+    "url": "warmonitors/46895",
+    "title": "Israeli Reports Claim Iranian Surface-to-Air Missile Downs US F-16 Over Strait of Hormuz",
+    "published": "2026-12-06T03:08:26.052226+00:00"
+  },
+  "83540aa21f8e78d2bcf43e3858b9e16b2c80f5a03f361efee412e3b6b01bc0c7": {
+    "url": "QudsNen/247521",
+    "title": "Israeli Military Deploys Drones to Drop Consumer Goods and Recruitment Leaflets Across Gaza",
+    "published": "2026-12-06T03:04:58.085874+00:00"
+  },
+  "185bf039f4fa259a9b4824559f4d49be26671ea6047a03ddcc33fadbea205b61": {
+    "url": "thecradlemedia/72011",
+    "title": "Yemeni Armed Forces Warn of Retaliatory Strikes Against Riyadh Infrastructure Amid Escalating Tensions with Saudi Arabia",
+    "published": "2026-12-06T03:04:13.792203+00:00"
+  },
+  "e1abca657de8fb5b539e4e52990ef0547e810fef0a30f548ca47f3192d1d991b": {
+    "url": "thecradlemedia/72013",
+    "title": "Bahrain Blocks UN Report Detailing UAE Involvement in Sudan Conflict Amid Security Council Leadership Bid",
+    "published": "2026-12-06T03:04:11.532435+00:00"
+  },
+  "ca1e11378644e25b8f8b83e1bd0d415a62b13a03981672de3944473cf361398b": {
+    "url": "https://tass.com/defense/2230227",
+    "title": "Kiev uses UK\u2019s Skynet satellites to strike Novorossiya and Crimea \u2014 expert",
+    "published": "2026-12-06T00:39:22+00:00"
+  },
   "5a7a68ef280a889991c2645a37718d59099e176a2f6048f94802a883da49aa00": {
     "url": "Middle_East_Spectator/38487",
     "title": "Hezbollah Supporter Deflects Protest Interview with Holiday Greeting in Lebanon",
@@ -74,6 +109,11 @@
     "title": "Saudi-Led Coalition Intercepts Attack on Farasan Island Power Station",
     "published": "2026-12-05T13:04:54.556443+00:00"
   },
+  "9d239e339691198d0941b50fdffcb02d9541f5f4f45ad33f4e9c8ffc8b3deb13": {
+    "url": "https://tass.com/defense/2230093",
+    "title": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
+    "published": "2026-12-05T12:06:45+00:00"
+  },
   "67f0923a58d54a54c11af1cd363d1d46b698c35414b1ae2f96afbee5a20539a0": {
     "url": "https://tass.com/world/2230077",
     "title": "Houthis launch missile strike on Saudi port of Farasan",
@@ -88,6 +128,16 @@
     "url": "https://en.mehrnews.com/news/249899/US-F-16s-shoots-down-one-of-their-own-spox",
     "title": "US F-16s shoots down one of their own in Hormuz Strait: spox",
     "published": "2026-12-05T07:42:15+00:00"
+  },
+  "81be682cd9d4f2fbfc53ffcc041680a001bd95d28ecc5bc9384c39339e61f4d3": {
+    "url": "https://tass.com/defense/2230063",
+    "title": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel \u2014 top brass",
+    "published": "2026-12-05T07:41:46+00:00"
+  },
+  "6b5d8c72371b5647f4a7ca23d3e54231c856b98ea45cd639767de3a7c55e7d1c": {
+    "url": "https://tass.com/emergencies/2230039",
+    "title": "US reports successful rescue of crashed fighter jet\u2019s pilot",
+    "published": "2026-12-05T04:32:33+00:00"
   },
   "6603d70dab96381c155470f45261277a6b6151e1caec5c4b601b58181191f532": {
     "url": "DDGeopolitics/200401",
@@ -698,55 +748,5 @@
     "url": "https://tass.com/emergencies/2226383",
     "title": "Four people, including two children, killed in Ukrainian strike on Makeyevka",
     "published": "2026-11-28T10:55:55+00:00"
-  },
-  "bb5bd1d7a5523900a5f36d0e4a2d8ffbc9d89e6c7b29eb0f9700008247086a2a": {
-    "url": "presstv/216479",
-    "title": "\u25b6\ufe0f Ali Hamie says Iran has gained the upper hand in the US-imposed war, while Wa",
-    "published": "2026-11-28T10:02:56.080606+00:00"
-  },
-  "e95daa3e268d6776e6c47512f916b50e44360aa44de2134a9c864d6d7ae699d0": {
-    "url": "presstv/216492",
-    "title": "Afghan School Explosion: Multiple Casualties Reported in Kunar Province",
-    "published": "2026-11-28T10:01:06.748606+00:00"
-  },
-  "e08e9d191f0fc2c1da1328de6af3bc71be71792e4ea40593f171f94ae151a5db": {
-    "url": "presstv/216494",
-    "title": "Iran Explores Expanded Retaliatory Capabilities Beyond National Borders",
-    "published": "2026-11-28T10:00:42.244976+00:00"
-  },
-  "4af5f89167a43eba64eb8b98c2b0380690b9ef24d3d7f2e484b63a8f12361d88": {
-    "url": "thecradlemedia/71664",
-    "title": "Israeli Artillery Strikes Hit Multiple Southern Lebanon Towns",
-    "published": "2026-11-28T09:58:39.613478+00:00"
-  },
-  "6a85996e979e831cd1449c260b0b26db120422ec13cdafa790624921b7817e51": {
-    "url": "thecradlemedia/71674",
-    "title": "Iran Accuses US, Israel of Targeting Isfahan's Cultural Heritage and Defense Infrastructure",
-    "published": "2026-11-28T09:58:19.174633+00:00"
-  },
-  "38e97d9bf722bbdf7b5834916e58ddad700296d85f41cebc9480361e6b40cbe5": {
-    "url": "thecradlemedia/71675",
-    "title": "Former Iranian Envoy Accuses Gulf States Over US-Israeli Military Access",
-    "published": "2026-11-28T09:58:09.398434+00:00"
-  },
-  "b4f3bca5dd7231b1b84f8fd8a0c7f698d8cd95af005ab71bb7549c74e9c3cc84": {
-    "url": "https://english.almanar.com.lb/article/156272/",
-    "title": "Saudi-Led Strikes Hit Sanaa, Taiz, Lahj, Al-Bayda and Saada; 18 Wounded, Including Woman and Two Girls - Al-Manar TV Lebanon",
-    "published": "2026-11-28T08:54:22+00:00"
-  },
-  "af3699c1356bac2f207ff4feb684c2a30f3f558228d4d9b4eb03ce0e14363e3b": {
-    "url": "https://rt-english.com/news/649443-netanyahu-power-sharing-offer-eisenkot/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Netanyahu reportedly ready to let Eisenkot serve as PM first",
-    "published": "2026-11-28T02:40:10+00:00"
-  },
-  "51843dbd24c4c3b4b69efde0f9b150bf094637aa49cc8630a23f158aeabd797c": {
-    "url": "militarywave/25799",
-    "title": "\ud83d\udd3d\u2018A blaster shot.\u2019 That is how eyewitnesses describe the blue-green flash in the",
-    "published": "2026-11-28T01:20:59.692557+00:00"
-  },
-  "c63403c210ab3784212258e9fbb4a9b83836af01a7d5236e2e32939919d8184b": {
-    "url": "militarywave/25808",
-    "title": "The Marines mark their holiday at a training ground. They practice shooting, han",
-    "published": "2026-11-28T01:20:33.935366+00:00"
   }
 }

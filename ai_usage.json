@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7411,
+  "total_calls": 7415,
   "tiers": {
     "groq": 6056,
-    "gemini": 1355
+    "gemini": 1359
   },
   "log": [
-    {
-      "timestamp": "2026-11-22T01:59:09.115935+00:00",
-      "tier": "gemini",
-      "article": "Deadly attack in Kyiv as Russia launches barrage against Ukraine"
-    },
-    {
-      "timestamp": "2026-11-22T09:39:11.238872+00:00",
-      "tier": "gemini",
-      "article": "IRGC Strikes US Patriot Radar Systems at Two Bahrain Bases in Retaliatory Operation - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-22T09:39:43.377541+00:00",
-      "tier": "gemini",
-      "article": "In photos: Tehran hosts protest performance condemning Minab school attack"
-    },
-    {
-      "timestamp": "2026-11-22T09:40:08.289089+00:00",
-      "tier": "gemini",
-      "article": "Iran attacks US Patriot radars at Bahrain bases"
-    },
     {
       "timestamp": "2026-11-22T09:40:33.913217+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-05T21:48:29.699252+00:00",
       "tier": "gemini",
       "article": "US F-16 goes down near Iran, pilot rescued by drone boat"
+    },
+    {
+      "timestamp": "2026-12-06T03:03:07.610384+00:00",
+      "tier": "gemini",
+      "article": "Kiev uses UK\u2019s Skynet satellites to strike Novorossiya and Crimea \u2014 expert"
+    },
+    {
+      "timestamp": "2026-12-06T03:03:27.128843+00:00",
+      "tier": "gemini",
+      "article": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day"
+    },
+    {
+      "timestamp": "2026-12-06T03:03:46.737434+00:00",
+      "tier": "gemini",
+      "article": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel \u2014 top brass"
+    },
+    {
+      "timestamp": "2026-12-06T03:04:05.643457+00:00",
+      "tier": "gemini",
+      "article": "US reports successful rescue of crashed fighter jet\u2019s pilot"
     }
   ]
 }
