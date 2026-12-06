@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7415,
+  "total_calls": 7419,
   "tiers": {
     "groq": 6056,
-    "gemini": 1359
+    "gemini": 1363
   },
   "log": [
-    {
-      "timestamp": "2026-11-22T09:40:33.913217+00:00",
-      "tier": "gemini",
-      "article": "Iran controls field, determines battle course: Gen. Mousavi"
-    },
-    {
-      "timestamp": "2026-11-22T17:41:34.837679+00:00",
-      "tier": "gemini",
-      "article": "Saudi Arabia intercepts drone, missile as Houthis report attack on Sanaa"
-    },
-    {
-      "timestamp": "2026-11-22T17:42:06.775932+00:00",
-      "tier": "gemini",
-      "article": "Armenian delegation visits war-damaged sections of UNESCO-listed Golestan Palace"
-    },
-    {
-      "timestamp": "2026-11-22T17:42:35.129635+00:00",
-      "tier": "gemini",
-      "article": "Iran unveils dual-missile launcher, new \u2018missile city\u2019: What to know"
-    },
     {
       "timestamp": "2026-11-22T23:24:42.535636+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-06T03:04:05.643457+00:00",
       "tier": "gemini",
       "article": "US reports successful rescue of crashed fighter jet\u2019s pilot"
+    },
+    {
+      "timestamp": "2026-12-06T12:59:59.467316+00:00",
+      "tier": "gemini",
+      "article": "Hamas military chief killed in overnight Gaza strike"
+    },
+    {
+      "timestamp": "2026-12-06T13:00:16.583420+00:00",
+      "tier": "gemini",
+      "article": "Israeli army strikes Hamas military chief Nafez Sabih in Gaza \u2014 Netanyahu\u2019s office"
+    },
+    {
+      "timestamp": "2026-12-06T13:00:35.878836+00:00",
+      "tier": "gemini",
+      "article": "WHO warns violence in DRC making it \u2018nearly impossible\u2019 to contain Ebola"
+    },
+    {
+      "timestamp": "2026-12-06T13:00:53.062443+00:00",
+      "tier": "gemini",
+      "article": "Russia views US actions realistically, prioritizes people in Ukraine settlement \u2014 Lavrov"
     }
   ]
 }
