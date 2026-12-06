@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7419,
+  "total_calls": 7423,
   "tiers": {
     "groq": 6056,
-    "gemini": 1363
+    "gemini": 1367
   },
   "log": [
-    {
-      "timestamp": "2026-11-22T23:24:42.535636+00:00",
-      "tier": "gemini",
-      "article": "Iran says 623 children killed in US-Israeli assaults, warns of sanctions\u2019 toll on minors"
-    },
-    {
-      "timestamp": "2026-11-22T23:25:25.817378+00:00",
-      "tier": "gemini",
-      "article": "Iran calls US airspace violations \u2018a red line\u2019 after IRGC strikes on Bahrain"
-    },
-    {
-      "timestamp": "2026-11-22T23:25:56.025271+00:00",
-      "tier": "gemini",
-      "article": "623 children martyred in US-Israeli wars on Iran over past 18 months: official"
-    },
-    {
-      "timestamp": "2026-11-22T23:26:22.202995+00:00",
-      "tier": "gemini",
-      "article": "Crowds rally against \u2018licence to kill\u2019 law in France (VIDEOS)"
-    },
     {
       "timestamp": "2026-11-23T06:30:20.231135+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-06T13:00:53.062443+00:00",
       "tier": "gemini",
       "article": "Russia views US actions realistically, prioritizes people in Ukraine settlement \u2014 Lavrov"
+    },
+    {
+      "timestamp": "2026-12-06T21:40:26.638525+00:00",
+      "tier": "gemini",
+      "article": "Gazans Bid Farewell to Al-Qassam Commander as Israeli Airstrike Targets Residential Building - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-06T21:40:47.388151+00:00",
+      "tier": "gemini",
+      "article": "Houthi drone strikes iconic Riyadh tower"
+    },
+    {
+      "timestamp": "2026-12-06T21:41:04.362228+00:00",
+      "tier": "gemini",
+      "article": "Houthis claim responsibility for attack on Riyadh\u2019s Al Faisaliah Tower"
+    },
+    {
+      "timestamp": "2026-12-06T21:41:23.897024+00:00",
+      "tier": "gemini",
+      "article": "CIA head says US needs no peace deal with Iran"
     }
   ]
 }
