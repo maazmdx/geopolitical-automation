@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7427,
+  "total_calls": 7431,
   "tiers": {
     "groq": 6056,
-    "gemini": 1371
+    "gemini": 1375
   },
   "log": [
-    {
-      "timestamp": "2026-11-24T04:42:21.858588+00:00",
-      "tier": "gemini",
-      "article": "Drone attack on Colombia police base injures civilians, including infant"
-    },
-    {
-      "timestamp": "2026-11-24T04:42:51.437385+00:00",
-      "tier": "gemini",
-      "article": "Iran world\u2019s biggest victim of chemical weapons: Gharibabadi"
-    },
-    {
-      "timestamp": "2026-11-24T17:11:03.901412+00:00",
-      "tier": "gemini",
-      "article": "Tehran court opens hearing into Minab school bombing lawsuit against US"
-    },
-    {
-      "timestamp": "2026-11-24T17:11:29.899156+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian strikes on Russia in past week leave 65 civilians dead \u2014 diplomat"
-    },
     {
       "timestamp": "2026-11-24T17:11:56.393849+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-07T03:06:42.971727+00:00",
       "tier": "gemini",
       "article": "VIDEO: New LEGO-style animation on US F-16 fighter jet fate"
+    },
+    {
+      "timestamp": "2026-12-07T14:51:33.662226+00:00",
+      "tier": "gemini",
+      "article": "RT films Libya\u2019s naval buildup after deadly Ukrainian strikes"
+    },
+    {
+      "timestamp": "2026-12-07T14:51:56.723435+00:00",
+      "tier": "gemini",
+      "article": "IDF kills Hamas military chief in Gaza strike despite \u2018ceasefire\u2019"
+    },
+    {
+      "timestamp": "2026-12-07T14:52:15.198516+00:00",
+      "tier": "gemini",
+      "article": "Israeli air strike kills two Palestinians in central Gaza"
+    },
+    {
+      "timestamp": "2026-12-07T14:52:40.704015+00:00",
+      "tier": "gemini",
+      "article": "A cornered animal\u00a0"
     }
   ]
 }
