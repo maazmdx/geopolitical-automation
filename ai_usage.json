@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7431,
+  "total_calls": 7435,
   "tiers": {
     "groq": 6056,
-    "gemini": 1375
+    "gemini": 1379
   },
   "log": [
-    {
-      "timestamp": "2026-11-24T17:11:56.393849+00:00",
-      "tier": "gemini",
-      "article": "Ukraine\u2019s military strikes Russia\u2019s Belgorod Region over 1,700 times in week \u2014 envoy"
-    },
-    {
-      "timestamp": "2026-11-24T17:12:35.458950+00:00",
-      "tier": "gemini",
-      "article": "Europe\u2019s decline leaves Russia with an unexpected problem"
-    },
-    {
-      "timestamp": "2026-11-25T02:01:33.263994+00:00",
-      "tier": "gemini",
-      "article": "Pentagon delaying Patriot missile deliveries to Ukraine \u2013 FT"
-    },
-    {
-      "timestamp": "2026-11-25T02:01:59.996671+00:00",
-      "tier": "gemini",
-      "article": "Power infrastructure in four regions damaged by Ukrainian strikes in past week \u2014 diplomat"
-    },
     {
       "timestamp": "2026-11-25T11:10:15.406336+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-07T14:52:40.704015+00:00",
       "tier": "gemini",
       "article": "A cornered animal\u00a0"
+    },
+    {
+      "timestamp": "2026-12-08T04:52:50.274175+00:00",
+      "tier": "gemini",
+      "article": "UNICEF condemns deadly attack on Minab school"
+    },
+    {
+      "timestamp": "2026-12-08T04:53:10.101470+00:00",
+      "tier": "gemini",
+      "article": "Malaysia's First Littoral Combat Ship May Be Delivered Without Missiles"
+    },
+    {
+      "timestamp": "2026-12-08T04:53:29.340209+00:00",
+      "tier": "gemini",
+      "article": "UNICEF official condemns attacks on children during visit to Iran\u2019s Minab"
+    },
+    {
+      "timestamp": "2026-12-08T04:53:54.883360+00:00",
+      "tier": "gemini",
+      "article": "Iran president hails neighbors' ECO summit presence"
     }
   ]
 }
