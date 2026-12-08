@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7435,
+  "total_calls": 7438,
   "tiers": {
     "groq": 6056,
-    "gemini": 1379
+    "gemini": 1382
   },
   "log": [
-    {
-      "timestamp": "2026-11-25T11:10:15.406336+00:00",
-      "tier": "gemini",
-      "article": "Family of four killed in Israeli strike on their apartment"
-    },
-    {
-      "timestamp": "2026-11-25T11:10:50.353006+00:00",
-      "tier": "gemini",
-      "article": "Israeli air strike kills Hamas internal security chief in Gaza"
-    },
-    {
-      "timestamp": "2026-11-25T11:11:17.570427+00:00",
-      "tier": "gemini",
-      "article": "Fourth oil tanker explodes east of Hormuz Tues.: IRGC"
-    },
     {
       "timestamp": "2026-11-25T21:19:22.561145+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-08T04:53:54.883360+00:00",
       "tier": "gemini",
       "article": "Iran president hails neighbors' ECO summit presence"
+    },
+    {
+      "timestamp": "2026-12-08T17:52:26.797338+00:00",
+      "tier": "gemini",
+      "article": "Pakistan launches strikes on Afghanistan after deadly mine attack"
+    },
+    {
+      "timestamp": "2026-12-08T17:52:55.003723+00:00",
+      "tier": "gemini",
+      "article": "Nigeria Orders Military Offensive as Plateau Death Toll Rises to 98"
+    },
+    {
+      "timestamp": "2026-12-08T17:53:23.604395+00:00",
+      "tier": "gemini",
+      "article": "Army Chief: Any new war will bring attacks on enemy in region and beyond"
     }
   ]
 }
