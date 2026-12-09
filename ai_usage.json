@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7438,
+  "total_calls": 7442,
   "tiers": {
     "groq": 6056,
-    "gemini": 1382
+    "gemini": 1386
   },
   "log": [
-    {
-      "timestamp": "2026-11-25T21:19:22.561145+00:00",
-      "tier": "gemini",
-      "article": "Yemen strikes Ras Tanura refinery, Riyadh financial district in response to Saudi massacres"
-    },
-    {
-      "timestamp": "2026-11-25T21:19:46.565612+00:00",
-      "tier": "gemini",
-      "article": "Japan to deploy Type-25 hypersonic systems on island adjacent to Russia \u2014 TV"
-    },
-    {
-      "timestamp": "2026-11-25T21:20:13.652806+00:00",
-      "tier": "gemini",
-      "article": "Could renewed strikes on Hodeidah port worsen Yemen\u2019s humanitarian crisis?"
-    },
-    {
-      "timestamp": "2026-11-25T21:20:38.633076+00:00",
-      "tier": "gemini",
-      "article": "Polish opposition leader blasts European court over migrant ruling"
-    },
     {
       "timestamp": "2026-11-26T04:07:17.306429+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-08T17:53:23.604395+00:00",
       "tier": "gemini",
       "article": "Army Chief: Any new war will bring attacks on enemy in region and beyond"
+    },
+    {
+      "timestamp": "2026-12-09T03:26:40.096709+00:00",
+      "tier": "gemini",
+      "article": "Two dozen people injured in Saudi coalition strike on power substation in Sanaa"
+    },
+    {
+      "timestamp": "2026-12-09T03:27:00.067693+00:00",
+      "tier": "gemini",
+      "article": "Houthi missile attack on Riyadh\u2019s Kingdom Tower in Saudi Arabia injures 13"
+    },
+    {
+      "timestamp": "2026-12-09T03:27:16.974893+00:00",
+      "tier": "gemini",
+      "article": "General Saree Issues Evacuation Warning: Yemeni Armed Forces Will Strike Kingdom Tower - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-09T03:27:37.652408+00:00",
+      "tier": "gemini",
+      "article": "Pakistan calls for diplomacy to de-escalate regional tensions"
     }
   ]
 }
