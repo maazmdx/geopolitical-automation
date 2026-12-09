@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7442,
+  "total_calls": 7445,
   "tiers": {
     "groq": 6056,
-    "gemini": 1386
+    "gemini": 1389
   },
   "log": [
-    {
-      "timestamp": "2026-11-26T04:07:17.306429+00:00",
-      "tier": "gemini",
-      "article": "Houthis target Saudi Arabia\u2019s Red Sea ports as strikes escalate"
-    },
-    {
-      "timestamp": "2026-11-26T04:07:42.067757+00:00",
-      "tier": "gemini",
-      "article": "Yemen warns Saudi Arabia should al-Hudaydah attacked: Spox"
-    },
-    {
-      "timestamp": "2026-11-26T04:08:08.151057+00:00",
-      "tier": "gemini",
-      "article": "As a global power enemy lacks, unable to neutralize Basij"
-    },
     {
       "timestamp": "2026-11-26T13:47:41.614756+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-09T03:27:37.652408+00:00",
       "tier": "gemini",
       "article": "Pakistan calls for diplomacy to de-escalate regional tensions"
+    },
+    {
+      "timestamp": "2026-12-09T17:45:00.819335+00:00",
+      "tier": "gemini",
+      "article": "France starts work on ground-launched deep-strike ballistic missile for 2035"
+    },
+    {
+      "timestamp": "2026-12-09T17:45:24.013197+00:00",
+      "tier": "gemini",
+      "article": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
+    },
+    {
+      "timestamp": "2026-12-09T17:46:17.590928+00:00",
+      "tier": "gemini",
+      "article": "Why Netanyahu\u2019s political career may be far from over despite Eisenkot\u2019s rise"
     }
   ]
 }

@@ -1,4 +1,44 @@
 {
+  "98231379e6baaa5ecf2155cbdbd717dd7446bb940a955033b75d2d7efa0d67c2": {
+    "url": "DDGeopolitics/201164",
+    "title": "French General Suggests Polish Artillery Strike on Kaliningrad Amid NATO Security Concerns",
+    "published": "2026-12-09T17:53:36.259996+00:00"
+  },
+  "ff397241a2ef8fd73c4e6f518b67082ddae7d9172822c89b846ef4ab5f8e6390": {
+    "url": "QudsNen/247840",
+    "title": "Israeli Forces Deploy Tear Gas Near Homes in Al-Mughayyir Village",
+    "published": "2026-12-09T17:52:24.536647+00:00"
+  },
+  "c7d69df67c414e70ee169965586e67b602308cf8d248c5abf16f7d53cee1d69e": {
+    "url": "thecradlemedia/72185",
+    "title": "Iran Waives Strait of Hormuz Transit Fees to Stabilize Iraqi Oil Exports",
+    "published": "2026-12-09T17:49:58.064137+00:00"
+  },
+  "e8ea6ff49e59310101bba288f0c7d339ab3836d90d58355e5a0ec1dea85ced19": {
+    "url": "thecradlemedia/72192",
+    "title": "IRGC Footage Shows Two Oil Tankers Burning in Strait of Hormuz During Alleged Fuel Transfer",
+    "published": "2026-12-09T17:48:03.884938+00:00"
+  },
+  "08f45171faebd9ebbe08a057e98a0a740616964526f8d15934f38bda1f94a2b6": {
+    "url": "thecradlemedia/72194",
+    "title": "Gulf Markets Close Mixed Amid Rising Regional Tensions and Maritime Security Risks",
+    "published": "2026-12-09T17:46:42.375588+00:00"
+  },
+  "a95ba5a4478dce4fa00dfb7136daf526a029fcccc32257fc60e0392a7a5e2edd": {
+    "url": "thecradlemedia/72197",
+    "title": "Iran Security Chief Alleges US Push for Civil War and Hezbollah Disarmament in Lebanon",
+    "published": "2026-12-09T17:46:40.581063+00:00"
+  },
+  "ec4350a9a2615962fe83d3575e3846e85ff9e93505b63325c2210bd06e4038bb": {
+    "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
+    "title": "France starts work on ground-launched deep-strike ballistic missile for 2035",
+    "published": "2026-12-09T16:28:15+00:00"
+  },
+  "168b07007d8d5ae174a2b7d34e3993b2db5a425202736bf26430f6b081bb6f29": {
+    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "published": "2026-12-09T10:33:42+00:00"
+  },
   "e592cda0b7d6eccbc3289fe7674b269b440e775a834c66ee927ce3d771a4ead0": {
     "url": "QudsNen/247794",
     "title": "Hunter Biden Characterizes Gaza Child Casualties as Mass Murder Amid U.S. Military Support",
@@ -33,6 +73,11 @@
     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
     "title": "Houthi missile attack on Riyadh\u2019s Kingdom Tower in Saudi Arabia injures 13",
     "published": "2026-12-09T02:02:32+00:00"
+  },
+  "9b065bb8694c87b5fff3bc350d65f845039bf3e6e89007e353886c1c2a8a9e9d": {
+    "url": "https://rt-english.com/news/649836-who-will-rule-israel/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Why Netanyahu\u2019s political career may be far from over despite Eisenkot\u2019s rise",
+    "published": "2026-12-08T20:16:59+00:00"
   },
   "14481b7a7e77363ec0372e8c3be8faea45ff87f4a9d704a831571dcbae81671d": {
     "url": "https://tass.com/world/2231511",
@@ -703,50 +748,5 @@
     "url": "thecradlemedia/71849",
     "title": "Israeli Forces Complete Barbed-Wire Barrier and Infrastructure in Southern Lebanon Valleys",
     "published": "2026-12-02T16:03:26.519212+00:00"
-  },
-  "fae0b2527145d9d8c38d2f5854747195add1da51838cb6e4fb1106869dc5115f": {
-    "url": "thecradlemedia/71854",
-    "title": "Winter Storms Flood Thousands of Displaced Tents in Gaza Amid Ongoing Israeli Border Restrictions",
-    "published": "2026-12-02T16:02:08.084465+00:00"
-  },
-  "97fb15309aa2e74f8fa8907c3d2ade1a271d65d48e2dee2af8589440f59f829e": {
-    "url": "thecradlemedia/71860",
-    "title": "Israeli Authorities Dismantle Six West Bank Outposts Amid International Backlash Over Church Attacks",
-    "published": "2026-12-02T16:00:39.351819+00:00"
-  },
-  "292c65b32e726ec755295316892a4e3caaab86535eca31c02ff946e58daf9845": {
-    "url": "thecradlemedia/71861",
-    "title": "Lebanese PM Faces Backlash Over Politicization of Army Sergeant Death Amid Anti-Government Protests",
-    "published": "2026-12-02T16:00:37.322006+00:00"
-  },
-  "1d4b6ee781227a03a0668e21c6c8c302159395f00b436905a7a12366f6e2bc50": {
-    "url": "https://en.irna.ir/news/86338864/Iran-will-destroy-regional-infrastructure-if-its-energy-facilities",
-    "title": "Iran will destroy regional infrastructure if its energy facilities attacked: Top commander",
-    "published": "2026-12-02T13:08:40+00:00"
-  },
-  "a4219a272aad83fa4caff09787e311ca6c47f4da70b8c8e4dfd873fcdc122989": {
-    "url": "https://www.tehrantimes.com/news/532758/Burned-churches-broken-homes-and-a-West-Bank-pushed-toward",
-    "title": "Burned churches, broken homes, and a West Bank pushed toward the edge",
-    "published": "2026-12-02T09:20:49+00:00"
-  },
-  "ecb51b2f4b85ec2cd45037dea640f70acceb9cb13b689cbd26ec251e63e0c5a8": {
-    "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
-    "title": "At least six killed in Russian strike on Ukraine\u2019s Kharkiv",
-    "published": "2026-12-02T09:08:20+00:00"
-  },
-  "def5d2902d40e0301d25579b305315d69ff634d3d8b1778d3f34d78693363bd9": {
-    "url": "Middle_East_Spectator/38358",
-    "title": "Lebanese Army Engages Pro-Hezbollah Tribes in Hermel After Protester Shooting",
-    "published": "2026-12-01T18:57:38.413842+00:00"
-  },
-  "fea50a9561b51f47d747d8b1e223c89b09e09ad7d0637caccab0e3a9f1d249ee": {
-    "url": "Middle_East_Spectator/38360",
-    "title": "Hezbollah Supporters Confront Lebanese Army Across Lebanon Amidst Anti-Humiliation Chants",
-    "published": "2026-12-01T18:57:07.826365+00:00"
-  },
-  "70b3b971868f8b58eed012c380078f241422b5f77c58b9756bf0b121310cb840": {
-    "url": "thecradlemedia/71806",
-    "title": "Hezbollah Protests Judicial Referral of Explosives Case, Confronts Army in Beirut",
-    "published": "2026-12-01T18:55:58.486454+00:00"
   }
 }
