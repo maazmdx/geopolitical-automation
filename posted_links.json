@@ -1,4 +1,39 @@
 {
+  "eea20cda89f6b2d5676d2363cf2fcffda4ee7fa3d4b27f55b7d5ed1ce653ed2c": {
+    "url": "warmonitors/46943",
+    "title": "Video Footage Captures Strike Near Riyadh Tower in Saudi Arabia",
+    "published": "2026-12-10T07:34:35.003353+00:00"
+  },
+  "4bdaac43041e9accad5c1c439c19f348761fcba2b5eb1e22c637be5bf4a31ba8": {
+    "url": "warmonitors/46955",
+    "title": "Hezbollah Demonstrator Incapacitated by Malfunctioning Pyrotechnic Device",
+    "published": "2026-12-10T07:33:48.447687+00:00"
+  },
+  "bb87a0b8b97cd5494ca8d57486d0a1087650c2ab21022bff93c4be957195fdfb": {
+    "url": "DDGeopolitics/201213",
+    "title": "Pompeo Details High-Risk Deliberations Behind 2020 Soleimani Strike and Restored U.S. Deterrence",
+    "published": "2026-12-10T07:33:29.116243+00:00"
+  },
+  "2f81c76e14a77729324d7c3fa373d9dec187c0980e44a30fd44e854155a29076": {
+    "url": "QudsNen/247885",
+    "title": "British-Palestinian Filmmaker Dedicates BIFA Award to Children of Gaza",
+    "published": "2026-12-10T07:30:31.343133+00:00"
+  },
+  "53c37db761e54b5718fb05868777f937f54d6e472bcd9226f10ed07cb2f25ba2": {
+    "url": "thecradlemedia/72193",
+    "title": "UK Accuses Iran of Global Cyberattack on Industrial Systems and Unveils \u00a32.5 Billion Cybersecurity Funding",
+    "published": "2026-12-10T07:27:34.177807+00:00"
+  },
+  "c9aff5d89f126986a8f39926b06937d43adcc49d0c330435a4ac92fb03b3e42f": {
+    "url": "thecradlemedia/72198",
+    "title": "Strategic Shifts on Iran's Northern Frontier Amid Expanding US-Israeli Regional Posture",
+    "published": "2026-12-10T07:27:32.207121+00:00"
+  },
+  "9d2314d041d4d12cc44de938ee1e8829e1b68470b55958a1c60177371b0433e7": {
+    "url": "https://sana.sy/en/international/2366860/",
+    "title": "Eight killed, 78 injured in missile and drone attack on Russia's Taganrog",
+    "published": "2026-12-09T19:44:22+00:00"
+  },
   "98231379e6baaa5ecf2155cbdbd717dd7446bb940a955033b75d2d7efa0d67c2": {
     "url": "DDGeopolitics/201164",
     "title": "French General Suggests Polish Artillery Strike on Kaliningrad Amid NATO Security Concerns",
@@ -34,10 +69,25 @@
     "title": "France starts work on ground-launched deep-strike ballistic missile for 2035",
     "published": "2026-12-09T16:28:15+00:00"
   },
+  "e7fed17ed8a1b5ba321175dff2dd4200a746ef6cfe91c5da1cb023ce6f0760f6": {
+    "url": "https://tass.com/politics/2232065",
+    "title": "Zelensky admits effectiveness of Russian strikes on military-industrial complex \u2014 MFA",
+    "published": "2026-12-09T15:13:55+00:00"
+  },
   "168b07007d8d5ae174a2b7d34e3993b2db5a425202736bf26430f6b081bb6f29": {
     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
     "published": "2026-12-09T10:33:42+00:00"
+  },
+  "69f0baa971b9ca70fa096813a8b1b1f1bffa41554d45969f7a3079c4480d880b": {
+    "url": "https://rt-english.com/news/649851-estonia-war-russia-airstrikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "European NATO members unprepared for war with Russia \u2013 Estonia",
+    "published": "2026-12-09T09:01:15+00:00"
+  },
+  "f2144c6292261299bf31aea1e06749925a65d714370fc05c2a724e93c88b5617": {
+    "url": "https://en.mehrnews.com/news/250005/Iran-Iraq-relations-deep-rooted-strategic-FM-Araghchi",
+    "title": "Israel aggressive policies 'serious threat to regional peace'",
+    "published": "2026-12-09T07:52:02+00:00"
   },
   "e592cda0b7d6eccbc3289fe7674b269b440e775a834c66ee927ce3d771a4ead0": {
     "url": "QudsNen/247794",
@@ -698,55 +748,5 @@
     "url": "Middle_East_Spectator/38400",
     "title": "Security Forces Fire Warning Shots to Disperse Demonstrators in Beirut",
     "published": "2026-12-03T18:04:15.364469+00:00"
-  },
-  "81ec8fd233a3d944e7a725cad0cd2fc115d2237f71b23c56f6cda21176740c43": {
-    "url": "thecradlemedia/71916",
-    "title": "Southern Lebanon Security Dilemma: Sovereignty and Defense Amid Israeli Occupation",
-    "published": "2026-12-03T18:03:39.746060+00:00"
-  },
-  "e8e86828504db8c47db3765dffb9d929efcbd097179299ad4479eeebbb19b130": {
-    "url": "thecradlemedia/71918",
-    "title": "Iran and Afghanistan Expand Overland Trade Routes Amid Regional Border Blockades",
-    "published": "2026-12-03T18:03:29.619205+00:00"
-  },
-  "7c9b94568b1b99da3c5bbce6a0210f94d76fbf4c7658fe70eb1ba8c849bae950": {
-    "url": "https://english.almanar.com.lb/article/158572/",
-    "title": "Houthi Strike Kills Syrian Officers Deployed in Saudi Mission: Reuters - Al-Manar TV Lebanon",
-    "published": "2026-12-03T17:32:11+00:00"
-  },
-  "3eee5ff3aca503aea221a62cc7e8ff97d086ff4b80aa45e3d05ffad158fb7665": {
-    "url": "https://tass.com/world/2229215",
-    "title": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia",
-    "published": "2026-12-03T16:57:02+00:00"
-  },
-  "77ee0b47727252f25cab5d433c80332abf1a9b2cb80c5b8543d8d8b3291d746c": {
-    "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
-    "title": "Four killed in Russian attack on Kyiv shopping centre",
-    "published": "2026-12-03T13:15:18+00:00"
-  },
-  "6030b31a7cbb3d7fd546ec1abf292213723224436f7ac5dee1902232b942fb58": {
-    "url": "https://en.irna.ir/news/86339537/IRGC-Navy-Tanker-suffers-explosion-after-hitting-sea-mine-in",
-    "title": "IRGC Navy: Tanker suffers explosion after hitting sea mine in Strait of Hormuz",
-    "published": "2026-12-03T10:02:30+00:00"
-  },
-  "c3bdb4c52418d2f0f0c03af572a7288bb1a3e109b44e6f7e60c2350ba6184b37": {
-    "url": "https://rt-english.com/news/649620-us-workers-food-assistance/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Why are full-time employed Americans turning to food banks?",
-    "published": "2026-12-02T18:56:23+00:00"
-  },
-  "e5d79093238b71dd5bcfd144c69caa55678e3d8a889970f8ff369373daa39825": {
-    "url": "QudsNen/247181",
-    "title": "Flooding and Sewage Inundate Emergency Wards at Nasser Medical Complex in Khan Younis",
-    "published": "2026-12-02T16:05:34.306083+00:00"
-  },
-  "d1de40b31868445884b42082d7883e58648fcd604ae03478f85aa03a12632951": {
-    "url": "thecradlemedia/71841",
-    "title": "Israel Inaugurates Death Penalty Facility Amid Controversial Prosecution of Palestinian Detainee",
-    "published": "2026-12-02T16:05:03.517140+00:00"
-  },
-  "b40f190f14eb3cfe1f51fa5fa0e3e58b4665fa09cb9d01b4f8b03a764fe3ffe4": {
-    "url": "thecradlemedia/71849",
-    "title": "Israeli Forces Complete Barbed-Wire Barrier and Infrastructure in Southern Lebanon Valleys",
-    "published": "2026-12-02T16:03:26.519212+00:00"
   }
 }

@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7445,
+  "total_calls": 7449,
   "tiers": {
     "groq": 6056,
-    "gemini": 1389
+    "gemini": 1393
   },
   "log": [
-    {
-      "timestamp": "2026-11-26T13:47:41.614756+00:00",
-      "tier": "gemini",
-      "article": "CIA and two other spy agencies hacked, unclassified data exposed\u00a0"
-    },
-    {
-      "timestamp": "2026-11-26T22:53:24.722203+00:00",
-      "tier": "gemini",
-      "article": "Two dead after Iranian drone attack on Kuwait"
-    },
-    {
-      "timestamp": "2026-11-26T22:53:49.513387+00:00",
-      "tier": "gemini",
-      "article": "Iran expresses sympathy with Egypt after deadly tanker blast"
-    },
-    {
-      "timestamp": "2026-11-26T22:54:16.297691+00:00",
-      "tier": "gemini",
-      "article": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza"
-    },
     {
       "timestamp": "2026-11-27T07:24:12.535447+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-09T17:46:17.590928+00:00",
       "tier": "gemini",
       "article": "Why Netanyahu\u2019s political career may be far from over despite Eisenkot\u2019s rise"
+    },
+    {
+      "timestamp": "2026-12-10T07:26:32.372332+00:00",
+      "tier": "gemini",
+      "article": "Eight killed, 78 injured in missile and drone attack on Russia's Taganrog"
+    },
+    {
+      "timestamp": "2026-12-10T07:26:49.303403+00:00",
+      "tier": "gemini",
+      "article": "European NATO members unprepared for war with Russia \u2013 Estonia"
+    },
+    {
+      "timestamp": "2026-12-10T07:27:08.461251+00:00",
+      "tier": "gemini",
+      "article": "Zelensky admits effectiveness of Russian strikes on military-industrial complex \u2014 MFA"
+    },
+    {
+      "timestamp": "2026-12-10T07:27:26.972983+00:00",
+      "tier": "gemini",
+      "article": "Israel aggressive policies 'serious threat to regional peace'"
     }
   ]
 }
