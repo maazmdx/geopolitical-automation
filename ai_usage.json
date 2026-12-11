@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7449,
+  "total_calls": 7453,
   "tiers": {
     "groq": 6056,
-    "gemini": 1393
+    "gemini": 1397
   },
   "log": [
-    {
-      "timestamp": "2026-11-27T07:24:12.535447+00:00",
-      "tier": "gemini",
-      "article": "Iran denies deadly drone strike on Kuwait"
-    },
-    {
-      "timestamp": "2026-11-27T07:24:39.041460+00:00",
-      "tier": "gemini",
-      "article": "Tehran Denies Kuwaiti Claims of Attack by Iranian Forces - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-27T07:25:08.349800+00:00",
-      "tier": "gemini",
-      "article": "Iranian military spokesman rejects Kuwait attack claims"
-    },
-    {
-      "timestamp": "2026-11-27T17:56:37.129113+00:00",
-      "tier": "gemini",
-      "article": "Two people killed, five injured in Arabian coalition airstrike on Sanaa"
-    },
     {
       "timestamp": "2026-11-27T17:57:10.133904+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-10T07:27:26.972983+00:00",
       "tier": "gemini",
       "article": "Israel aggressive policies 'serious threat to regional peace'"
+    },
+    {
+      "timestamp": "2026-12-11T01:15:46.413645+00:00",
+      "tier": "gemini",
+      "article": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five"
+    },
+    {
+      "timestamp": "2026-12-11T01:16:07.679900+00:00",
+      "tier": "gemini",
+      "article": "EU Strikes Deal on Military Mobility Rules to Speed Troop Movements"
+    },
+    {
+      "timestamp": "2026-12-11T01:16:24.525100+00:00",
+      "tier": "gemini",
+      "article": "EU strikes NATO Schengen deal"
+    },
+    {
+      "timestamp": "2026-12-11T01:16:43.550620+00:00",
+      "tier": "gemini",
+      "article": "Hezbollah calls for protest amid Lebanese cabinet meeting"
     }
   ]
 }
