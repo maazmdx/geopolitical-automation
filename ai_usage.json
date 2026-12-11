@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7453,
+  "total_calls": 7456,
   "tiers": {
     "groq": 6056,
-    "gemini": 1397
+    "gemini": 1400
   },
   "log": [
-    {
-      "timestamp": "2026-11-27T17:57:10.133904+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian attack on Libya is latest instance of blowback"
-    },
-    {
-      "timestamp": "2026-11-28T01:15:46.822379+00:00",
-      "tier": "gemini",
-      "article": "Iran flatly rejects allegations over Kuwait attack, warns of false-flag operations"
-    },
-    {
-      "timestamp": "2026-11-28T01:16:22.856239+00:00",
-      "tier": "gemini",
-      "article": "Tehran Chamber, Turkish ambassador consult on facilitating trade, goods transport"
-    },
     {
       "timestamp": "2026-11-28T09:56:34.036004+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-11T01:16:43.550620+00:00",
       "tier": "gemini",
       "article": "Hezbollah calls for protest amid Lebanese cabinet meeting"
+    },
+    {
+      "timestamp": "2026-12-11T17:48:32.000301+00:00",
+      "tier": "gemini",
+      "article": "Japan Deploys Glide Missile System on Hokkaido Near Russia"
+    },
+    {
+      "timestamp": "2026-12-11T17:48:58.453054+00:00",
+      "tier": "gemini",
+      "article": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo"
+    },
+    {
+      "timestamp": "2026-12-11T17:49:17.906152+00:00",
+      "tier": "gemini",
+      "article": "EU moves to bar Ukrainian draft dodgers from temporary protection"
     }
   ]
 }
