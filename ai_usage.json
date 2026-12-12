@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7456,
+  "total_calls": 7460,
   "tiers": {
     "groq": 6056,
-    "gemini": 1400
+    "gemini": 1404
   },
   "log": [
-    {
-      "timestamp": "2026-11-28T09:56:34.036004+00:00",
-      "tier": "gemini",
-      "article": "Navy Chief Reveals Iran\u2019s Strike on US Aircraft Carrier - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-28T09:57:00.333728+00:00",
-      "tier": "gemini",
-      "article": "Saudi-Led Strikes Hit Sanaa, Taiz, Lahj, Al-Bayda and Saada; 18 Wounded, Including Woman and Two Girls - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-28T09:57:25.032731+00:00",
-      "tier": "gemini",
-      "article": "Iran urges world to remember children killed in Minab school strikes"
-    },
-    {
-      "timestamp": "2026-11-28T09:57:54.294707+00:00",
-      "tier": "gemini",
-      "article": "Two Iranian oil tankers recovered from US naval forces"
-    },
     {
       "timestamp": "2026-11-29T01:05:26.091953+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-11T17:49:17.906152+00:00",
       "tier": "gemini",
       "article": "EU moves to bar Ukrainian draft dodgers from temporary protection"
+    },
+    {
+      "timestamp": "2026-12-12T09:15:25.631497+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian general killed in Kiev car blast while on way to award ceremony"
+    },
+    {
+      "timestamp": "2026-12-12T09:15:45.172882+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian General Among Four Killed in Kyiv Car Blast: Reports"
+    },
+    {
+      "timestamp": "2026-12-12T09:16:01.720216+00:00",
+      "tier": "gemini",
+      "article": "Israeli Violations Continue: Airstrikes, Artillery and Machine-Gun Fire Hit Southern Lebanon - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-12T09:16:21.674768+00:00",
+      "tier": "gemini",
+      "article": "Two more violating tankers explode in Hormuz: IRGC Navy"
     }
   ]
 }
