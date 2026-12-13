@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7460,
+  "total_calls": 7464,
   "tiers": {
     "groq": 6056,
-    "gemini": 1404
+    "gemini": 1408
   },
   "log": [
-    {
-      "timestamp": "2026-11-29T01:05:26.091953+00:00",
-      "tier": "gemini",
-      "article": "Video shows aftermath of deadly air strike at Myanmar wedding venue"
-    },
-    {
-      "timestamp": "2026-11-29T01:05:55.134244+00:00",
-      "tier": "gemini",
-      "article": "Four people, including two children, killed in Ukrainian strike on Makeyevka"
-    },
-    {
-      "timestamp": "2026-11-29T01:06:26.986062+00:00",
-      "tier": "gemini",
-      "article": "Netanyahu reportedly ready to let Eisenkot serve as PM first"
-    },
-    {
-      "timestamp": "2026-11-29T09:59:55.632822+00:00",
-      "tier": "gemini",
-      "article": "Yemen\u2019s Health Ministry reports one civilian martyred, three others injured, including a woman in a Saudi airstrike targeting the Bani Al-Harith district of the capital, Sanaa - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-11-29T10:00:55.493916+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-12T09:16:21.674768+00:00",
       "tier": "gemini",
       "article": "Two more violating tankers explode in Hormuz: IRGC Navy"
+    },
+    {
+      "timestamp": "2026-12-13T01:53:28.066654+00:00",
+      "tier": "gemini",
+      "article": "Deadly blasts rock Serbian defense plant (VIDEOS)"
+    },
+    {
+      "timestamp": "2026-12-13T01:53:46.575324+00:00",
+      "tier": "gemini",
+      "article": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
+    },
+    {
+      "timestamp": "2026-12-13T01:54:02.897478+00:00",
+      "tier": "gemini",
+      "article": "Japan Nears Completion of Ship-Launched Type 12 Long-Range Missile"
+    },
+    {
+      "timestamp": "2026-12-13T01:54:19.180806+00:00",
+      "tier": "gemini",
+      "article": "Powerful blasts struck Industrial Area in Serbia (+VIDEO)"
     }
   ]
 }
