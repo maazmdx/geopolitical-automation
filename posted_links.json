@@ -1,4 +1,34 @@
 {
+  "041646492baf935e77526df5461017dd745271cb5c861404dd214ffe94fec6d8": {
+    "url": "DDGeopolitics/201716",
+    "title": "Israeli Opposition Leader Lapid Outlines Dual Strategy of Continued Military Operations and Long-Term Regional Peace Goals",
+    "published": "2026-12-13T15:49:38.226746+00:00"
+  },
+  "d025cf75be0a73daf1e911de75fc42d66455644751543486f08cdf506542b967": {
+    "url": "DDGeopolitics/201718",
+    "title": "Italy Assesses Balkan Escalation Risks Following Bari\u010d Munitions Plant Blast",
+    "published": "2026-12-13T15:48:46.574244+00:00"
+  },
+  "2b4a25d8b0463ae5cc432c0968046d37ce42ee51ee0db24e034ea28daced6e50": {
+    "url": "DDGeopolitics/201720",
+    "title": "Russian Artillery Targets Ukrainian Positions in Kramatorsk Sector",
+    "published": "2026-12-13T15:46:59.626809+00:00"
+  },
+  "f1eb04bc8f8ace636af325e757ea874f858dfdd12350a9e62b4f8791dbcefa4e": {
+    "url": "thecradlemedia/72329",
+    "title": "Gaza Displacement Camps Submerged as Winter Floods Worsen Humanitarian Crisis",
+    "published": "2026-12-13T15:46:03.131555+00:00"
+  },
+  "79c4ea9c7f59af9ca5db69dbeb31e4f072e761ffbc218d2c0cc4ef6eb011fe3d": {
+    "url": "thecradlemedia/72331",
+    "title": "New Unauthorized Settlement Outpost Established South of Dura in the West Bank",
+    "published": "2026-12-13T15:46:01.341222+00:00"
+  },
+  "0f18c035ad071ce92eaa558ee106dcb5870a56d299a2f7f8e73fe40b67c18471": {
+    "url": "thecradlemedia/72332",
+    "title": "Syrian Security Officer Killed During Anti-ISIS Raid in Aleppo",
+    "published": "2026-12-13T15:44:28.759597+00:00"
+  },
   "cd30a5960d813ef0d6b35f16bb65e9b4fc4271c07a53d3acd0b51daef83803ed": {
     "url": "QudsNen/248170",
     "title": "Israeli Forces Confiscate Palestinian Vehicle During Raid in Tammun",
@@ -28,6 +58,26 @@
     "url": "thecradlemedia/72316",
     "title": "Clashes Erupt on Ayalon Highway as Protesters Demonstrate Against Gadi Eisenkot's New Government",
     "published": "2026-12-13T01:55:37.963197+00:00"
+  },
+  "54b712c50c20fa0ec7154b39377100fa4b6f927abc23b0e5f364769a271493a1": {
+    "url": "https://english.almanar.com.lb/article/162332/",
+    "title": "Yemeni Armed Forces: Saudi Warplanes Launch 143 Airstrikes on Civilian Sites Across Several Governorates - Al-Manar TV Lebanon",
+    "published": "2026-12-12T18:39:39+00:00"
+  },
+  "d04fb636ab3f27cb4e49cbd7808b2ded612621b3bd38cc403f066edb39f428cc": {
+    "url": "https://www.tehrantimes.com/news/533081/Gaza-Destroyed-by-Israel-abandoned-by-others",
+    "title": "Gaza: Destroyed by Israel, abandoned by others",
+    "published": "2026-12-12T16:56:26+00:00"
+  },
+  "aaa0b22aa63b77e9414cba1a84dc71a037c0e4bc90af86265a67ac8fce264f54": {
+    "url": "https://www.tehrantimes.com/news/533082/Israel-bombs-Gaza-and-Lebanon-kidnaps-47-Palestinians-in-West",
+    "title": "Israel bombs Gaza and Lebanon, kidnaps 47 Palestinians in West Bank during Eisenkot\u2019s first days",
+    "published": "2026-12-12T16:55:36+00:00"
+  },
+  "db717c2ac455a50e89cde2cbdbd7e45cf7ad77835a95858afa67dece342554cd": {
+    "url": "https://english.almanar.com.lb/article/162322/",
+    "title": "IRGC: 59th advanced US MQ-9 reconnaissance and combat drone detected and destroyed after violating Iranian airspace over southern Bushehr - Al-Manar TV Lebanon",
+    "published": "2026-12-12T16:49:08+00:00"
   },
   "c74c9f556ce51a20b4ed26b959f9c7f9166c2a9a157b51b0ae729ceb7da13a6e": {
     "url": "https://rt-english.com/news/650065-watch-deadly-blasts-rock-serbian-plant/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
@@ -698,55 +748,5 @@
     "url": "https://rt-english.com/news/649646-execution-firing-squad-hasan/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
     "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
     "published": "2026-12-05T19:32:47+00:00"
-  },
-  "d94410d5ea00cc3a31298427077e4f939139be2b758281226c91179a319e837a": {
-    "url": "https://www.tehrantimes.com/news/532863/IRGC-unveils-upgraded-Paveh-cruise-missile-with-swarm-attack",
-    "title": "IRGC unveils upgraded Paveh cruise missile with swarm-attack capability",
-    "published": "2026-12-05T19:22:35+00:00"
-  },
-  "27d27282cdd80a69b25b7945a03cb590912abbd290c3c0d4d0637b1b6ebc1188": {
-    "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-    "title": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution",
-    "published": "2026-12-05T15:20:01+00:00"
-  },
-  "aacb68b9389d8f16bbb4003f67534a2bb22b01e6771fbd77e6aede4b5b45b2e4": {
-    "url": "https://tass.com/politics/2230101",
-    "title": "Russia views US actions realistically, prioritizes people in Ukraine settlement \u2014 Lavrov",
-    "published": "2026-12-05T13:17:43+00:00"
-  },
-  "7ed5cc5ab5917ade80dba1229af66cebbcfbf9d2588ffa5723ce9d3cdc8b8ece": {
-    "url": "DDGeopolitics/200463",
-    "title": "CCTV Analysis Casts Doubt on Official Ukrainian Account of Zaporizhzhia Drone Incident",
-    "published": "2026-12-05T13:08:18.720511+00:00"
-  },
-  "8255a92329391d6564998451498a9e2fdcc87fa56bdf82ca2c95784d207b5b68": {
-    "url": "DDGeopolitics/200468",
-    "title": "UK Intelligence Chief Dismisses Risk of Direct Military Escalation with Russia",
-    "published": "2026-12-05T13:07:40.264907+00:00"
-  },
-  "65cc548bcc9d121edebbc5342926ba60076b2a2b49edf62bd85c42a0cb25790a": {
-    "url": "DDGeopolitics/200471",
-    "title": "Russian Drone Operators Target Ukrainian Unmanned Ground Vehicles in Dnepropetrovsk Oblast",
-    "published": "2026-12-05T13:06:01.550963+00:00"
-  },
-  "b035df455ae7a31559fc2cc295f223d91ce22997feed8a9c6ee4544414fcba4a": {
-    "url": "QudsNen/247465",
-    "title": "Gaza Declared Disaster Zone Amid Severe Winter Storms and Shelter Shortages",
-    "published": "2026-12-05T13:05:22.538299+00:00"
-  },
-  "bbb435192bae8408483ddc0f3bba057dd0c13e9aaa2bb87f3eaf5be4d1d4f7cc": {
-    "url": "thecradlemedia/72000",
-    "title": "Israeli Forces Execute Major Demolition Blast in Southern Lebanese Town of Baraachit",
-    "published": "2026-12-05T13:04:58.936852+00:00"
-  },
-  "5e10a8a0bed4028ec1dd02f66e986b86bc039e8e3b2e5cf1a2f6a0ae88917bc7": {
-    "url": "thecradlemedia/72002",
-    "title": "Saudi-Led Coalition Intercepts Attack on Farasan Island Power Station",
-    "published": "2026-12-05T13:04:54.556443+00:00"
-  },
-  "9d239e339691198d0941b50fdffcb02d9541f5f4f45ad33f4e9c8ffc8b3deb13": {
-    "url": "https://tass.com/defense/2230093",
-    "title": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
-    "published": "2026-12-05T12:06:45+00:00"
   }
 }

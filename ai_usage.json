@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7464,
+  "total_calls": 7468,
   "tiers": {
     "groq": 6056,
-    "gemini": 1408
+    "gemini": 1412
   },
   "log": [
-    {
-      "timestamp": "2026-11-29T10:00:55.493916+00:00",
-      "tier": "gemini",
-      "article": "Ukraine prepares to &#039;completely destroy&#039; Crimea bridge, employs Israeli technology: Report"
-    },
-    {
-      "timestamp": "2026-11-29T18:39:45.415695+00:00",
-      "tier": "gemini",
-      "article": "Two injured, one missing after US drone strikes Iranian fishing boat"
-    },
-    {
-      "timestamp": "2026-11-29T18:40:17.340163+00:00",
-      "tier": "gemini",
-      "article": "IAEA cannot ask for inspections without condemning US attack"
-    },
-    {
-      "timestamp": "2026-11-29T18:40:50.081086+00:00",
-      "tier": "gemini",
-      "article": "Iran could use Starlink to attack US facilities in Middle East \u2014 WP"
-    },
     {
       "timestamp": "2026-11-29T18:41:18.033195+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-13T01:54:19.180806+00:00",
       "tier": "gemini",
       "article": "Powerful blasts struck Industrial Area in Serbia (+VIDEO)"
+    },
+    {
+      "timestamp": "2026-12-13T15:43:04.478185+00:00",
+      "tier": "gemini",
+      "article": "Gaza: Destroyed by Israel, abandoned by others"
+    },
+    {
+      "timestamp": "2026-12-13T15:43:39.632824+00:00",
+      "tier": "gemini",
+      "article": "Israel bombs Gaza and Lebanon, kidnaps 47 Palestinians in West Bank during Eisenkot\u2019s first days"
+    },
+    {
+      "timestamp": "2026-12-13T15:44:03.235607+00:00",
+      "tier": "gemini",
+      "article": "Yemeni Armed Forces: Saudi Warplanes Launch 143 Airstrikes on Civilian Sites Across Several Governorates - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-13T15:44:23.942811+00:00",
+      "tier": "gemini",
+      "article": "IRGC: 59th advanced US MQ-9 reconnaissance and combat drone detected and destroyed after violating Iranian airspace over southern Bushehr - Al-Manar TV Lebanon"
     }
   ]
 }
