@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7472,
+  "total_calls": 7476,
   "tiers": {
     "groq": 6056,
-    "gemini": 1416
+    "gemini": 1420
   },
   "log": [
-    {
-      "timestamp": "2026-11-30T11:16:12.605405+00:00",
-      "tier": "gemini",
-      "article": "Israeli Fire Strikes Displaced Tents in Khan Yunis as Ceasefire Violations Continue - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-11-30T11:16:41.210625+00:00",
-      "tier": "gemini",
-      "article": "Iran to strike regional AI data centers if US resumes war \u2014 Security Council secretary"
-    },
-    {
-      "timestamp": "2026-11-30T11:17:09.162970+00:00",
-      "tier": "gemini",
-      "article": "Is Iran carrying out double-tap attacks on Strait of Hormuz ships?"
-    },
-    {
-      "timestamp": "2026-11-30T11:17:32.197741+00:00",
-      "tier": "gemini",
-      "article": "Russia formed trend to use AI, robotization in tanks productions"
-    },
     {
       "timestamp": "2026-12-01T01:25:48.164212+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-14T06:12:07.476549+00:00",
       "tier": "gemini",
       "article": "Foreign-backed riot 'part of modern coup planned from abroad'"
+    },
+    {
+      "timestamp": "2026-12-15T04:40:39.243714+00:00",
+      "tier": "gemini",
+      "article": "What we know about Russia-Ukraine ceasefire during Christmas, New Year holidays"
+    },
+    {
+      "timestamp": "2026-12-15T04:40:57.702082+00:00",
+      "tier": "gemini",
+      "article": "Seven killed in Saudi strike on Yemeni hospital \u2013 Houthi Health Ministry"
+    },
+    {
+      "timestamp": "2026-12-15T04:41:16.679033+00:00",
+      "tier": "gemini",
+      "article": "Attack on Taganrog is not Kiev\u2019s only crime \u2014 Russian diplomat"
+    },
+    {
+      "timestamp": "2026-12-15T04:41:35.221983+00:00",
+      "tier": "gemini",
+      "article": "IRGC spokesman mocks CENTCOM over Hormuz Strait mine claims"
     }
   ]
 }
