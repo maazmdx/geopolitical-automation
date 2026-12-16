@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7476,
+  "total_calls": 7480,
   "tiers": {
     "groq": 6056,
-    "gemini": 1420
+    "gemini": 1424
   },
   "log": [
-    {
-      "timestamp": "2026-12-01T01:25:48.164212+00:00",
-      "tier": "gemini",
-      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-01T01:26:15.585542+00:00",
-      "tier": "gemini",
-      "article": "\u2018Not an accident\u2019: Russian missiles hit Poland as Ukraine\u2019s allies wrap first major postwar force drill"
-    },
-    {
-      "timestamp": "2026-12-01T01:26:42.773565+00:00",
-      "tier": "gemini",
-      "article": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes"
-    },
-    {
-      "timestamp": "2026-12-01T01:27:11.654457+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian kamikaze drone crashes and explodes in T\u00fcrkiye"
-    },
     {
       "timestamp": "2026-12-01T18:51:56.097115+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-15T04:41:35.221983+00:00",
       "tier": "gemini",
       "article": "IRGC spokesman mocks CENTCOM over Hormuz Strait mine claims"
+    },
+    {
+      "timestamp": "2026-12-16T02:02:16.357230+00:00",
+      "tier": "gemini",
+      "article": "Saudis launch 174 air, missile attacks on Yemen in one day"
+    },
+    {
+      "timestamp": "2026-12-16T02:02:37.214416+00:00",
+      "tier": "gemini",
+      "article": "Yemeni Health Ministry Spokesperson: Six martyred and 38 injured, including women and children, in a preliminary toll following Saudi aggression airstrikes on a fuel station in the city of Saada - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-16T02:02:57.479014+00:00",
+      "tier": "gemini",
+      "article": "Iran to target any US base used to launch attacks, regardless of location: SNSC secretary"
+    },
+    {
+      "timestamp": "2026-12-16T02:03:16.118996+00:00",
+      "tier": "gemini",
+      "article": "Belal gas field platform being prepared for operation"
     }
   ]
 }
