@@ -1,4 +1,44 @@
 {
+  "70361371fd8d535ac9cf0300b59e12ab054eb4fd0f8f7567494144bd135cee8b": {
+    "url": "warmonitors/47036",
+    "title": "Geran-5K Kamikaze Drones Strike Suspension Bridge in Zaporizhzhia",
+    "published": "2026-12-16T23:01:24.741319+00:00"
+  },
+  "2e23c09597522c831d4845a962a987c656ebb96ccbd340d132b6894f0bc01a4b": {
+    "url": "DDGeopolitics/202108",
+    "title": "Ukraine Reaffirms Western Integration and Rejects Russian Alignment",
+    "published": "2026-12-16T23:00:16.339012+00:00"
+  },
+  "d5d40cee14ec63db27708dbbe8d1e43226685b3e81bd6a5a5577b663cf74d45c": {
+    "url": "QudsNen/248546",
+    "title": "Palestine Action Activists Target DSV Logistics Facility in Essen Over Elbit Systems Ties",
+    "published": "2026-12-16T22:59:48.090272+00:00"
+  },
+  "8f9362cf0a4e0a50615ba6aa43d646433f7041f72eadefb3b95abefb2b268624": {
+    "url": "QudsNen/248552",
+    "title": "Israeli Artillery Strikes Target Wadi Zibqin in Southern Lebanon",
+    "published": "2026-12-16T22:58:50.232225+00:00"
+  },
+  "940fe39124d599200a5330e902518e5d5e33f76ea71c7cce7eedee5a56e9f259": {
+    "url": "thecradlemedia/72461",
+    "title": "IDF Reservist Shortages Reveal Strategic Strain Amid Prolonged Conflict",
+    "published": "2026-12-16T22:58:20.256108+00:00"
+  },
+  "5738152744e0c48480aa9aa921a71c00c0ab34f9361304fd9f2a3b210b45064b": {
+    "url": "thecradlemedia/72464",
+    "title": "Israeli Government Advances Over 3,000 Settlement Units in Occupied West Bank",
+    "published": "2026-12-16T22:58:18.263212+00:00"
+  },
+  "1f21b1503fdf162fd2e3e4c66078507d1066f2db0b9689ae953ef747c2ba10bc": {
+    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+    "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+    "published": "2026-12-16T20:08:52+00:00"
+  },
+  "7204dfe31601514bdf9d17f1bdd44f9661cf79046221f25832a7b50af8c644f0": {
+    "url": "https://english.almanar.com.lb/article/163797/",
+    "title": "Yedioth Ahronoth: Two killed and 15 wounded\u2014including four in serious condition\u2014following a strike on a United Nations facility in southern Syria - Al-Manar TV Lebanon",
+    "published": "2026-12-16T15:28:14+00:00"
+  },
   "28bc853a144e8692cce495c39107edcbe1073b2b732de2cb82df7bf4d49966cb": {
     "url": "BellumActaNews/179286",
     "title": "Israeli Airstrikes Target Underground Hezbollah Weapons Sites in Lebanon's Bekaa Valley",
@@ -29,6 +69,11 @@
     "title": "Israeli Artillery Strike Hits UN Facility Near Mount Hermon in Southern Syria",
     "published": "2026-12-16T15:11:30.640307+00:00"
   },
+  "69a147570e30832712e8b3f39cc459081602065fb2d3785cfebb42847a404e2a": {
+    "url": "https://thedefensepost.com/2026/12/16/denmark-joint-strike-missiles/",
+    "title": "Denmark Signs $238M Deal for Joint Strike Missiles to Arm Its F-35s",
+    "published": "2026-12-16T14:58:29+00:00"
+  },
   "3fc427669771b466f99a475fd2d5d4a8b4f3171d3cb96b64955ba653d72506a5": {
     "url": "DDGeopolitics/201986",
     "title": "Zelensky Expresses Readiness to Step Down and Forego Future Elections to Secure Peace with Russia",
@@ -58,6 +103,11 @@
     "url": "thecradlemedia/72432",
     "title": "Legal Experts Question European Compliance With ICC Arrest Warrants for Netanyahu",
     "published": "2026-12-16T02:03:23.467254+00:00"
+  },
+  "194a3ad2325cc19b7b7af939d239bc9816c8081945e4b50f1ae927d665a9b9f0": {
+    "url": "https://rt-english.com/news/650207-trump-zelensky-hold-elections/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Trump tells Zelensky to stop talking and hold elections (VIDEO)",
+    "published": "2026-12-15T23:33:39+00:00"
   },
   "04052474ccd858a7d3ccd724a6c8d7830d16819a6ba903494fa99fe8f3c5f928": {
     "url": "https://english.almanar.com.lb/article/163482/",
@@ -698,55 +748,5 @@
     "url": "https://rt-english.com/news/649761-idf-hamas-military-chief-ceasefire/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
     "title": "IDF kills Hamas military chief in Gaza strike despite \u2018ceasefire\u2019",
     "published": "2026-12-07T08:00:18+00:00"
-  },
-  "54b1a46a692936beb4f749047ec6b1514278b3ebe3ea534dff55c2a9d98c3444": {
-    "url": "https://en.mehrnews.com/news/249961/Israeli-air-strike-kills-two-Palestinians-in-central-Gaza",
-    "title": "Israeli air strike kills two Palestinians in central Gaza",
-    "published": "2026-12-07T05:30:00+00:00"
-  },
-  "6c117a6cf91e077f75444b49f92da17a204edf8f6b1712dd6315f7dba6f2296c": {
-    "url": "https://en.mehrnews.com/news/249959/Iran-president-hails-neighbors-ECO-summit-presence",
-    "title": "Iran president hails neighbors' ECO summit presence",
-    "published": "2026-12-07T05:10:41+00:00"
-  },
-  "d10cc7f9b61301ca17deea571f6ccd5550408fc04800c9701b928c69f4de4ac2": {
-    "url": "QudsNen/247628",
-    "title": "Israeli Airstrike on Gaza City Residential Building Kills Two",
-    "published": "2026-12-07T03:10:43.516136+00:00"
-  },
-  "52543eba6d4b086c08169324df6d2e7b6e0fec65ff0bfe889af8287aa02a4ea1": {
-    "url": "QudsNen/247634",
-    "title": "Jennifer Lawrence Condemns Gaza Conflict as Genocide and Warns of Eroding US Civic Integrity",
-    "published": "2026-12-07T03:09:53.199311+00:00"
-  },
-  "0cfc33d49e4e63aeb17ded6a6418fb44b0a0e18b602347ff5768cf88a8ffd5db": {
-    "url": "Middle_East_Spectator/38527",
-    "title": "CENTCOM Confirms Friendly Fire Incident Behind US F-16 Fighter Jet Crash",
-    "published": "2026-12-07T03:07:58.041205+00:00"
-  },
-  "2a33d6d70b90427dcbb5671f4145cf7d0eaba2ff7b30e1de783f9dc9b58b8313": {
-    "url": "Middle_East_Spectator/38528",
-    "title": "Hezbollah-Backed Protesters Block Beirut Airport Highway with Rubble Barricades",
-    "published": "2026-12-07T03:07:56.004687+00:00"
-  },
-  "4ff03322fa26c014898c7f3ced49a0800d0ac7139f46f9e95261881d377e03b5": {
-    "url": "Middle_East_Spectator/38529",
-    "title": "Hezbollah to Enforce Total Road Closures and Lockdown in Beirut Following Morning Prayers",
-    "published": "2026-12-07T03:07:15.994406+00:00"
-  },
-  "cd6f763a057ddf5597a47378962b29adb3edee09375ba337259734bb0f1bb242": {
-    "url": "Middle_East_Spectator/38531",
-    "title": "Hezbollah Internal Security Intervenes to Prevent Clashes Between Supporters and Lebanese Army",
-    "published": "2026-12-07T03:07:14.053939+00:00"
-  },
-  "add6f244ca9bcfff2e518ef0918fdf01f2413571223b9bb723ba7fe4e9a283a9": {
-    "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-    "title": "US military launches another boat strike in Caribbean Sea, killing two",
-    "published": "2026-12-07T00:40:11+00:00"
-  },
-  "f8e62d00d2a363ded0fb4d27229c1cee8bad5c981be32f9c5409691e9c233290": {
-    "url": "QudsNen/247608",
-    "title": "Israeli Police Clash with Residents During Wadi Al-Na'am Raid in the Negev",
-    "published": "2026-12-06T21:46:14.939303+00:00"
   }
 }

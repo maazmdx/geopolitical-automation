@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7480,
+  "total_calls": 7484,
   "tiers": {
     "groq": 6056,
-    "gemini": 1424
+    "gemini": 1428
   },
   "log": [
-    {
-      "timestamp": "2026-12-01T18:51:56.097115+00:00",
-      "tier": "gemini",
-      "article": "60 Riyadh-backed militiamen killed, 150 injured across Saudi border: report"
-    },
-    {
-      "timestamp": "2026-12-01T18:52:29.626367+00:00",
-      "tier": "gemini",
-      "article": "UN finds evidence of Israeli war crimes in Lebanon carried out since March"
-    },
-    {
-      "timestamp": "2026-12-01T18:53:06.705774+00:00",
-      "tier": "gemini",
-      "article": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test"
-    },
-    {
-      "timestamp": "2026-12-01T18:53:34.688984+00:00",
-      "tier": "gemini",
-      "article": "IRGC Navy says it maintains full intelligence and operational control over Strait of Hormuz"
-    },
     {
       "timestamp": "2026-12-02T15:59:30.705966+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-16T02:03:16.118996+00:00",
       "tier": "gemini",
       "article": "Belal gas field platform being prepared for operation"
+    },
+    {
+      "timestamp": "2026-12-16T22:57:19.520076+00:00",
+      "tier": "gemini",
+      "article": "Denmark Signs $238M Deal for Joint Strike Missiles to Arm Its F-35s"
+    },
+    {
+      "timestamp": "2026-12-16T22:57:36.965181+00:00",
+      "tier": "gemini",
+      "article": "Israeli strike kills four UN peacekeepers in Syria: What we know"
+    },
+    {
+      "timestamp": "2026-12-16T22:57:53.716777+00:00",
+      "tier": "gemini",
+      "article": "Yedioth Ahronoth: Two killed and 15 wounded\u2014including four in serious condition\u2014following a strike on a United Nations facility in southern Syria - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-16T22:58:11.550831+00:00",
+      "tier": "gemini",
+      "article": "Trump tells Zelensky to stop talking and hold elections (VIDEO)"
     }
   ]
 }
