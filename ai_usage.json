@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7488,
+  "total_calls": 7492,
   "tiers": {
     "groq": 6056,
-    "gemini": 1432
+    "gemini": 1436
   },
   "log": [
-    {
-      "timestamp": "2026-12-03T18:02:12.711939+00:00",
-      "tier": "gemini",
-      "article": "Four killed in Russian attack on Kyiv shopping centre"
-    },
-    {
-      "timestamp": "2026-12-03T18:02:33.959093+00:00",
-      "tier": "gemini",
-      "article": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia"
-    },
-    {
-      "timestamp": "2026-12-03T18:02:54.485389+00:00",
-      "tier": "gemini",
-      "article": "Houthi Strike Kills Syrian Officers Deployed in Saudi Mission: Reuters - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-03T18:03:17.151643+00:00",
-      "tier": "gemini",
-      "article": "Why are full-time employed Americans turning to food banks?"
-    },
     {
       "timestamp": "2026-12-04T09:36:34.527001+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-17T05:06:29.918642+00:00",
       "tier": "gemini",
       "article": "Lebanon: Unrest challenges government\u2019s pledge to disarm Hezbollah"
+    },
+    {
+      "timestamp": "2026-12-17T12:37:23.599984+00:00",
+      "tier": "gemini",
+      "article": "Ukraine uses transport warfare, double strikes in terror play \u2014 Russian envoy to OSCE"
+    },
+    {
+      "timestamp": "2026-12-17T12:37:43.085158+00:00",
+      "tier": "gemini",
+      "article": "Europe\u2019s Glue: NATO 3.0 and the Risk of Fragmentation"
+    },
+    {
+      "timestamp": "2026-12-17T12:38:02.052376+00:00",
+      "tier": "gemini",
+      "article": "US Army Awards $5.38B Hardware Integration Contract for Redstone Prototype Facility"
+    },
+    {
+      "timestamp": "2026-12-17T12:38:22.236179+00:00",
+      "tier": "gemini",
+      "article": "Iran at IMO calls for immediate end to naval blockade, U.S. accountability"
     }
   ]
 }
