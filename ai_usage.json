@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7496,
+  "total_calls": 7500,
   "tiers": {
     "groq": 6056,
-    "gemini": 1440
+    "gemini": 1444
   },
   "log": [
-    {
-      "timestamp": "2026-12-04T18:50:04.465464+00:00",
-      "tier": "gemini",
-      "article": "Syrian navy chief killed in reported Ansarallah strike at Saudi base"
-    },
-    {
-      "timestamp": "2026-12-04T18:50:33.413603+00:00",
-      "tier": "gemini",
-      "article": "Death toll from protests in Indonesia rises to 62 \u2014 agency"
-    },
-    {
-      "timestamp": "2026-12-04T18:50:54.375394+00:00",
-      "tier": "gemini",
-      "article": "US general outlines Gaza peacekeeping deployment of 500 troops"
-    },
-    {
-      "timestamp": "2026-12-05T02:20:35.694451+00:00",
-      "tier": "gemini",
-      "article": "Iran exposes limits of US air defenses, drives West Asia &#039;missile race&#039;: Report"
-    },
     {
       "timestamp": "2026-12-05T02:20:55.902269+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-17T18:54:17.913421+00:00",
       "tier": "gemini",
       "article": "What are we waiting for?"
+    },
+    {
+      "timestamp": "2026-12-17T23:25:58.650561+00:00",
+      "tier": "gemini",
+      "article": "Germany goes on year-end \u20ac20 billion military shopping spree: new Taurus missile and more Leopard tanks"
+    },
+    {
+      "timestamp": "2026-12-17T23:26:15.817308+00:00",
+      "tier": "gemini",
+      "article": "Iran prepares for a long war that tests the limits of US power"
+    },
+    {
+      "timestamp": "2026-12-17T23:26:34.868930+00:00",
+      "tier": "gemini",
+      "article": "Syria records over 5,000 Israeli violations in two years \u2014 foreign minister"
+    },
+    {
+      "timestamp": "2026-12-17T23:26:55.000945+00:00",
+      "tier": "gemini",
+      "article": "Four tankers burn near Hormuz in single afternoon \u2013 Iran (VIDEO)"
     }
   ]
 }
