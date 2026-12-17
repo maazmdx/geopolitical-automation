@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7492,
+  "total_calls": 7496,
   "tiers": {
     "groq": 6056,
-    "gemini": 1436
+    "gemini": 1440
   },
   "log": [
-    {
-      "timestamp": "2026-12-04T09:36:34.527001+00:00",
-      "tier": "gemini",
-      "article": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
-    },
-    {
-      "timestamp": "2026-12-04T09:36:52.727356+00:00",
-      "tier": "gemini",
-      "article": "Four civilians killed, eight injured in Ukrainian overnight attack on Kherson Region"
-    },
-    {
-      "timestamp": "2026-12-04T09:37:16.635039+00:00",
-      "tier": "gemini",
-      "article": "IRGC Navy: Tanker suffers explosion after hitting sea mine in Strait of Hormuz"
-    },
-    {
-      "timestamp": "2026-12-04T18:49:43.134476+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian strikes on LPR leave one civilian killed, three injured \u2014 LPR head"
-    },
     {
       "timestamp": "2026-12-04T18:50:04.465464+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-17T12:38:22.236179+00:00",
       "tier": "gemini",
       "article": "Iran at IMO calls for immediate end to naval blockade, U.S. accountability"
+    },
+    {
+      "timestamp": "2026-12-17T18:53:17.249676+00:00",
+      "tier": "gemini",
+      "article": "Ukraine attacked area around Zaporozhye nuclear plant and Energodar 31 times last month"
+    },
+    {
+      "timestamp": "2026-12-17T18:53:36.537252+00:00",
+      "tier": "gemini",
+      "article": "Russian forces to receive new S-500, Pantsir surface-to-air missile systems \u2014 Belousov"
+    },
+    {
+      "timestamp": "2026-12-17T18:53:56.299172+00:00",
+      "tier": "gemini",
+      "article": "Russia\u2019s Svod system to cut \u2018detection-strike\u2019 cycle for troops twofold \u2014 defense chief"
+    },
+    {
+      "timestamp": "2026-12-17T18:54:17.913421+00:00",
+      "tier": "gemini",
+      "article": "What are we waiting for?"
     }
   ]
 }
