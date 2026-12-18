@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7504,
+  "total_calls": 7508,
   "tiers": {
     "groq": 6056,
-    "gemini": 1448
+    "gemini": 1452
   },
   "log": [
-    {
-      "timestamp": "2026-12-05T13:04:08.263668+00:00",
-      "tier": "gemini",
-      "article": "US F-16s shoots down one of their own in Hormuz Strait: spox"
-    },
-    {
-      "timestamp": "2026-12-05T13:04:27.507065+00:00",
-      "tier": "gemini",
-      "article": "At least 31 Ukrainian drones downed over Kursk Region, six injured in attacks \u2014 governor"
-    },
-    {
-      "timestamp": "2026-12-05T13:04:48.488153+00:00",
-      "tier": "gemini",
-      "article": "Tehran ECO summit to strenghten regional cooperation"
-    },
-    {
-      "timestamp": "2026-12-05T21:47:33.230831+00:00",
-      "tier": "gemini",
-      "article": "Fort Hood shooter Nidal Hasan executed by firing squad"
-    },
     {
       "timestamp": "2026-12-05T21:47:52.455764+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-18T04:32:54.641211+00:00",
       "tier": "gemini",
       "article": "IRGC Navy: Four oil tankers explode east and west of Strait of Hormuz"
+    },
+    {
+      "timestamp": "2026-12-18T12:13:44.511701+00:00",
+      "tier": "gemini",
+      "article": "Nepal\u2019s FM to Visit Zionist entity, Syria after UN Peacekeepers Killed in Israeli Strike - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-18T12:14:05.505896+00:00",
+      "tier": "gemini",
+      "article": "US military strike on boat in the Caribbean kills three people"
+    },
+    {
+      "timestamp": "2026-12-18T12:14:25.752057+00:00",
+      "tier": "gemini",
+      "article": "Russian troops deliver 14 precision strikes on Ukrainian military sites over week"
+    },
+    {
+      "timestamp": "2026-12-18T12:14:47.913275+00:00",
+      "tier": "gemini",
+      "article": "NATO aircraft resumes reconnaissance flights near Polish-Ukrainian border"
     }
   ]
 }
