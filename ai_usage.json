@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7512,
+  "total_calls": 7516,
   "tiers": {
     "groq": 6056,
-    "gemini": 1456
+    "gemini": 1460
   },
   "log": [
-    {
-      "timestamp": "2026-12-06T03:03:27.128843+00:00",
-      "tier": "gemini",
-      "article": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day"
-    },
-    {
-      "timestamp": "2026-12-06T03:03:46.737434+00:00",
-      "tier": "gemini",
-      "article": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel \u2014 top brass"
-    },
-    {
-      "timestamp": "2026-12-06T03:04:05.643457+00:00",
-      "tier": "gemini",
-      "article": "US reports successful rescue of crashed fighter jet\u2019s pilot"
-    },
-    {
-      "timestamp": "2026-12-06T12:59:59.467316+00:00",
-      "tier": "gemini",
-      "article": "Hamas military chief killed in overnight Gaza strike"
-    },
     {
       "timestamp": "2026-12-06T13:00:16.583420+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-18T18:43:02.366746+00:00",
       "tier": "gemini",
       "article": "Israel orders West Bank outpost removals, plans detention of violent settlers"
+    },
+    {
+      "timestamp": "2026-12-18T23:26:50.464119+00:00",
+      "tier": "gemini",
+      "article": "Iranian facility beneath Mount Pickaxe can withstand even nuclear strike \u2014 MP"
+    },
+    {
+      "timestamp": "2026-12-18T23:27:15.011759+00:00",
+      "tier": "gemini",
+      "article": "Protesters rally outside Israeli Embassy in Kathmandu"
+    },
+    {
+      "timestamp": "2026-12-18T23:27:32.092875+00:00",
+      "tier": "gemini",
+      "article": "US Army Hires Raytheon for Qatar Patriot Depot Work and Training"
+    },
+    {
+      "timestamp": "2026-12-18T23:27:52.907408+00:00",
+      "tier": "gemini",
+      "article": "Four violating tankers catch fire in Strait of Hormuz in one day: IRGC Navy"
     }
   ]
 }
