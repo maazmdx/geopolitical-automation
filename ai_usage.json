@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7508,
+  "total_calls": 7512,
   "tiers": {
     "groq": 6056,
-    "gemini": 1452
+    "gemini": 1456
   },
   "log": [
-    {
-      "timestamp": "2026-12-05T21:47:52.455764+00:00",
-      "tier": "gemini",
-      "article": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution"
-    },
-    {
-      "timestamp": "2026-12-05T21:48:10.124529+00:00",
-      "tier": "gemini",
-      "article": "IRGC unveils upgraded Paveh cruise missile with swarm-attack capability"
-    },
-    {
-      "timestamp": "2026-12-05T21:48:29.699252+00:00",
-      "tier": "gemini",
-      "article": "US F-16 goes down near Iran, pilot rescued by drone boat"
-    },
-    {
-      "timestamp": "2026-12-06T03:03:07.610384+00:00",
-      "tier": "gemini",
-      "article": "Kiev uses UK\u2019s Skynet satellites to strike Novorossiya and Crimea \u2014 expert"
-    },
     {
       "timestamp": "2026-12-06T03:03:27.128843+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-18T12:14:47.913275+00:00",
       "tier": "gemini",
       "article": "NATO aircraft resumes reconnaissance flights near Polish-Ukrainian border"
+    },
+    {
+      "timestamp": "2026-12-18T18:41:59.465703+00:00",
+      "tier": "gemini",
+      "article": "Nepalis protest Israeli strike that killed four UN peacekeepers in Syria"
+    },
+    {
+      "timestamp": "2026-12-18T18:42:21.125651+00:00",
+      "tier": "gemini",
+      "article": "Four civilians killed, 28 wounded this week in Ukrainian attacks on Kherson Region"
+    },
+    {
+      "timestamp": "2026-12-18T18:42:43.509965+00:00",
+      "tier": "gemini",
+      "article": "RTX awards subcontract to GM for Tomahawk missile components"
+    },
+    {
+      "timestamp": "2026-12-18T18:43:02.366746+00:00",
+      "tier": "gemini",
+      "article": "Israel orders West Bank outpost removals, plans detention of violent settlers"
     }
   ]
 }
