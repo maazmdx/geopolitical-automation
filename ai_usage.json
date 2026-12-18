@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7500,
+  "total_calls": 7504,
   "tiers": {
     "groq": 6056,
-    "gemini": 1444
+    "gemini": 1448
   },
   "log": [
-    {
-      "timestamp": "2026-12-05T02:20:55.902269+00:00",
-      "tier": "gemini",
-      "article": "Arab coalition takes down Houthi ballistic missile flying toward Riyadh"
-    },
-    {
-      "timestamp": "2026-12-05T02:21:16.562274+00:00",
-      "tier": "gemini",
-      "article": "Baqaei to Europe: Where were you when Iran was targeted by US and Israel?"
-    },
-    {
-      "timestamp": "2026-12-05T02:21:41.653681+00:00",
-      "tier": "gemini",
-      "article": "Saudis seek to end support for Aden-based regime"
-    },
-    {
-      "timestamp": "2026-12-05T13:03:48.686660+00:00",
-      "tier": "gemini",
-      "article": "Houthis launch missile strike on Saudi port of Farasan"
-    },
     {
       "timestamp": "2026-12-05T13:04:08.263668+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-17T23:26:55.000945+00:00",
       "tier": "gemini",
       "article": "Four tankers burn near Hormuz in single afternoon \u2013 Iran (VIDEO)"
+    },
+    {
+      "timestamp": "2026-12-18T04:31:57.513080+00:00",
+      "tier": "gemini",
+      "article": "Cuba strengthens defences as US military pressure mounts"
+    },
+    {
+      "timestamp": "2026-12-18T04:32:15.162601+00:00",
+      "tier": "gemini",
+      "article": "Fire destroys more than 200 missiles, 58.5 tonnes of explosives at depot near Kiev in Aug"
+    },
+    {
+      "timestamp": "2026-12-18T04:32:35.671435+00:00",
+      "tier": "gemini",
+      "article": "Seven missing after fire breaks out on tanker off Djibouti's coast"
+    },
+    {
+      "timestamp": "2026-12-18T04:32:54.641211+00:00",
+      "tier": "gemini",
+      "article": "IRGC Navy: Four oil tankers explode east and west of Strait of Hormuz"
     }
   ]
 }
