@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7524,
+  "total_calls": 7528,
   "tiers": {
     "groq": 6056,
-    "gemini": 1468
+    "gemini": 1472
   },
   "log": [
-    {
-      "timestamp": "2026-12-07T03:06:08.011888+00:00",
-      "tier": "gemini",
-      "article": "Houthi drone hits Riyadh\u2019s landmark Al Faisaliah Tower (VIDEO)"
-    },
-    {
-      "timestamp": "2026-12-07T03:06:26.541723+00:00",
-      "tier": "gemini",
-      "article": "Schumer\u2019s victory: The Establishment Strikes Back"
-    },
-    {
-      "timestamp": "2026-12-07T03:06:42.971727+00:00",
-      "tier": "gemini",
-      "article": "VIDEO: New LEGO-style animation on US F-16 fighter jet fate"
-    },
-    {
-      "timestamp": "2026-12-07T14:51:33.662226+00:00",
-      "tier": "gemini",
-      "article": "RT films Libya\u2019s naval buildup after deadly Ukrainian strikes"
-    },
     {
       "timestamp": "2026-12-07T14:51:56.723435+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-19T11:41:20.392204+00:00",
       "tier": "gemini",
       "article": "Russia sees Latvia\u2019s hostility, prepares potential countermeasures \u2014 diplomat"
+    },
+    {
+      "timestamp": "2026-12-19T16:43:10.807018+00:00",
+      "tier": "gemini",
+      "article": "Dozens of Saudi soldiers were killed or injured in three Yemeni strikes on Al-Aqaba Camp, the 11th Saudi Brigade Camp, and the Al-Madaya Power Station in Jizan: military spokesman - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-19T16:43:32.345199+00:00",
+      "tier": "gemini",
+      "article": "Russia strikes electrical substation in Budyatichi in Volyn Region"
+    },
+    {
+      "timestamp": "2026-12-19T16:43:56.507281+00:00",
+      "tier": "gemini",
+      "article": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia"
+    },
+    {
+      "timestamp": "2026-12-19T16:44:15.973371+00:00",
+      "tier": "gemini",
+      "article": "Epstein Files Break Trump\u2019s Grip"
     }
   ]
 }
