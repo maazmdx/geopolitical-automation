@@ -1,4 +1,34 @@
 {
+  "4125aa31f100cbc90473c6b560d6c56369636d3bad5ede9e565fe15bdb2922e0": {
+    "url": "BellumActaNews/179308",
+    "title": "Russian Defense Minister Outlines Strategic Measures to Protect Kaliningrad and Arctic Security",
+    "published": "2026-12-19T04:31:56.935049+00:00"
+  },
+  "4f01138a7d2cc2cdb8d164e02038babe5c6d9c7783c14ae2ad3f901ae554246d": {
+    "url": "BellumActaNews/179309",
+    "title": "Russian Defense Minister Admits Limitations in Global Air Defense Capabilities",
+    "published": "2026-12-19T04:31:21.512190+00:00"
+  },
+  "dd2c8615d982079b1fa263a33eef6806cf802ee1df099eb766f5bfbc10f1c357": {
+    "url": "BellumActaNews/179313",
+    "title": "Doha Hosts National Day Military Parade Featuring International Contingents",
+    "published": "2026-12-19T04:30:31.612584+00:00"
+  },
+  "424ed304fb842bf0856533e9204855fa51be26afe2805f106eaba6c7fda8dce3": {
+    "url": "BellumActaNews/179316",
+    "title": "Cuban Authorities Conduct Air Raid Siren Tests Near Guant\u00e1namo",
+    "published": "2026-12-19T04:29:08.473496+00:00"
+  },
+  "ff3000c3555fcfc9a1056c1a6b6c3f6c32e81e22006ebde5de5715bd98c5e953": {
+    "url": "thecradlemedia/72525",
+    "title": "Declassified Files Reveal Keith Richards Urged Tony Blair to Proceed with 2003 Iraq Invasion",
+    "published": "2026-12-19T04:27:46.512748+00:00"
+  },
+  "f58204aedb15cb6ef363c9d4967fafb54e15a14d1affa58d554560fc73a3c633": {
+    "url": "thecradlemedia/72529",
+    "title": "Israeli Lawmakers Introduce Legislation Offering Financial Incentives for West Bank Palestinian Relocation",
+    "published": "2026-12-19T04:27:43.968356+00:00"
+  },
   "9f3ac31631116313dffc5e3e53acd72899dc3719da717f12a89e77affe4087da": {
     "url": "DDGeopolitics/202355",
     "title": "Russian Drone Strike Disrupts Power Grid in Vinnitsa Oblast",
@@ -94,6 +124,11 @@
     "title": "Israeli Forces Deploy Tear Gas Against Anti-Settlement Protesters Near Ramallah",
     "published": "2026-12-18T12:18:34.481789+00:00"
   },
+  "ddc2fb4b7418a0e910230b054a824765d372a56808747fe1cf5a0d7e02dd9226": {
+    "url": "https://tass.com/defense/2237773",
+    "title": "Rubicon Center FPV drone crews destroy Ukrainian Paladin self-propelled howitzer",
+    "published": "2026-12-18T12:17:20+00:00"
+  },
   "f6876af40b37c4466cfb5cbb613c92caed1e3ba225df245b3aeff8e28c7d8bb1": {
     "url": "Middle_East_Spectator/38655",
     "title": "Israel Conducts Advanced Ballistic Missile Defense Test Feat. Likely Arrow-4 System",
@@ -114,6 +149,11 @@
     "title": "IDF Concludes Unprecedented Multi-Domain Military Exercise in Southern Lebanon",
     "published": "2026-12-18T12:15:06.152699+00:00"
   },
+  "1609b271af0335747c0630345d54bd83c7e5444d68eb4f1b9c17f608a23945da": {
+    "url": "https://www.tehrantimes.com/news/533263/Iran-opens-7th-intl-transport-logistics-exhibition-as-cabinet",
+    "title": "Iran opens 7th intl. transport, logistics exhibition as cabinet weighs comprehensive plan",
+    "published": "2026-12-18T11:48:29+00:00"
+  },
   "73031af99c5c9a14d9f8c5ccc378858f68cc6bb19842ef781a2e442550e97ff3": {
     "url": "https://tass.com/politics/2237751",
     "title": "Russian troops deliver 14 precision strikes on Ukrainian military sites over week",
@@ -124,10 +164,20 @@
     "title": "Nepal\u2019s FM to Visit Zionist entity, Syria after UN Peacekeepers Killed in Israeli Strike - Al-Manar TV Lebanon",
     "published": "2026-12-18T11:10:25+00:00"
   },
+  "85bff69a375dfb3bfe0f6f7280dd8dc6de639fa2b801171e38a1d5c91a4b8eac": {
+    "url": "https://thedefensepost.com/2026/12/18/israeli-probe-shell-peacekeepers/",
+    "title": "Israeli Probe Blames Data Error for Shell That Killed UN Peacekeepers",
+    "published": "2026-12-18T11:04:59+00:00"
+  },
   "8c5bd9afdb336ca02684193e44645d2f32f80ad515b0dcf39ed4fd4ab3fd64be": {
     "url": "https://thedefensepost.com/2026/12/18/raytheon-qatar-patriot-support/",
     "title": "US Army Hires Raytheon for Qatar Patriot Depot Work and Training",
     "published": "2026-12-18T11:04:41+00:00"
+  },
+  "fe8c1d174c7c34976bfdff1dca62912fe36c47d89455bffe36631c20b881d63f": {
+    "url": "https://thedefensepost.com/2026/12/18/lockheed-guam-battle-manager/",
+    "title": "Lockheed to Prototype Battle Manager Linking Guam's 22 Missile Defense Systems",
+    "published": "2026-12-18T11:02:57+00:00"
   },
   "bb4267e3ed0d9ea01cbc7b1ec16aae32602417bd9620b68530d98f0714cc785b": {
     "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
@@ -698,55 +748,5 @@
     "url": "https://www.tehrantimes.com/news/533081/Gaza-Destroyed-by-Israel-abandoned-by-others",
     "title": "Gaza: Destroyed by Israel, abandoned by others",
     "published": "2026-12-12T16:56:26+00:00"
-  },
-  "aaa0b22aa63b77e9414cba1a84dc71a037c0e4bc90af86265a67ac8fce264f54": {
-    "url": "https://www.tehrantimes.com/news/533082/Israel-bombs-Gaza-and-Lebanon-kidnaps-47-Palestinians-in-West",
-    "title": "Israel bombs Gaza and Lebanon, kidnaps 47 Palestinians in West Bank during Eisenkot\u2019s first days",
-    "published": "2026-12-12T16:55:36+00:00"
-  },
-  "db717c2ac455a50e89cde2cbdbd7e45cf7ad77835a95858afa67dece342554cd": {
-    "url": "https://english.almanar.com.lb/article/162322/",
-    "title": "IRGC: 59th advanced US MQ-9 reconnaissance and combat drone detected and destroyed after violating Iranian airspace over southern Bushehr - Al-Manar TV Lebanon",
-    "published": "2026-12-12T16:49:08+00:00"
-  },
-  "c74c9f556ce51a20b4ed26b959f9c7f9166c2a9a157b51b0ae729ceb7da13a6e": {
-    "url": "https://rt-english.com/news/650065-watch-deadly-blasts-rock-serbian-plant/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Deadly blasts rock Serbian defense plant (VIDEOS)",
-    "published": "2026-12-12T14:29:28+00:00"
-  },
-  "324c403773b102aaabeacc266e4886c2f0f0555382cb2f07b7aa3d13cf161946": {
-    "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "published": "2026-12-12T12:44:39+00:00"
-  },
-  "2a142748f7f87ce20a0dc322bcbe4a6cdf95d450bdcaff8f93a4ae0fa44b9331": {
-    "url": "https://thedefensepost.com/2026/12/12/japan-nears-completion-of-ship-launched-type-12-long-range-missile/",
-    "title": "Japan Nears Completion of Ship-Launched Type 12 Long-Range Missile",
-    "published": "2026-12-12T10:12:02+00:00"
-  },
-  "df323979dcb5e36dd733a8d67d02bcfb70f2d8fd5d1c5e1ac6e1771e3d97194f": {
-    "url": "BellumActaNews/179197",
-    "title": "\ud83c\uddf7\ud83c\uddf8\ud83d\udca5 \u2014 Over the past minutes, a massive explosion has been reported to have happe",
-    "published": "2026-12-12T09:22:38.341466+00:00"
-  },
-  "88c8524813c6bf17bcda881a2cae13501d20cf56591d6d50de76ae28dfe64f83": {
-    "url": "warmonitors/46976",
-    "title": "Hezbollah Protesters Clash with Motorists on Lebanese Roadway",
-    "published": "2026-12-12T09:22:15.529228+00:00"
-  },
-  "b5bce2de6ceba239596a07f92779b8699014a2212241a11657472321aca25340": {
-    "url": "DDGeopolitics/201560",
-    "title": "Explosions Detonate at Military Munitions Factory Near Belgrade",
-    "published": "2026-12-12T09:18:46.146912+00:00"
-  },
-  "38878c4ae095069dfdfed349c330c64452c03f1c9d82deec01b9ff2ea7614a8f": {
-    "url": "DDGeopolitics/201566",
-    "title": "Russian Drone Strikes Target Ukrainian Telecom Infrastructure and Power Substation",
-    "published": "2026-12-12T09:18:23.540583+00:00"
-  },
-  "bc15b1658477c0114ff6bb2b8d6d8cf8a6a707eb05c8607ff0edbb5262dcacd1": {
-    "url": "thecradlemedia/72274",
-    "title": "US Defense Officials Express Concern Over Iranian Exploitation of Seized Naval Drone",
-    "published": "2026-12-12T09:16:30.387265+00:00"
   }
 }

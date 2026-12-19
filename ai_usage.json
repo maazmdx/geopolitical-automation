@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7516,
+  "total_calls": 7520,
   "tiers": {
     "groq": 6056,
-    "gemini": 1460
+    "gemini": 1464
   },
   "log": [
-    {
-      "timestamp": "2026-12-06T13:00:16.583420+00:00",
-      "tier": "gemini",
-      "article": "Israeli army strikes Hamas military chief Nafez Sabih in Gaza \u2014 Netanyahu\u2019s office"
-    },
-    {
-      "timestamp": "2026-12-06T13:00:35.878836+00:00",
-      "tier": "gemini",
-      "article": "WHO warns violence in DRC making it \u2018nearly impossible\u2019 to contain Ebola"
-    },
-    {
-      "timestamp": "2026-12-06T13:00:53.062443+00:00",
-      "tier": "gemini",
-      "article": "Russia views US actions realistically, prioritizes people in Ukraine settlement \u2014 Lavrov"
-    },
-    {
-      "timestamp": "2026-12-06T21:40:26.638525+00:00",
-      "tier": "gemini",
-      "article": "Gazans Bid Farewell to Al-Qassam Commander as Israeli Airstrike Targets Residential Building - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-12-06T21:40:47.388151+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-18T23:27:52.907408+00:00",
       "tier": "gemini",
       "article": "Four violating tankers catch fire in Strait of Hormuz in one day: IRGC Navy"
+    },
+    {
+      "timestamp": "2026-12-19T04:26:39.364521+00:00",
+      "tier": "gemini",
+      "article": "Rubicon Center FPV drone crews destroy Ukrainian Paladin self-propelled howitzer"
+    },
+    {
+      "timestamp": "2026-12-19T04:26:59.189153+00:00",
+      "tier": "gemini",
+      "article": "Lockheed to Prototype Battle Manager Linking Guam's 22 Missile Defense Systems"
+    },
+    {
+      "timestamp": "2026-12-19T04:27:16.227844+00:00",
+      "tier": "gemini",
+      "article": "Israeli Probe Blames Data Error for Shell That Killed UN Peacekeepers"
+    },
+    {
+      "timestamp": "2026-12-19T04:27:35.311784+00:00",
+      "tier": "gemini",
+      "article": "Iran opens 7th intl. transport, logistics exhibition as cabinet weighs comprehensive plan"
     }
   ]
 }
