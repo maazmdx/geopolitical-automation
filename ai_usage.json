@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7520,
+  "total_calls": 7524,
   "tiers": {
     "groq": 6056,
-    "gemini": 1464
+    "gemini": 1468
   },
   "log": [
-    {
-      "timestamp": "2026-12-06T21:40:47.388151+00:00",
-      "tier": "gemini",
-      "article": "Houthi drone strikes iconic Riyadh tower"
-    },
-    {
-      "timestamp": "2026-12-06T21:41:04.362228+00:00",
-      "tier": "gemini",
-      "article": "Houthis claim responsibility for attack on Riyadh\u2019s Al Faisaliah Tower"
-    },
-    {
-      "timestamp": "2026-12-06T21:41:23.897024+00:00",
-      "tier": "gemini",
-      "article": "CIA head says US needs no peace deal with Iran"
-    },
-    {
-      "timestamp": "2026-12-07T03:05:51.327033+00:00",
-      "tier": "gemini",
-      "article": "US military launches another boat strike in Caribbean Sea, killing two"
-    },
     {
       "timestamp": "2026-12-07T03:06:08.011888+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-19T04:27:35.311784+00:00",
       "tier": "gemini",
       "article": "Iran opens 7th intl. transport, logistics exhibition as cabinet weighs comprehensive plan"
+    },
+    {
+      "timestamp": "2026-12-19T11:40:24.736443+00:00",
+      "tier": "gemini",
+      "article": "Russian forces strike Ukrainian army\u2019s transport, energy sites over past day \u2014 top brass"
+    },
+    {
+      "timestamp": "2026-12-19T11:40:43.608308+00:00",
+      "tier": "gemini",
+      "article": "Houthis strike power distribution station in southwestern Saudi Arabia"
+    },
+    {
+      "timestamp": "2026-12-19T11:41:01.691154+00:00",
+      "tier": "gemini",
+      "article": "E4+R4 countries call for de-escalation around Iran, ensuring free navigation"
+    },
+    {
+      "timestamp": "2026-12-19T11:41:20.392204+00:00",
+      "tier": "gemini",
+      "article": "Russia sees Latvia\u2019s hostility, prepares potential countermeasures \u2014 diplomat"
     }
   ]
 }
