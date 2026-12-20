@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7536,
+  "total_calls": 7540,
   "tiers": {
     "groq": 6056,
-    "gemini": 1480
+    "gemini": 1484
   },
   "log": [
-    {
-      "timestamp": "2026-12-08T17:52:55.003723+00:00",
-      "tier": "gemini",
-      "article": "Nigeria Orders Military Offensive as Plateau Death Toll Rises to 98"
-    },
-    {
-      "timestamp": "2026-12-08T17:53:23.604395+00:00",
-      "tier": "gemini",
-      "article": "Army Chief: Any new war will bring attacks on enemy in region and beyond"
-    },
-    {
-      "timestamp": "2026-12-09T03:26:40.096709+00:00",
-      "tier": "gemini",
-      "article": "Two dozen people injured in Saudi coalition strike on power substation in Sanaa"
-    },
-    {
-      "timestamp": "2026-12-09T03:27:00.067693+00:00",
-      "tier": "gemini",
-      "article": "Houthi missile attack on Riyadh\u2019s Kingdom Tower in Saudi Arabia injures 13"
-    },
     {
       "timestamp": "2026-12-09T03:27:16.974893+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-20T00:35:44.873124+00:00",
       "tier": "gemini",
       "article": "All flights grounded at LA Airport after radar glitch: report"
+    },
+    {
+      "timestamp": "2026-12-20T07:45:37.980623+00:00",
+      "tier": "gemini",
+      "article": "\u201cI Wasn\u2019t Even Two\u201d: Iran mourns its youngest war victims on birthday of slain girl"
+    },
+    {
+      "timestamp": "2026-12-20T07:45:57.068133+00:00",
+      "tier": "gemini",
+      "article": "Iranians Rally in Support of Hezbollah - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-20T07:46:16.097787+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian drone kills man, injures five people in Bryansk Region"
+    },
+    {
+      "timestamp": "2026-12-20T07:46:35.583983+00:00",
+      "tier": "gemini",
+      "article": "2 tankers violating navigation restriction exploded in Hormuz"
     }
   ]
 }

@@ -1,4 +1,34 @@
 {
+  "a15a88ab6abf5d6fae222ec7f3b4842a57774b85bdca7cae1b62a713aa23d606": {
+    "url": "BellumActaNews/179335",
+    "title": "US Vice President JD Vance Addresses AmericaFest 2026",
+    "published": "2026-12-20T07:50:07.126334+00:00"
+  },
+  "1c1175b7c5804aaf44433e7b0a697c7fed2a792278735c124c2a161b9fa78f97": {
+    "url": "DDGeopolitics/202521",
+    "title": "Basra Protests Erupt as Iraqi Government Moves to Disband Kataib Hezbollah Militias",
+    "published": "2026-12-20T07:49:36.138727+00:00"
+  },
+  "e4e5d2e506cd74fcfb94082fa109ff5329083d1aae6afdd54728f950a318b19e": {
+    "url": "DDGeopolitics/202530",
+    "title": "Historical Discrepancy Noted in JD Vance Statements Regarding WWII and the Cold War",
+    "published": "2026-12-20T07:48:46.812345+00:00"
+  },
+  "786cb8c27e2c34b73dcf6f9a644d33c820739bbfab42a256ffa14bf20b922c65": {
+    "url": "DDGeopolitics/202532",
+    "title": "Netanyahu Claims Existential Threat to Israel Amid Tel Aviv Highway Protests",
+    "published": "2026-12-20T07:48:16.880901+00:00"
+  },
+  "20053b1a70709cab91cbdd0c4e6acc2cc452f70d0f7164bcd05f2e1c49c8de08": {
+    "url": "Middle_East_Spectator/38646",
+    "title": "Iraqi Counter-Terrorism Forces Raid Militia Depots in Baghdad and Seize Advanced Armaments",
+    "published": "2026-12-20T07:46:43.530017+00:00"
+  },
+  "3dd1f201217cc6e637748d498602401170afa545fd5c5df56c4ce67b106b54be": {
+    "url": "Middle_East_Spectator/38661",
+    "title": "Iraqi Counter-Terrorism Forces Seize Major Arsenal Intended for Pro-Iranian Militias",
+    "published": "2026-12-20T07:46:41.265013+00:00"
+  },
   "149c03a8695477f791aebb7cee588b452f981f93b3057d1ee8e8818b2895f4d8": {
     "url": "DDGeopolitics/202540",
     "title": "Civil Unrest and Highway Fires Erupt Among Pro-Netanyahu Demonstrators in Tel Aviv",
@@ -84,6 +114,16 @@
     "title": "Lebanese Health Ministry Reports Two Martyrs in Ongoing Israeli Attacks - Al-Manar TV Lebanon",
     "published": "2026-12-19T18:22:26+00:00"
   },
+  "e0cd2acc1855acfa536c3fff7d2309024519ebbfdc18cf0651cf4a25112bd2a6": {
+    "url": "https://tass.com/defense/2238347",
+    "title": "Ukrainian drone kills man, injures five people in Bryansk Region",
+    "published": "2026-12-19T17:56:14+00:00"
+  },
+  "6f67a0a241b8d24d05164e13e6cae63949575d31ea7b0a8069f76b21c6c28dd6": {
+    "url": "https://www.tehrantimes.com/news/533326/I-Wasn-t-Even-Two-Iran-mourns-its-youngest-war-victims-on",
+    "title": "\u201cI Wasn\u2019t Even Two\u201d: Iran mourns its youngest war victims on birthday of slain girl",
+    "published": "2026-12-19T17:48:02+00:00"
+  },
   "ff800f1e54ae723b5846d098a72e35e73ef180d50e01e824b10306b1072c2c8e": {
     "url": "https://english.almanar.com.lb/article/164922/",
     "title": "Lebanese Ministry of Public Health: Two citizens were killed in an Israeli enemy airstrike on the town of Al-Jarmaq, in the Marjeyoun District - Al-Manar TV Lebanon",
@@ -118,6 +158,11 @@
     "url": "thecradlemedia/72572",
     "title": "Reports Emerge of Record Destruction and Corruption Charges Facing Netanyahu",
     "published": "2026-12-19T16:44:24.897396+00:00"
+  },
+  "775e4308f35f16cf5e1c85fa66c6f7c6f572026d4bf85368fdaa1441766fb5a5": {
+    "url": "https://english.almanar.com.lb/article/164892/",
+    "title": "Iranians Rally in Support of Hezbollah - Al-Manar TV Lebanon",
+    "published": "2026-12-19T16:43:25+00:00"
   },
   "2055126425f89ec78ac77305b6c6ca56a3e85c52aa8c22966c72dffade5bc239": {
     "url": "https://tass.com/defense/2238331",
@@ -168,6 +213,11 @@
     "url": "https://tass.com/defense/2238279",
     "title": "Russian forces strike Ukrainian army\u2019s transport, energy sites over past day \u2014 top brass",
     "published": "2026-12-19T10:57:56+00:00"
+  },
+  "910009a61a948780861c4a0f8228bc8fe5db10603dc950357c6648794287ef57": {
+    "url": "https://en.mehrnews.com/news/250211/2-tankers-violating-navigation-restriction-exploded-in-Hormuz",
+    "title": "2 tankers violating navigation restriction exploded in Hormuz",
+    "published": "2026-12-19T08:19:46+00:00"
   },
   "329fd703f043b8a2b01bfc9385566cbcd08d317b82013b647c30232dbe34ac14": {
     "url": "https://en.mehrnews.com/news/250207/All-flights-grounds-as-LA-Airport-after-radar-glitch-report",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72456",
     "title": "Israeli Artillery Strike Hits UN Facility Near Mount Hermon in Southern Syria",
     "published": "2026-12-16T15:11:30.640307+00:00"
-  },
-  "69a147570e30832712e8b3f39cc459081602065fb2d3785cfebb42847a404e2a": {
-    "url": "https://thedefensepost.com/2026/12/16/denmark-joint-strike-missiles/",
-    "title": "Denmark Signs $238M Deal for Joint Strike Missiles to Arm Its F-35s",
-    "published": "2026-12-16T14:58:29+00:00"
-  },
-  "9f4b44913fdfbf53be52a8cd4c8c155a643e1a1d5b80e62ba371f577b2125bab": {
-    "url": "https://thedefensepost.com/2026/12/16/russia-plans-killings-defense-industry-leaders/",
-    "title": "Denmark Says Russia Plans Killings of European Defense Industry Leaders",
-    "published": "2026-12-16T14:57:59+00:00"
-  },
-  "d0de5ebe98d278f11797e1b6dd1a58be79c4452b1621f1a1372e8c1a083480a2": {
-    "url": "https://www.tehrantimes.com/news/533233/Iran-at-IMO-calls-for-immediate-end-to-naval-blockade-U-S-accountability",
-    "title": "Iran at IMO calls for immediate end to naval blockade, U.S. accountability",
-    "published": "2026-12-16T14:04:42+00:00"
-  },
-  "d19184c45acc20263581a0e682be133caa8dfde227588b4adcb3935ac48c655e": {
-    "url": "https://thecradle.co/articles-id/41612",
-    "title": "Iran vows to break US naval siege by force, warns of \u2018pre-emptive\u2019 strikes",
-    "published": "2026-12-16T12:12:51+00:00"
-  },
-  "63fc7f2de7a1dd9ed3b2cc556e81ed33e80a8eacab9d9f4541b3c99cd3bf4749": {
-    "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-    "title": "Lebanon: Unrest challenges government\u2019s pledge to disarm Hezbollah",
-    "published": "2026-12-16T06:09:13+00:00"
-  },
-  "3fc427669771b466f99a475fd2d5d4a8b4f3171d3cb96b64955ba653d72506a5": {
-    "url": "DDGeopolitics/201986",
-    "title": "Zelensky Expresses Readiness to Step Down and Forego Future Elections to Secure Peace with Russia",
-    "published": "2026-12-16T02:08:43.303064+00:00"
-  },
-  "60954aa181accd9038732be13336bc6b96d7d0d9883ebb6802995c7edf4777fb": {
-    "url": "QudsNen/248460",
-    "title": "Israeli Forces Raid West Bank Home and Detain Al Jazeera Journalist Laith Jaar",
-    "published": "2026-12-16T02:06:25.774095+00:00"
-  },
-  "dc723a0020676854e391f27a2e418d81d6beeb07c56a22e734f4896995afb679": {
-    "url": "QudsNen/248468",
-    "title": "Protestors Target TT Electronics Facility in Fairford Over Elbit Systems Supply Chain Ties",
-    "published": "2026-12-16T02:05:23.646747+00:00"
-  },
-  "36c737075a1242e0e5fb17005a0fc7980e91ecb4dd906cf4538c644b185b594c": {
-    "url": "thecradlemedia/72424",
-    "title": "Israeli Airstrike in Central Gaza Kills One and Wounds Several Near Al-Zawayda",
-    "published": "2026-12-16T02:04:17.105401+00:00"
-  },
-  "fe093b2b7e464cf0d796c3d389b920272547643da1b42b2899703652f3336f3a": {
-    "url": "thecradlemedia/72430",
-    "title": "Yemeni Forces Launch Six Strategic Strikes Against Saudi Oil and Military Facilities",
-    "published": "2026-12-16T02:03:28.888070+00:00"
   }
 }
