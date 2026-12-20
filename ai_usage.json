@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7532,
+  "total_calls": 7536,
   "tiers": {
     "groq": 6056,
-    "gemini": 1476
+    "gemini": 1480
   },
   "log": [
-    {
-      "timestamp": "2026-12-08T04:53:10.101470+00:00",
-      "tier": "gemini",
-      "article": "Malaysia's First Littoral Combat Ship May Be Delivered Without Missiles"
-    },
-    {
-      "timestamp": "2026-12-08T04:53:29.340209+00:00",
-      "tier": "gemini",
-      "article": "UNICEF official condemns attacks on children during visit to Iran\u2019s Minab"
-    },
-    {
-      "timestamp": "2026-12-08T04:53:54.883360+00:00",
-      "tier": "gemini",
-      "article": "Iran president hails neighbors' ECO summit presence"
-    },
-    {
-      "timestamp": "2026-12-08T17:52:26.797338+00:00",
-      "tier": "gemini",
-      "article": "Pakistan launches strikes on Afghanistan after deadly mine attack"
-    },
     {
       "timestamp": "2026-12-08T17:52:55.003723+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-19T21:00:47.701197+00:00",
       "tier": "gemini",
       "article": "Germany grants intelligence agencies sweeping sabotage and surveillance powers"
+    },
+    {
+      "timestamp": "2026-12-20T00:34:53.418823+00:00",
+      "tier": "gemini",
+      "article": "Seven killed as Hasina\u2019s supporters clash with Bangladeshi security forces"
+    },
+    {
+      "timestamp": "2026-12-20T00:35:10.559916+00:00",
+      "tier": "gemini",
+      "article": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise"
+    },
+    {
+      "timestamp": "2026-12-20T00:35:27.707328+00:00",
+      "tier": "gemini",
+      "article": "Three survivors rescued after US boat strike in Pacific"
+    },
+    {
+      "timestamp": "2026-12-20T00:35:44.873124+00:00",
+      "tier": "gemini",
+      "article": "All flights grounded at LA Airport after radar glitch: report"
     }
   ]
 }
