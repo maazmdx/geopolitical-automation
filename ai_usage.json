@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7544,
+  "total_calls": 7548,
   "tiers": {
     "groq": 6056,
-    "gemini": 1488
+    "gemini": 1492
   },
   "log": [
-    {
-      "timestamp": "2026-12-09T17:46:17.590928+00:00",
-      "tier": "gemini",
-      "article": "Why Netanyahu\u2019s political career may be far from over despite Eisenkot\u2019s rise"
-    },
-    {
-      "timestamp": "2026-12-10T07:26:32.372332+00:00",
-      "tier": "gemini",
-      "article": "Eight killed, 78 injured in missile and drone attack on Russia's Taganrog"
-    },
-    {
-      "timestamp": "2026-12-10T07:26:49.303403+00:00",
-      "tier": "gemini",
-      "article": "European NATO members unprepared for war with Russia \u2013 Estonia"
-    },
-    {
-      "timestamp": "2026-12-10T07:27:08.461251+00:00",
-      "tier": "gemini",
-      "article": "Zelensky admits effectiveness of Russian strikes on military-industrial complex \u2014 MFA"
-    },
     {
       "timestamp": "2026-12-10T07:27:26.972983+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-20T14:11:52.687430+00:00",
       "tier": "gemini",
       "article": "Russia returned 5,158 people over 18 months through exchanges with Ukraine \u2014 envoy"
+    },
+    {
+      "timestamp": "2026-12-20T19:52:15.120887+00:00",
+      "tier": "gemini",
+      "article": "Two killed in vehicle explosion in Malard\u00a0"
+    },
+    {
+      "timestamp": "2026-12-20T19:52:37.007102+00:00",
+      "tier": "gemini",
+      "article": "Explosion near Tehran kills two in suspected assassination"
+    },
+    {
+      "timestamp": "2026-12-20T19:52:54.593008+00:00",
+      "tier": "gemini",
+      "article": "Yemen targets Jeddah gas facility following wave of Saudi strikes"
+    },
+    {
+      "timestamp": "2026-12-20T19:53:14.516872+00:00",
+      "tier": "gemini",
+      "article": "Saudi Arabia intercepts three vessels carrying contraband for Houthis"
     }
   ]
 }
