@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7548,
+  "total_calls": 7552,
   "tiers": {
     "groq": 6056,
-    "gemini": 1492
+    "gemini": 1496
   },
   "log": [
-    {
-      "timestamp": "2026-12-10T07:27:26.972983+00:00",
-      "tier": "gemini",
-      "article": "Israel aggressive policies 'serious threat to regional peace'"
-    },
-    {
-      "timestamp": "2026-12-11T01:15:46.413645+00:00",
-      "tier": "gemini",
-      "article": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five"
-    },
-    {
-      "timestamp": "2026-12-11T01:16:07.679900+00:00",
-      "tier": "gemini",
-      "article": "EU Strikes Deal on Military Mobility Rules to Speed Troop Movements"
-    },
-    {
-      "timestamp": "2026-12-11T01:16:24.525100+00:00",
-      "tier": "gemini",
-      "article": "EU strikes NATO Schengen deal"
-    },
     {
       "timestamp": "2026-12-11T01:16:43.550620+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-20T19:53:14.516872+00:00",
       "tier": "gemini",
       "article": "Saudi Arabia intercepts three vessels carrying contraband for Houthis"
+    },
+    {
+      "timestamp": "2026-12-20T23:11:07.836503+00:00",
+      "tier": "gemini",
+      "article": "EXTRA Missile: Elbit's Long-Range Artillery Rocket Explained"
+    },
+    {
+      "timestamp": "2026-12-20T23:11:27.090541+00:00",
+      "tier": "gemini",
+      "article": "NORAD Modernization: Canada's Arctic Defense Overhaul Explained"
+    },
+    {
+      "timestamp": "2026-12-20T23:11:45.680104+00:00",
+      "tier": "gemini",
+      "article": "Over 130 ambulances attacked by Ukrainian troops in 2026 \u2014 Russian diplomat"
+    },
+    {
+      "timestamp": "2026-12-20T23:12:19.810154+00:00",
+      "tier": "gemini",
+      "article": "Netanyahu vows to topple Israeli government as Tel Aviv protests turn violent (VIDEOS)"
     }
   ]
 }

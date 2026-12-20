@@ -1,4 +1,44 @@
 {
+  "ce57798bf017709b54decd948ea669f26f0cfdf358e0b1f0a687ab09b7993d29": {
+    "url": "BellumActaNews/179338",
+    "title": "Hezbollah Stages Largest Anti-Government Protest in Beirut Amid Standoff Over Disarmament",
+    "published": "2026-12-20T23:16:33.999413+00:00"
+  },
+  "6040babf17cf411b190b16d3cc11e8a1a3e246a274a4f7da68ca211be065d1f8": {
+    "url": "DDGeopolitics/202614",
+    "title": "Russian Ministry of Defense Reports Drone Strike on Three Military-Logistics Cargo Ships in the Black Sea",
+    "published": "2026-12-20T23:14:45.221421+00:00"
+  },
+  "5ed290de49c2f93f304d1630a8163e5edf7f98156222415ccbd88ef1fd616494": {
+    "url": "DDGeopolitics/202617",
+    "title": "Russian Forces Strike Ukrainian Drone Control Facility in Kramatorsk with FAB-1500 Bombs",
+    "published": "2026-12-20T23:14:18.081378+00:00"
+  },
+  "59b1e4c484e20e77c680713d45feaf24f72038b9d7a450decac521ba2462f333": {
+    "url": "QudsNen/248964",
+    "title": "Palestinian Bus Driver Assaulted by Far-Right Demonstrators Near Yair Golan Residence in Rosh HaAyin",
+    "published": "2026-12-20T23:13:54.132518+00:00"
+  },
+  "28df06051503d164b6d56bbe9d046e0ee428a2f9fd9194e0c7e3f1179032f233": {
+    "url": "thecradlemedia/72585",
+    "title": "Mass Pro-Resistance Demonstration Sweeps Beirut as Hezbollah Leadership Demands US Envoy Expulsion",
+    "published": "2026-12-20T23:12:28.873740+00:00"
+  },
+  "4e07ba989682bfc128ff8af96d28e891e9654336d581a8d0446d7ebc8c7aaf8d": {
+    "url": "thecradlemedia/72586",
+    "title": "One Killed and 16 Wounded in Armed Attack on Demonstrators in Beirut",
+    "published": "2026-12-20T23:12:27.416211+00:00"
+  },
+  "48314790387f03105784b5bd00d839cb01853713c032b0c34e1ad1f5bdb8516c": {
+    "url": "https://thedefensepost.com/2026/12/20/extra-missile-elbits-long-range-artillery-rocket-explained/",
+    "title": "EXTRA Missile: Elbit's Long-Range Artillery Rocket Explained",
+    "published": "2026-12-20T20:05:02+00:00"
+  },
+  "5271977a44c00837759e3473c08d4dfaac68f1a8a6ecb4d4101c2046d1060f4f": {
+    "url": "https://thedefensepost.com/2026/12/20/norad-modernization-canadas-arctic-defense-overhaul-explained/",
+    "title": "NORAD Modernization: Canada's Arctic Defense Overhaul Explained",
+    "published": "2026-12-20T20:05:02+00:00"
+  },
   "56901f65e1cc3d9da2db94902340937527b1381f3740a96a60eb48df7bc4ee11": {
     "url": "DDGeopolitics/202624",
     "title": "Unreleased Footage Shows UAE Air Force F-16E Desert Falcon Downed Over Qeshm Island",
@@ -43,6 +83,11 @@
     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
     "title": "Explosion near Tehran kills two in suspected assassination",
     "published": "2026-12-20T14:58:40+00:00"
+  },
+  "809e4347c7b0051c66fa553dba1d60c308d6a07fc463e36da96407ed87aa8095": {
+    "url": "https://tass.com/defense/2238501",
+    "title": "Over 130 ambulances attacked by Ukrainian troops in 2026 \u2014 Russian diplomat",
+    "published": "2026-12-20T14:48:06+00:00"
   },
   "e7ebd44d041c0f465c02d1368b48a258e1bb17ab1ae83e852f0c3c449f02bd9f": {
     "url": "QudsNen/248924",
@@ -153,6 +198,11 @@
     "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
     "title": "Seven killed as Hasina\u2019s supporters clash with Bangladeshi security forces",
     "published": "2026-12-19T23:46:30+00:00"
+  },
+  "c2b35a6e3a6245e02d4a92d70bf271d68ae60ae563df5b29a659111bcbb8dff5": {
+    "url": "https://rt-english.com/news/650357-netanyahu-israel-protests-clashes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Netanyahu vows to topple Israeli government as Tel Aviv protests turn violent (VIDEOS)",
+    "published": "2026-12-19T23:15:01+00:00"
   },
   "8799887db440f1821ff9a54efeb9d89ab3a89096499bcd8adac3d4f0109c2ce8": {
     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
@@ -698,55 +748,5 @@
     "url": "DDGeopolitics/202160",
     "title": "Kremlin Blames Kyiv for Black Sea Escalation Ahead of High-Level Defense Ministry Briefing",
     "published": "2026-12-17T12:40:26.109070+00:00"
-  },
-  "52deae1095bb70f60f0cdff0d7e4b8850e6524c7eb0474ff627b7c50dd4f4dbc": {
-    "url": "DDGeopolitics/202167",
-    "title": "Fire Breaks Out at Kru\u0161ik Arms Factory Substation in Valjevo Amid String of Serbian Defense Industry Incidents",
-    "published": "2026-12-17T12:39:08.721233+00:00"
-  },
-  "b7a0fcfcc2584702f18cbfca1f5cf93d2b7b8dcd449282e24ede43670e487109": {
-    "url": "thecradlemedia/72471",
-    "title": "Saudi Arabia Conditions Normalization Talks with Israel on Palestinian Statehood Commitment",
-    "published": "2026-12-17T12:38:31.253557+00:00"
-  },
-  "75bcf9245529e614c79560def58e7d56509435be44c8ad753106b2b2f454f27e": {
-    "url": "thecradlemedia/72472",
-    "title": "US Envoy Praises Major Iraqi Energy Deals with Chevron and ExxonMobil as Steps Toward Economic Sovereignty",
-    "published": "2026-12-17T12:38:29.418915+00:00"
-  },
-  "2e61d5761f83f63376738ba1515e4c3208d270c7f3e7036c36c34a7f1cb5e504": {
-    "url": "https://tass.com/politics/2236869",
-    "title": "Ukraine uses transport warfare, double strikes in terror play \u2014 Russian envoy to OSCE",
-    "published": "2026-12-17T12:10:36+00:00"
-  },
-  "ead304bf80d25889ec5b7d9882f3dfa69dabc543fa8b64a977a14ed7b114f16c": {
-    "url": "https://thedefensepost.com/2026/12/17/us-army-hardware-integration/",
-    "title": "US Army Awards $5.38B Hardware Integration Contract for Redstone Prototype Facility",
-    "published": "2026-12-17T12:06:16+00:00"
-  },
-  "0e1e496b8bc0f85ce9ba995c4643e4488921a5882914a3169d5834ba62d8603a": {
-    "url": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
-    "title": "Europe\u2019s Glue: NATO 3.0 and the Risk of Fragmentation",
-    "published": "2026-12-17T08:30:43+00:00"
-  },
-  "fbc3a18535bc4812308d6bd995b26cd68b9c4d3a9304c526ef83a27756063384": {
-    "url": "https://en.irna.ir/news/86352288/IRGC-Navy-Four-oil-tankers-explode-east-and-west-of-Strait-of",
-    "title": "IRGC Navy: Four oil tankers explode east and west of Strait of Hormuz",
-    "published": "2026-12-17T06:34:38+00:00"
-  },
-  "356a3b60f2354d4ea4318cc1474badf0843fd7654cc14aee6f86075c6f2bd5ec": {
-    "url": "CensoredMen/657",
-    "title": "Video Game Developer Calls for Xbox Boycott and Free Palestine Slogan at Industry Awards Ceremony",
-    "published": "2026-12-17T05:12:55.192047+00:00"
-  },
-  "3d88012e2a08bcfbbbc5e625e7debed3627554a9d916fee70303b06aa9daab4a": {
-    "url": "presstv/219170",
-    "title": "Hezbollah Rejects US-Proposed Lebanon Sovereignty Initiative and Warns Against Foreign Deployment",
-    "published": "2026-12-17T05:11:06.282463+00:00"
-  },
-  "9289265685f93eb048813308061f56d9248972f41950bd1d08a554e8f691e452": {
-    "url": "militarywave/26029",
-    "title": "Israeli Strike Hits Near Gaza School Amid Proliferation of Makeshift Educational Tents",
-    "published": "2026-12-17T05:09:36.972590+00:00"
   }
 }
