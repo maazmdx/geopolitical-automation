@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7556,
+  "total_calls": 7559,
   "tiers": {
     "groq": 6056,
-    "gemini": 1500
+    "gemini": 1503
   },
   "log": [
-    {
-      "timestamp": "2026-12-12T09:15:25.631497+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian general killed in Kiev car blast while on way to award ceremony"
-    },
-    {
-      "timestamp": "2026-12-12T09:15:45.172882+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian General Among Four Killed in Kyiv Car Blast: Reports"
-    },
-    {
-      "timestamp": "2026-12-12T09:16:01.720216+00:00",
-      "tier": "gemini",
-      "article": "Israeli Violations Continue: Airstrikes, Artillery and Machine-Gun Fire Hit Southern Lebanon - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-12-12T09:16:21.674768+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-21T04:41:57.336431+00:00",
       "tier": "gemini",
       "article": "Three weeks of Lebanese protests; Hezbollah chief set to speak Sunday"
+    },
+    {
+      "timestamp": "2026-12-21T14:35:43.598216+00:00",
+      "tier": "gemini",
+      "article": "Zelensky Says Another German IRIS-T Air Defense System Has Arrived"
+    },
+    {
+      "timestamp": "2026-12-21T14:36:04.500105+00:00",
+      "tier": "gemini",
+      "article": "Iranian \u2018expert\u2019 killed in a \u2018targeted assassination\u2019: What do we know?"
+    },
+    {
+      "timestamp": "2026-12-21T14:36:21.304150+00:00",
+      "tier": "gemini",
+      "article": "Resistance supporters flood Lebanese capital in largest protest since start of demonstrations"
     }
   ]
 }
