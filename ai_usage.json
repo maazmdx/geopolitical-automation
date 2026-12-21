@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7559,
+  "total_calls": 7563,
   "tiers": {
     "groq": 6056,
-    "gemini": 1503
+    "gemini": 1507
   },
   "log": [
-    {
-      "timestamp": "2026-12-12T09:16:21.674768+00:00",
-      "tier": "gemini",
-      "article": "Two more violating tankers explode in Hormuz: IRGC Navy"
-    },
-    {
-      "timestamp": "2026-12-13T01:53:28.066654+00:00",
-      "tier": "gemini",
-      "article": "Deadly blasts rock Serbian defense plant (VIDEOS)"
-    },
-    {
-      "timestamp": "2026-12-13T01:53:46.575324+00:00",
-      "tier": "gemini",
-      "article": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
-    },
-    {
-      "timestamp": "2026-12-13T01:54:02.897478+00:00",
-      "tier": "gemini",
-      "article": "Japan Nears Completion of Ship-Launched Type 12 Long-Range Missile"
-    },
     {
       "timestamp": "2026-12-13T01:54:19.180806+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-21T14:36:21.304150+00:00",
       "tier": "gemini",
       "article": "Resistance supporters flood Lebanese capital in largest protest since start of demonstrations"
+    },
+    {
+      "timestamp": "2026-12-21T22:53:24.241327+00:00",
+      "tier": "gemini",
+      "article": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
+    },
+    {
+      "timestamp": "2026-12-21T22:53:42.956672+00:00",
+      "tier": "gemini",
+      "article": "UN Says Drone Strikes on Darfur Displacement Camp Killed Dozens"
+    },
+    {
+      "timestamp": "2026-12-21T22:54:00.780241+00:00",
+      "tier": "gemini",
+      "article": "Deadly shooting follows mass Hezbollah protest in Lebanese capital"
+    },
+    {
+      "timestamp": "2026-12-21T22:54:23.054657+00:00",
+      "tier": "gemini",
+      "article": "UK anti-terror arrests six times EU total amid Palestine Action crackdown"
     }
   ]
 }
