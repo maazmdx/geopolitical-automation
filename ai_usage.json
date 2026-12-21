@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7552,
+  "total_calls": 7556,
   "tiers": {
     "groq": 6056,
-    "gemini": 1496
+    "gemini": 1500
   },
   "log": [
-    {
-      "timestamp": "2026-12-11T01:16:43.550620+00:00",
-      "tier": "gemini",
-      "article": "Hezbollah calls for protest amid Lebanese cabinet meeting"
-    },
-    {
-      "timestamp": "2026-12-11T17:48:32.000301+00:00",
-      "tier": "gemini",
-      "article": "Japan Deploys Glide Missile System on Hokkaido Near Russia"
-    },
-    {
-      "timestamp": "2026-12-11T17:48:58.453054+00:00",
-      "tier": "gemini",
-      "article": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo"
-    },
-    {
-      "timestamp": "2026-12-11T17:49:17.906152+00:00",
-      "tier": "gemini",
-      "article": "EU moves to bar Ukrainian draft dodgers from temporary protection"
-    },
     {
       "timestamp": "2026-12-12T09:15:25.631497+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-20T23:12:19.810154+00:00",
       "tier": "gemini",
       "article": "Netanyahu vows to topple Israeli government as Tel Aviv protests turn violent (VIDEOS)"
+    },
+    {
+      "timestamp": "2026-12-21T04:40:59.611978+00:00",
+      "tier": "gemini",
+      "article": "Russian forces use Geran drone to hit three vessels with cargoes for Ukrainian army"
+    },
+    {
+      "timestamp": "2026-12-21T04:41:18.030546+00:00",
+      "tier": "gemini",
+      "article": "Russian forces strike Dnepr Hydroelectric Power Plant's trestle bridge"
+    },
+    {
+      "timestamp": "2026-12-21T04:41:39.507148+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian troops attack Crimean Bridge, launch over 200 drones and missiles"
+    },
+    {
+      "timestamp": "2026-12-21T04:41:57.336431+00:00",
+      "tier": "gemini",
+      "article": "Three weeks of Lebanese protests; Hezbollah chief set to speak Sunday"
     }
   ]
 }

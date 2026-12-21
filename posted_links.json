@@ -1,4 +1,34 @@
 {
+  "9a7aa242a445cce7ec63a1b1b77c92ca7210292abaa894752577ddcca9fee047": {
+    "url": "presstv/219732",
+    "title": "Press TV to Broadcast Documentary on Civilian Impact of Israeli Airstrikes in Lebanon",
+    "published": "2026-12-21T04:49:49.259462+00:00"
+  },
+  "90f19fb2cfd0887ad3c3b884854206e56b4aafba1f544626154fddbbab3a2443": {
+    "url": "presstv/219737",
+    "title": "Four Oil Tankers Ablaze Following Naval Mine Detonations in the Strait of Hormuz",
+    "published": "2026-12-21T04:47:52.129875+00:00"
+  },
+  "fc66b6107ed88f452fe72598e78d7ae7509a0e52473073bd9a4aea21537847ac": {
+    "url": "militarywave/26098",
+    "title": "Russian Ski Cross Athlete Igor Omelin Claims Maiden World Cup Gold Following Final Heat Collisions",
+    "published": "2026-12-21T04:45:44.213539+00:00"
+  },
+  "2a12fa46e9d26a59544d1fef04ee4ae3a46312bc59e6df601f7bcbfde1e27f12": {
+    "url": "militarywave/26104",
+    "title": "Russian Northern Group of Forces Captures Berezhnoye in Kharkov Region",
+    "published": "2026-12-21T04:43:59.111321+00:00"
+  },
+  "04e610a73574fc497a3937ff294bba43b93f3896d51cbbe19233faa0326319e1": {
+    "url": "QudsNen/248979",
+    "title": "House Democratic Whip Opposes $7 Billion Israel Arms Transfer and Bypassing of Congress",
+    "published": "2026-12-21T04:42:04.118301+00:00"
+  },
+  "6a7b851110ab7e7f8b3107ac24fab364f15e4ef5cfc8342760a23e6983c0e3c7": {
+    "url": "Middle_East_Spectator/38714",
+    "title": "Iranian Military Releases Footage Allegedly Depicting Downed Emirati F-16 Over Qeshm",
+    "published": "2026-12-21T04:42:00.771851+00:00"
+  },
   "ce57798bf017709b54decd948ea669f26f0cfdf358e0b1f0a687ab09b7993d29": {
     "url": "BellumActaNews/179338",
     "title": "Hezbollah Stages Largest Anti-Government Protest in Beirut Amid Standoff Over Disarmament",
@@ -69,6 +99,16 @@
     "title": "Yemeni Forces Launch Coordinated Missiles and Drones Targeting Saudi Energy Infrastructure and Ports",
     "published": "2026-12-20T19:53:21.785678+00:00"
   },
+  "8f33a0a808218a975ac0e022abb19da9651c98b08a5e1f360b172d55488365ee": {
+    "url": "https://tass.com/defense/2238531",
+    "title": "Russian forces strike Dnepr Hydroelectric Power Plant's trestle bridge",
+    "published": "2026-12-20T19:34:46+00:00"
+  },
+  "6e377ca8bbd99451f9be02a324b58d703e3c6acaac8c5802080bab1d01753df3": {
+    "url": "https://tass.com/defense/2238525",
+    "title": "Russian forces use Geran drone to hit three vessels with cargoes for Ukrainian army",
+    "published": "2026-12-20T17:47:31+00:00"
+  },
   "3d3a57f406dceb8c124e311b88b997c6fef1b8440227b0d1f280b2deafeee712": {
     "url": "https://thecradle.co/articles-id/41685",
     "title": "Yemen targets Jeddah gas facility following wave of Saudi strikes",
@@ -129,6 +169,11 @@
     "title": "Ukraine Flight-Tests Fiber-Optic Strike Drones Against Required Specs",
     "published": "2026-12-20T13:08:02+00:00"
   },
+  "984339480bb79796377ef11ade5aa16b3ee02467fa035964a782a494daf88673": {
+    "url": "https://en.irna.ir/news/86355067/Three-weeks-of-Lebanese-protests-Hezbollah-chief-set-to-speak",
+    "title": "Three weeks of Lebanese protests; Hezbollah chief set to speak Sunday",
+    "published": "2026-12-20T09:58:49+00:00"
+  },
   "c4415a318133567cefc5c3e158f00e3c3cfb3e187529520eecdb47634bb13113": {
     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
     "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
@@ -163,6 +208,11 @@
     "url": "Middle_East_Spectator/38661",
     "title": "Iraqi Counter-Terrorism Forces Seize Major Arsenal Intended for Pro-Iranian Militias",
     "published": "2026-12-20T07:46:41.265013+00:00"
+  },
+  "60acdf54e44925e8ddd545e6ab76e41105ec1b0ca5e1d2578d508ce152defa5d": {
+    "url": "https://tass.com/emergencies/2238431",
+    "title": "Ukrainian troops attack Crimean Bridge, launch over 200 drones and missiles",
+    "published": "2026-12-20T07:20:50+00:00"
   },
   "149c03a8695477f791aebb7cee588b452f981f93b3057d1ee8e8818b2895f4d8": {
     "url": "DDGeopolitics/202540",
@@ -698,55 +748,5 @@
     "url": "https://tass.com/defense/2237391",
     "title": "Russian forces to receive new S-500, Pantsir surface-to-air missile systems \u2014 Belousov",
     "published": "2026-12-17T18:08:42+00:00"
-  },
-  "ac940b5fa0f2a888a4ba4410ca98943a2238f65af8e2cba803a01d19d0061139": {
-    "url": "https://tass.com/world/2237383",
-    "title": "Syria records over 5,000 Israeli violations in two years \u2014 foreign minister",
-    "published": "2026-12-17T18:06:10+00:00"
-  },
-  "5de5d209ff58f1dc5c9d7a516026fd6df99c122260faa0518f3414ac600ff460": {
-    "url": "https://thecradle.co/articles-id/41644",
-    "title": "Iran prepares for a long war that tests the limits of US power",
-    "published": "2026-12-17T17:37:46+00:00"
-  },
-  "49c9c13250d190c5dec4f4c85e8497f4702db89e3d0244f2f14acc22de72f5d8": {
-    "url": "https://tass.com/world/2237345",
-    "title": "NATO aircraft resumes reconnaissance flights near Polish-Ukrainian border",
-    "published": "2026-12-17T17:12:38+00:00"
-  },
-  "113580e671732c93ccfc06f0f7330d201dd568cc47822bc7387fcc9f66f4be4e": {
-    "url": "https://tass.com/defense/2237243",
-    "title": "Russia\u2019s Svod system to cut \u2018detection-strike\u2019 cycle for troops twofold \u2014 defense chief",
-    "published": "2026-12-17T15:50:59+00:00"
-  },
-  "936728991a6643e2624c5de5ee475feb861ba8611a2a44527498790a4c8b6871": {
-    "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-    "published": "2026-12-17T14:42:20+00:00"
-  },
-  "30bef7e91922d3ff8c193a9cd59c2bd0e17600f7545b9e859b0cbdb54b56ef42": {
-    "url": "https://tass.com/politics/2236933",
-    "title": "Ukraine attacked area around Zaporozhye nuclear plant and Energodar 31 times last month",
-    "published": "2026-12-17T13:07:05+00:00"
-  },
-  "f39d9bfecf73106d425a45a49063c8efcb62dfee8cfe9272fce01da053acd053": {
-    "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
-    "title": "Germany goes on year-end \u20ac20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-    "published": "2026-12-17T13:00:30+00:00"
-  },
-  "32bf853cb52f1646a8b8e4359112428d1d4b67b199acd7b49f4982205fbf064e": {
-    "url": "presstv/219227",
-    "title": "Activist Mick Napier Alleges Israeli Strategy Aims at Palestinian Displacement",
-    "published": "2026-12-17T12:42:44.363035+00:00"
-  },
-  "ea4f08d0927cd1fbfc3d8fd8ea44f7777763cd51119db8a05c8793879edc9276": {
-    "url": "militarywave/26036",
-    "title": "\ud83d\udfe2Children in Gaza study at cardboard desks.The war has left many Palestinian sch",
-    "published": "2026-12-17T12:41:00.270072+00:00"
-  },
-  "098cc47591daca95849c454fa0b654a17da52064598764a7fdb8bd016a034d40": {
-    "url": "DDGeopolitics/202160",
-    "title": "Kremlin Blames Kyiv for Black Sea Escalation Ahead of High-Level Defense Ministry Briefing",
-    "published": "2026-12-17T12:40:26.109070+00:00"
   }
 }
