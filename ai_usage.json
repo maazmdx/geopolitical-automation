@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7567,
+  "total_calls": 7571,
   "tiers": {
     "groq": 6056,
-    "gemini": 1511
+    "gemini": 1515
   },
   "log": [
-    {
-      "timestamp": "2026-12-13T15:44:23.942811+00:00",
-      "tier": "gemini",
-      "article": "IRGC: 59th advanced US MQ-9 reconnaissance and combat drone detected and destroyed after violating Iranian airspace over southern Bushehr - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-14T06:11:08.142841+00:00",
-      "tier": "gemini",
-      "article": "Nine civilians killed in Saudi strikes on Yemen"
-    },
-    {
-      "timestamp": "2026-12-14T06:11:26.993927+00:00",
-      "tier": "gemini",
-      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-14T06:11:48.769335+00:00",
-      "tier": "gemini",
-      "article": "Iran claims destruction of US drone control center in Kuwait"
-    },
     {
       "timestamp": "2026-12-14T06:12:07.476549+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-22T05:59:01.749137+00:00",
       "tier": "gemini",
       "article": "Iranians to never surrender to enemy under pressure: Araghchi"
+    },
+    {
+      "timestamp": "2026-12-22T13:47:49.784910+00:00",
+      "tier": "gemini",
+      "article": "Houthis strike Aramco facilities, gas plant, port in Saudi Arabia"
+    },
+    {
+      "timestamp": "2026-12-22T13:48:12.396557+00:00",
+      "tier": "gemini",
+      "article": "Iran condemns deadly US \u2018terrorist\u2019 strike on Iraq"
+    },
+    {
+      "timestamp": "2026-12-22T13:48:39.364652+00:00",
+      "tier": "gemini",
+      "article": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+    },
+    {
+      "timestamp": "2026-12-22T13:49:00.157755+00:00",
+      "tier": "gemini",
+      "article": "Eisenkot, Sisi seek closer ties amid push to disarm Hamas, advance Trump Gaza plan"
     }
   ]
 }
