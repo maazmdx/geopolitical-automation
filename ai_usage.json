@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7563,
+  "total_calls": 7567,
   "tiers": {
     "groq": 6056,
-    "gemini": 1507
+    "gemini": 1511
   },
   "log": [
-    {
-      "timestamp": "2026-12-13T01:54:19.180806+00:00",
-      "tier": "gemini",
-      "article": "Powerful blasts struck Industrial Area in Serbia (+VIDEO)"
-    },
-    {
-      "timestamp": "2026-12-13T15:43:04.478185+00:00",
-      "tier": "gemini",
-      "article": "Gaza: Destroyed by Israel, abandoned by others"
-    },
-    {
-      "timestamp": "2026-12-13T15:43:39.632824+00:00",
-      "tier": "gemini",
-      "article": "Israel bombs Gaza and Lebanon, kidnaps 47 Palestinians in West Bank during Eisenkot\u2019s first days"
-    },
-    {
-      "timestamp": "2026-12-13T15:44:03.235607+00:00",
-      "tier": "gemini",
-      "article": "Yemeni Armed Forces: Saudi Warplanes Launch 143 Airstrikes on Civilian Sites Across Several Governorates - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-12-13T15:44:23.942811+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-21T22:54:23.054657+00:00",
       "tier": "gemini",
       "article": "UK anti-terror arrests six times EU total amid Palestine Action crackdown"
+    },
+    {
+      "timestamp": "2026-12-22T05:58:03.639733+00:00",
+      "tier": "gemini",
+      "article": "Iraq condemns drone strike amid suspicion of assassination"
+    },
+    {
+      "timestamp": "2026-12-22T05:58:23.150509+00:00",
+      "tier": "gemini",
+      "article": "Kuwait\u2019s air defenses thwart missile, drone attacks \u2014 General Staff"
+    },
+    {
+      "timestamp": "2026-12-22T05:58:42.600008+00:00",
+      "tier": "gemini",
+      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-22T05:59:01.749137+00:00",
+      "tier": "gemini",
+      "article": "Iranians to never surrender to enemy under pressure: Araghchi"
     }
   ]
 }
