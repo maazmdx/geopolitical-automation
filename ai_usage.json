@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7586,
+  "total_calls": 7590,
   "tiers": {
     "groq": 6056,
-    "gemini": 1530
+    "gemini": 1534
   },
   "log": [
-    {
-      "timestamp": "2026-12-17T05:06:11.652463+00:00",
-      "tier": "gemini",
-      "article": "Iran vows to break US naval siege by force, warns of \u2018pre-emptive\u2019 strikes"
-    },
-    {
-      "timestamp": "2026-12-17T05:06:29.918642+00:00",
-      "tier": "gemini",
-      "article": "Lebanon: Unrest challenges government\u2019s pledge to disarm Hezbollah"
-    },
-    {
-      "timestamp": "2026-12-17T12:37:23.599984+00:00",
-      "tier": "gemini",
-      "article": "Ukraine uses transport warfare, double strikes in terror play \u2014 Russian envoy to OSCE"
-    },
-    {
-      "timestamp": "2026-12-17T12:37:43.085158+00:00",
-      "tier": "gemini",
-      "article": "Europe\u2019s Glue: NATO 3.0 and the Risk of Fragmentation"
-    },
     {
       "timestamp": "2026-12-17T12:38:02.052376+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-23T17:06:49.470870+00:00",
       "tier": "gemini",
       "article": "Chancellor Friedrich Merz refuses to join German states\u2019 push for AfD ban"
+    },
+    {
+      "timestamp": "2026-12-23T22:41:37.724168+00:00",
+      "tier": "gemini",
+      "article": "Kiev steps up attacks on buses in Russia following receipt of EU loan \u2014 MFA"
+    },
+    {
+      "timestamp": "2026-12-23T22:42:00.404018+00:00",
+      "tier": "gemini",
+      "article": "What we know about Ukrainian drone attacks on Russian regions, 852 UAVs downed, two killed"
+    },
+    {
+      "timestamp": "2026-12-23T22:42:22.476870+00:00",
+      "tier": "gemini",
+      "article": "Houthis report Saudi air strike on four industrial facilities near Sanaa"
+    },
+    {
+      "timestamp": "2026-12-23T22:42:42.450273+00:00",
+      "tier": "gemini",
+      "article": "Donald Trump meets with Eisenkot in Florida"
     }
   ]
 }
