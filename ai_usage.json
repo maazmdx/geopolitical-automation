@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7582,
+  "total_calls": 7586,
   "tiers": {
     "groq": 6056,
-    "gemini": 1526
+    "gemini": 1530
   },
   "log": [
-    {
-      "timestamp": "2026-12-16T22:57:53.716777+00:00",
-      "tier": "gemini",
-      "article": "Yedioth Ahronoth: Two killed and 15 wounded\u2014including four in serious condition\u2014following a strike on a United Nations facility in southern Syria - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-16T22:58:11.550831+00:00",
-      "tier": "gemini",
-      "article": "Trump tells Zelensky to stop talking and hold elections (VIDEO)"
-    },
-    {
-      "timestamp": "2026-12-17T05:05:36.377936+00:00",
-      "tier": "gemini",
-      "article": "Outrage after Israeli strike on UN facility in Syria kills four"
-    },
-    {
-      "timestamp": "2026-12-17T05:05:54.057832+00:00",
-      "tier": "gemini",
-      "article": "Denmark Says Russia Plans Killings of European Defense Industry Leaders"
-    },
     {
       "timestamp": "2026-12-17T05:06:11.652463+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-23T08:41:55.252133+00:00",
       "tier": "gemini",
       "article": "Trump aide Jared Kushner tells Europeans to strike security deal with Russia"
+    },
+    {
+      "timestamp": "2026-12-23T17:05:47.551547+00:00",
+      "tier": "gemini",
+      "article": "IRGC vows \u2018harsh, decisive response\u2019 to US drone strike on Iraq"
+    },
+    {
+      "timestamp": "2026-12-23T17:06:05.811446+00:00",
+      "tier": "gemini",
+      "article": "Russia hammers Ukrainian military-industrial sites in massive overnight precision strike"
+    },
+    {
+      "timestamp": "2026-12-23T17:06:27.033759+00:00",
+      "tier": "gemini",
+      "article": "Pakistani airstrikes kill Afghan women and children, Taliban says"
+    },
+    {
+      "timestamp": "2026-12-23T17:06:49.470870+00:00",
+      "tier": "gemini",
+      "article": "Chancellor Friedrich Merz refuses to join German states\u2019 push for AfD ban"
     }
   ]
 }
