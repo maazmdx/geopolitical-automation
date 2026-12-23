@@ -1,4 +1,44 @@
 {
+  "eaa4edf538dbeb809d393e43c3de2691de8a4375cb5d8eb62714f799b5cdc037": {
+    "url": "DDGeopolitics/202931",
+    "title": "Russian Forces Contain Ukrainian Counter-Offensive in Krasny Liman Sector, DPR Head Reports",
+    "published": "2026-12-23T08:47:16.544330+00:00"
+  },
+  "a2f5e50c64ab74d307c921200ed944203a9a277ad670ee17a4161a0ff088c1ee": {
+    "url": "QudsNen/249243",
+    "title": "US Senator-Elect El-Sayed Criticizes Israeli Policy and West Bank Conditions",
+    "published": "2026-12-23T08:44:52.203458+00:00"
+  },
+  "bdcf351af450ae792763c17b4563776bfe55fa2c3f20a740d85735a20059ee4b": {
+    "url": "QudsNen/249246",
+    "title": "Orphaned Newborn Delivered via Emergency C-Section Discharged from Nasser Hospital",
+    "published": "2026-12-23T08:43:48.228422+00:00"
+  },
+  "656ec99f92a84aa1ffcc948636397e2e8e30b012b01965472f5cf3837ee80e60": {
+    "url": "Middle_East_Spectator/38737",
+    "title": "US Airstrike in Iraq Targets and Kills Four Kata'ib Hezbollah Militants",
+    "published": "2026-12-23T08:42:33.925893+00:00"
+  },
+  "67f2f6b856c66519b19455abc05fb44d19cd116dd97f9319523ddd26322f2117": {
+    "url": "thecradlemedia/72672",
+    "title": "Yemeni Forces Launch Drone and Missile Strikes Targeting Saudi Energy Infrastructure and Jizan Port",
+    "published": "2026-12-23T08:42:27.106830+00:00"
+  },
+  "3a5bdce11b4fb45c9453f662c74493c4ac9a418c93ee33c14069d82ab1219e01": {
+    "url": "thecradlemedia/72687",
+    "title": "Anti-Government Protesters Block Major Roads and Airport Access Across Beirut",
+    "published": "2026-12-23T08:42:23.098903+00:00"
+  },
+  "df182080b402abc765c37921ee9ef574a23cb918eb9111347add3de4dc07b5e8": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+    "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+    "published": "2026-12-23T07:55:25+00:00"
+  },
+  "516e4a46581d5ba4653606475fc6576a9fd56e9b1c1e00d3c974b2ab9065de18": {
+    "url": "https://rt-english.com/news/650475-us-sale-missile-stations-saudi/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "US approves missile warning equipment sale to Saudi Arabia amid surging Houthi attacks",
+    "published": "2026-12-23T04:34:02+00:00"
+  },
   "0e2cddda495517cabfb73d0c9a5c6d5190da4ad314f3524c9cb8a3114f9341a5": {
     "url": "DDGeopolitics/202886",
     "title": "Missile Strike Damages Critical Energy Infrastructure in Odessa",
@@ -74,6 +114,11 @@
     "title": "Houthis and Yemen government trade blame after strike kills 17",
     "published": "2026-12-22T17:11:51+00:00"
   },
+  "35cdffb80d37c27d1e24efde8056680b95e4763a49a4d06a4b98048d147f2572": {
+    "url": "https://tass.com/politics/2239587",
+    "title": "Ukrainian attacks kill three, wound seven Alyoshki district residents this week \u2014 envoy",
+    "published": "2026-12-22T16:22:40+00:00"
+  },
   "ce0d2d81eca1682d4a638d945f56bca33b34e8547c3ef18af6f2ddb755c888eb": {
     "url": "https://english.almanar.com.lb/article/166302/",
     "title": "Democrats Call Pete Hegseth to Testify before Congress over Handling of Iran War - Al-Manar TV Lebanon",
@@ -128,6 +173,11 @@
     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
     "published": "2026-12-22T10:54:11+00:00"
+  },
+  "a9a1316d5252bd2420c5a67a5d164eb4fbd049c42f602918151e8eefc25914dd": {
+    "url": "https://rt-english.com/news/650447-kushner-european-security-framework/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Trump aide Jared Kushner tells Europeans to strike security deal with Russia",
+    "published": "2026-12-22T09:03:16+00:00"
   },
   "f3e9b69141317e2509d4ac873b71b9cb5cfe41c264c8f165d9dc2e14d58c138c": {
     "url": "DDGeopolitics/202757",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72556",
     "title": "Israeli Drone Strike in Southern Lebanon Kills Two Near Kfar Tebnit",
     "published": "2026-12-19T11:41:28.764535+00:00"
-  },
-  "083882719a7a63090c5142333879705f35240c7d330a8c0f61573b2890cdbb68": {
-    "url": "https://tass.com/defense/2238279",
-    "title": "Russian forces strike Ukrainian army\u2019s transport, energy sites over past day \u2014 top brass",
-    "published": "2026-12-19T10:57:56+00:00"
-  },
-  "910009a61a948780861c4a0f8228bc8fe5db10603dc950357c6648794287ef57": {
-    "url": "https://en.mehrnews.com/news/250211/2-tankers-violating-navigation-restriction-exploded-in-Hormuz",
-    "title": "2 tankers violating navigation restriction exploded in Hormuz",
-    "published": "2026-12-19T08:19:46+00:00"
-  },
-  "329fd703f043b8a2b01bfc9385566cbcd08d317b82013b647c30232dbe34ac14": {
-    "url": "https://en.mehrnews.com/news/250207/All-flights-grounds-as-LA-Airport-after-radar-glitch-report",
-    "title": "All flights grounded at LA Airport after radar glitch: report",
-    "published": "2026-12-19T06:01:26+00:00"
-  },
-  "4125aa31f100cbc90473c6b560d6c56369636d3bad5ede9e565fe15bdb2922e0": {
-    "url": "BellumActaNews/179308",
-    "title": "Russian Defense Minister Outlines Strategic Measures to Protect Kaliningrad and Arctic Security",
-    "published": "2026-12-19T04:31:56.935049+00:00"
-  },
-  "4f01138a7d2cc2cdb8d164e02038babe5c6d9c7783c14ae2ad3f901ae554246d": {
-    "url": "BellumActaNews/179309",
-    "title": "Russian Defense Minister Admits Limitations in Global Air Defense Capabilities",
-    "published": "2026-12-19T04:31:21.512190+00:00"
-  },
-  "dd2c8615d982079b1fa263a33eef6806cf802ee1df099eb766f5bfbc10f1c357": {
-    "url": "BellumActaNews/179313",
-    "title": "Doha Hosts National Day Military Parade Featuring International Contingents",
-    "published": "2026-12-19T04:30:31.612584+00:00"
-  },
-  "424ed304fb842bf0856533e9204855fa51be26afe2805f106eaba6c7fda8dce3": {
-    "url": "BellumActaNews/179316",
-    "title": "Cuban Authorities Conduct Air Raid Siren Tests Near Guant\u00e1namo",
-    "published": "2026-12-19T04:29:08.473496+00:00"
-  },
-  "ff3000c3555fcfc9a1056c1a6b6c3f6c32e81e22006ebde5de5715bd98c5e953": {
-    "url": "thecradlemedia/72525",
-    "title": "Declassified Files Reveal Keith Richards Urged Tony Blair to Proceed with 2003 Iraq Invasion",
-    "published": "2026-12-19T04:27:46.512748+00:00"
-  },
-  "f58204aedb15cb6ef363c9d4967fafb54e15a14d1affa58d554560fc73a3c633": {
-    "url": "thecradlemedia/72529",
-    "title": "Israeli Lawmakers Introduce Legislation Offering Financial Incentives for West Bank Palestinian Relocation",
-    "published": "2026-12-19T04:27:43.968356+00:00"
-  },
-  "9f3ac31631116313dffc5e3e53acd72899dc3719da717f12a89e77affe4087da": {
-    "url": "DDGeopolitics/202355",
-    "title": "Russian Drone Strike Disrupts Power Grid in Vinnitsa Oblast",
-    "published": "2026-12-18T23:30:32.189759+00:00"
   }
 }

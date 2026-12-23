@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7578,
+  "total_calls": 7582,
   "tiers": {
     "groq": 6056,
-    "gemini": 1522
+    "gemini": 1526
   },
   "log": [
-    {
-      "timestamp": "2026-12-16T02:02:57.479014+00:00",
-      "tier": "gemini",
-      "article": "Iran to target any US base used to launch attacks, regardless of location: SNSC secretary"
-    },
-    {
-      "timestamp": "2026-12-16T02:03:16.118996+00:00",
-      "tier": "gemini",
-      "article": "Belal gas field platform being prepared for operation"
-    },
-    {
-      "timestamp": "2026-12-16T22:57:19.520076+00:00",
-      "tier": "gemini",
-      "article": "Denmark Signs $238M Deal for Joint Strike Missiles to Arm Its F-35s"
-    },
-    {
-      "timestamp": "2026-12-16T22:57:36.965181+00:00",
-      "tier": "gemini",
-      "article": "Israeli strike kills four UN peacekeepers in Syria: What we know"
-    },
     {
       "timestamp": "2026-12-16T22:57:53.716777+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-23T02:01:12.382696+00:00",
       "tier": "gemini",
       "article": "2 more violating tankers catch fire in Hormuz after mines hit"
+    },
+    {
+      "timestamp": "2026-12-23T08:40:57.832361+00:00",
+      "tier": "gemini",
+      "article": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?"
+    },
+    {
+      "timestamp": "2026-12-23T08:41:14.770409+00:00",
+      "tier": "gemini",
+      "article": "US approves missile warning equipment sale to Saudi Arabia amid surging Houthi attacks"
+    },
+    {
+      "timestamp": "2026-12-23T08:41:35.224720+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian attacks kill three, wound seven Alyoshki district residents this week \u2014 envoy"
+    },
+    {
+      "timestamp": "2026-12-23T08:41:55.252133+00:00",
+      "tier": "gemini",
+      "article": "Trump aide Jared Kushner tells Europeans to strike security deal with Russia"
     }
   ]
 }
