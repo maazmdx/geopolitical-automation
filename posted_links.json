@@ -1,4 +1,39 @@
 {
+  "0e2cddda495517cabfb73d0c9a5c6d5190da4ad314f3524c9cb8a3114f9341a5": {
+    "url": "DDGeopolitics/202886",
+    "title": "Missile Strike Damages Critical Energy Infrastructure in Odessa",
+    "published": "2026-12-23T02:04:21.374028+00:00"
+  },
+  "f173d5621b81b8e07dcb101bbe09c4f674cf2a4fbe90507060a412a54f925cf4": {
+    "url": "DDGeopolitics/202891",
+    "title": "Trump Suggests Potential for Virtual Surrender by Iran Amid Ongoing Strategic Tensions",
+    "published": "2026-12-23T02:04:11.404822+00:00"
+  },
+  "19b875c5aafad89943296734290f6a822827534e285297057225a372c2a7ea41": {
+    "url": "QudsNen/249236",
+    "title": "Israeli Forces Raid West Bank Residence in Al-Mughayyir, Assaulting Residents and Vandalizing Property",
+    "published": "2026-12-23T02:02:50.147904+00:00"
+  },
+  "d33c9ee3c7e18e11cb8f17392332441b2473a8b27e6463120085919aacbc09c3": {
+    "url": "QudsNen/249240",
+    "title": "Israeli Forces Detain Palestinians During Al-Fawwar Refugee Camp Raid in West Bank",
+    "published": "2026-12-23T02:02:41.118217+00:00"
+  },
+  "7569f8b5b95829d97065abd74b9a45452e3ea83d94b8a0415d7ef6d0b64578b1": {
+    "url": "thecradlemedia/72676",
+    "title": "UN Raises 2026 Palestinian Aid Appeal to $4.6 Billion Amid Ongoing Access Barriers",
+    "published": "2026-12-23T02:01:34.783883+00:00"
+  },
+  "969f1646f9fdbf521613561f2ad90a9849c93da106501b52b34dbc750011397a": {
+    "url": "thecradlemedia/72686",
+    "title": "Strategic Convergence: Connecting the Middle East Conflict to the African Sahel",
+    "published": "2026-12-23T02:01:32.894476+00:00"
+  },
+  "dc75a281135a5fa2a24265c40e0e3295ccdf55f720f6f9e8a5a258423d7bde28": {
+    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "title": "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+    "published": "2026-12-23T00:18:25+00:00"
+  },
   "69c504753cabe1d42a4c71f74c488f94865027a23f65b0feac1f7b1363946997": {
     "url": "DDGeopolitics/202847",
     "title": "Zelensky Assesses Annual Strategic Deadlock at Foreign Ministry Briefing",
@@ -38,6 +73,11 @@
     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
     "title": "Houthis and Yemen government trade blame after strike kills 17",
     "published": "2026-12-22T17:11:51+00:00"
+  },
+  "ce0d2d81eca1682d4a638d945f56bca33b34e8547c3ef18af6f2ddb755c888eb": {
+    "url": "https://english.almanar.com.lb/article/166302/",
+    "title": "Democrats Call Pete Hegseth to Testify before Congress over Handling of Iran War - Al-Manar TV Lebanon",
+    "published": "2026-12-22T16:03:10+00:00"
   },
   "26eb62eebfa0d40247143628ff0d33007a31e38ab4657e5dad4a6cdae5ed9234": {
     "url": "https://thedefensepost.com/2026/12/22/israeli-strickes-gaza-eisenkot-trump/",
@@ -118,6 +158,11 @@
     "url": "thecradlemedia/72639",
     "title": "Iran Escalates Tensions With UAE at UN Security Council Over Alleged Airstrikes",
     "published": "2026-12-22T05:59:14.623869+00:00"
+  },
+  "cd89e3cd9b9c86154546c0412ca1db6f72f1d02d6751a1df2ce0f0450e2390e1": {
+    "url": "https://en.mehrnews.com/news/250283/2-more-violating-tankers-catch-fire-in-Hormuz-after-mines-hit",
+    "title": "2 more violating tankers catch fire in Hormuz after mines hit",
+    "published": "2026-12-22T05:14:36+00:00"
   },
   "75462b282163bd94dd471e868bce012a969946e8c3885123f8e2b1755d297ba5": {
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
@@ -703,50 +748,5 @@
     "url": "DDGeopolitics/202355",
     "title": "Russian Drone Strike Disrupts Power Grid in Vinnitsa Oblast",
     "published": "2026-12-18T23:30:32.189759+00:00"
-  },
-  "75c22aaac6992159c6a2cd931b9558f4c577c0f0a2d6851ef022bbe7c60703a7": {
-    "url": "DDGeopolitics/202356",
-    "title": "Cuba Elevates National Defense Readiness Amid Escalating US Military and Economic Pressure",
-    "published": "2026-12-18T23:30:15.959602+00:00"
-  },
-  "aba433ea0336d0e2a634d6e02872cf0273d4a7a7cddb0a85056fb5373c740ea6": {
-    "url": "QudsNen/248729",
-    "title": "Israeli Airstrike in al-Qarara Leaves One Dead and Several Injured",
-    "published": "2026-12-18T23:29:41.470370+00:00"
-  },
-  "53053740436be6a2ad3270da06458b1b1b92a4d8a3436e5ef5d95f00b9e1dadd": {
-    "url": "QudsNen/248733",
-    "title": "Israeli Forces Raid Residential Homes During Jenin Security Operation",
-    "published": "2026-12-18T23:28:43.161317+00:00"
-  },
-  "dacdb3827ce7f44c3de374b3dcfe2f9bf421c28e878787364bcb793b00f11578": {
-    "url": "thecradlemedia/72532",
-    "title": "France Launches Investigation Into State-Funded Schools Over Student Trips to Israeli Military Bases",
-    "published": "2026-12-18T23:28:00.151466+00:00"
-  },
-  "50c1c6baad21417d6063f8846b0d8e46662143d63c3084c11468ba1bf7645b80": {
-    "url": "thecradlemedia/72533",
-    "title": "Israeli Prime Minister Gadi Eisenkot Affirms Long-Term Gaza Military Presence Amid Unmet War Objectives",
-    "published": "2026-12-18T23:27:57.368002+00:00"
-  },
-  "4dcd1041335a96d3f97ec2b8c42f89bed1244e565e1716c03dd2dc4ca346cde4": {
-    "url": "https://rt-english.com/news/650332-german-spies-sabotage-reform/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Germany grants intelligence agencies sweeping sabotage and surveillance powers",
-    "published": "2026-12-18T22:23:31+00:00"
-  },
-  "fc702d93dd4ebc612ca6f59b256579e136873c3c085923915c5b12d2b69cd225": {
-    "url": "https://tass.com/world/2238185",
-    "title": "Houthis strike power distribution station in southwestern Saudi Arabia",
-    "published": "2026-12-18T20:57:32+00:00"
-  },
-  "348b6b293d38fe9e27b58ad7af0af7613c79ec0cc44264c696234ae4022166e6": {
-    "url": "https://tass.com/world/2238177",
-    "title": "E4+R4 countries call for de-escalation around Iran, ensuring free navigation",
-    "published": "2026-12-18T20:19:00+00:00"
-  },
-  "0cec463b5bac649cfe5718198a8e793a2b1fef1cf03efa040069e6d6956458af": {
-    "url": "DDGeopolitics/202322",
-    "title": "Russian General Staff Accuses NATO of Direct Involvement in Planning Strikes Inside Russia",
-    "published": "2026-12-18T18:48:38.935140+00:00"
   }
 }
