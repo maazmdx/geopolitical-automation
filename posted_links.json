@@ -1,4 +1,49 @@
 {
+  "f17263202aa163d78de5557d509b63fc7a31160c0573eff0a7e9cf9bc35b06b2": {
+    "url": "presstv/220194",
+    "title": "Supreme Leader Visits Christian Martyr Family on Christmas Eve",
+    "published": "2026-12-24T05:29:22.415109+00:00"
+  },
+  "d83c5a75831d685d2fc0a9efd754484c20cacfe6cb3f070338f81701ef6e06ce": {
+    "url": "militarywave/26136",
+    "title": "Andes Flight Disaster and Remote Aerial Medical Operations",
+    "published": "2026-12-24T05:27:27.604153+00:00"
+  },
+  "37bb9297879ab7b960c6f7a980794dddd293769c22748c22611638718084a22b": {
+    "url": "BellumActaNews/179417",
+    "title": "Hezbollah Flag Raised and Roads Blocked Near American University of Beirut Amid Protests",
+    "published": "2026-12-24T05:25:32.068736+00:00"
+  },
+  "f152e94526db1364de02ecf1533da261530393a39428b94fe89bc91a16534cb1": {
+    "url": "BellumActaNews/179426",
+    "title": "Industrial Plant Explosion and Fire Erupts in Yuncheng, Shanxi",
+    "published": "2026-12-24T05:25:18.673859+00:00"
+  },
+  "3ba4bf2670f1ff38b52fe95ed1697c325acde6243273f66b44ea048e9801d4eb": {
+    "url": "Middle_East_Spectator/38752",
+    "title": "IRGC Targets Five Oil Tankers in Strait of Hormuz and Downs Surveillance Drone Over Qeshm Island",
+    "published": "2026-12-24T05:24:32.650126+00:00"
+  },
+  "96ee4f7f7a6aa08852bd69af22e3d8279c7fbba9ddfcb100e3322c6b491095cf": {
+    "url": "thecradlemedia/72701",
+    "title": "U.S. President and Israeli Prime Minister Discuss Renewed Gaza Offensive Aimed at Dismantling Hamas",
+    "published": "2026-12-24T05:24:30.159922+00:00"
+  },
+  "25e6ca394b0ff2272054d2a7779ea624347da42575e47625fa22a6b2d46157d8": {
+    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "published": "2026-12-24T04:36:40+00:00"
+  },
+  "82008d149586e272efe7b0cc5078e5090ce90ce726d8ace12d8aef2dacf130db": {
+    "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+    "published": "2026-12-23T23:37:15+00:00"
+  },
+  "6d0bfd7943be139ae666ac39fc37d7f90f095dac050330ffd411e0d636364a50": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+    "published": "2026-12-23T23:23:27+00:00"
+  },
   "49773bade1b131078bcc3cf971858fb0e702149f63337ebef9fc95c6552b3108": {
     "url": "BellumActaNews/179427",
     "title": "Industrial Facility Explosion and Fire Reported in Yuncheng, Shanxi Province",
@@ -118,6 +163,11 @@
     "url": "thecradlemedia/72687",
     "title": "Anti-Government Protesters Block Major Roads and Airport Access Across Beirut",
     "published": "2026-12-23T08:42:23.098903+00:00"
+  },
+  "c13d2041de4e3471d9d84320dcd5ed89a845ffb892e8a7995f5800680e168351": {
+    "url": "https://en.mehrnews.com/news/250308/IRGC-downs-13th-U-S-MQM-170-drone-near-Qeshm",
+    "title": "IRGC downs 13th US MQM-170 drone near Qeshm",
+    "published": "2026-12-23T08:41:20+00:00"
   },
   "df182080b402abc765c37921ee9ef574a23cb918eb9111347add3de4dc07b5e8": {
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
@@ -698,55 +748,5 @@
     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
     "title": "Three survivors rescued after US boat strike in Pacific",
     "published": "2026-12-19T21:10:29+00:00"
-  },
-  "867f7b8438e7bbf2da4f585430baa0166a2cac51bdbbfa509cb7478baeb9f62b": {
-    "url": "BellumActaNews/179307",
-    "title": "Russian Defense Minister Warns of Projected NATO Conflict Timeline by Early 2030s",
-    "published": "2026-12-19T21:07:08.588565+00:00"
-  },
-  "c64efebfdb6a5319a297882a362d2742f83011d11dfbe12ab654b14bc3cd9f6f": {
-    "url": "DDGeopolitics/202506",
-    "title": "Russian Artillery Destroys Ukrainian Drone Control Posts in Zaporizhzhia Region",
-    "published": "2026-12-19T21:05:54.689737+00:00"
-  },
-  "73ff214deaca0298607c0504f30709e133a85e06717343aa819a64ac36163d5b": {
-    "url": "DDGeopolitics/202518",
-    "title": "Netanyahu Warns of Existential Threat as Protesters Block Tel Aviv Highway",
-    "published": "2026-12-19T21:04:39.388414+00:00"
-  },
-  "a7def8e79e5ea5a206aff989975a6ce71eea70b314b735ab2551b085711cb66f": {
-    "url": "QudsNen/248845",
-    "title": "Israeli Airstrikes Batter Residential Block in Northwest Nuseirat",
-    "published": "2026-12-19T21:02:11.783447+00:00"
-  },
-  "18e84ddaa3dc73d18c564dffcbc91d29124ac2bbfde375f7601cab0420d4517f": {
-    "url": "thecradlemedia/72562",
-    "title": "Nepali Foreign Minister to Visit Syria and Israel Following Deadly UN Peacekeeper Strike",
-    "published": "2026-12-19T21:00:56.226712+00:00"
-  },
-  "27a8a89995682dc244f41eecf7d2b050ab1cfd0bce4791a97bcf434ade807ff2": {
-    "url": "thecradlemedia/72568",
-    "title": "Beirut Seeks Moscow and Beijing Backing at UN as Washington Pivots Diplomatic Focus to Hezbollah Disarmament",
-    "published": "2026-12-19T21:00:54.505865+00:00"
-  },
-  "c6acee3841259f1930c2ff1a3363bbbc69feba51445ad4a8d39d26254152499c": {
-    "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-    "title": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
-    "published": "2026-12-19T20:56:48+00:00"
-  },
-  "0ac6dc902255b973b731e039cae754b74d2cf1b8f4a75936d78b7e9bd9bf3c61": {
-    "url": "https://tass.com/world/2238373",
-    "title": "Saudi Arabia intercepts three vessels carrying contraband for Houthis",
-    "published": "2026-12-19T20:09:00+00:00"
-  },
-  "ebbd9f84d90dd5e3098dfb0b27f9ef8f368c42054f677bafb94bd091964a5a4f": {
-    "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-    "published": "2026-12-19T20:02:06+00:00"
-  },
-  "59d95aa648b1ed83f57fe32812e4bf120b4d3371e75db847c5ca58671d149ee8": {
-    "url": "https://english.almanar.com.lb/article/164942/",
-    "title": "Lebanese Health Ministry Reports Two Martyrs in Ongoing Israeli Attacks - Al-Manar TV Lebanon",
-    "published": "2026-12-19T18:22:26+00:00"
   }
 }

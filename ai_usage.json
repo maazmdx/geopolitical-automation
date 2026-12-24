@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7590,
+  "total_calls": 7594,
   "tiers": {
     "groq": 6056,
-    "gemini": 1534
+    "gemini": 1538
   },
   "log": [
-    {
-      "timestamp": "2026-12-17T12:38:02.052376+00:00",
-      "tier": "gemini",
-      "article": "US Army Awards $5.38B Hardware Integration Contract for Redstone Prototype Facility"
-    },
-    {
-      "timestamp": "2026-12-17T12:38:22.236179+00:00",
-      "tier": "gemini",
-      "article": "Iran at IMO calls for immediate end to naval blockade, U.S. accountability"
-    },
-    {
-      "timestamp": "2026-12-17T18:53:17.249676+00:00",
-      "tier": "gemini",
-      "article": "Ukraine attacked area around Zaporozhye nuclear plant and Energodar 31 times last month"
-    },
-    {
-      "timestamp": "2026-12-17T18:53:36.537252+00:00",
-      "tier": "gemini",
-      "article": "Russian forces to receive new S-500, Pantsir surface-to-air missile systems \u2014 Belousov"
-    },
     {
       "timestamp": "2026-12-17T18:53:56.299172+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-23T22:42:42.450273+00:00",
       "tier": "gemini",
       "article": "Donald Trump meets with Eisenkot in Florida"
+    },
+    {
+      "timestamp": "2026-12-24T05:23:34.011022+00:00",
+      "tier": "gemini",
+      "article": "Saudi forces down missile, drones as Houthis claim hits on energy sites"
+    },
+    {
+      "timestamp": "2026-12-24T05:23:51.176853+00:00",
+      "tier": "gemini",
+      "article": "Myanmar to pause offensives over Christmas as air strikes continue"
+    },
+    {
+      "timestamp": "2026-12-24T05:24:07.960783+00:00",
+      "tier": "gemini",
+      "article": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire"
+    },
+    {
+      "timestamp": "2026-12-24T05:24:24.503221+00:00",
+      "tier": "gemini",
+      "article": "IRGC downs 13th US MQM-170 drone near Qeshm"
     }
   ]
 }
