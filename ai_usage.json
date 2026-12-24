@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7598,
+  "total_calls": 7602,
   "tiers": {
     "groq": 6056,
-    "gemini": 1542
+    "gemini": 1546
   },
   "log": [
-    {
-      "timestamp": "2026-12-17T23:26:34.868930+00:00",
-      "tier": "gemini",
-      "article": "Syria records over 5,000 Israeli violations in two years \u2014 foreign minister"
-    },
-    {
-      "timestamp": "2026-12-17T23:26:55.000945+00:00",
-      "tier": "gemini",
-      "article": "Four tankers burn near Hormuz in single afternoon \u2013 Iran (VIDEO)"
-    },
-    {
-      "timestamp": "2026-12-18T04:31:57.513080+00:00",
-      "tier": "gemini",
-      "article": "Cuba strengthens defences as US military pressure mounts"
-    },
-    {
-      "timestamp": "2026-12-18T04:32:15.162601+00:00",
-      "tier": "gemini",
-      "article": "Fire destroys more than 200 missiles, 58.5 tonnes of explosives at depot near Kiev in Aug"
-    },
     {
       "timestamp": "2026-12-18T04:32:35.671435+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-24T13:30:40.058915+00:00",
       "tier": "gemini",
       "article": "Hezbollah supporters intensify protests in Lebanon"
+    },
+    {
+      "timestamp": "2026-12-24T19:51:44.892792+00:00",
+      "tier": "gemini",
+      "article": "Iran brings down US MQ-9 Drone onto Persian Gulf"
+    },
+    {
+      "timestamp": "2026-12-24T19:52:04.380602+00:00",
+      "tier": "gemini",
+      "article": "Yemeni media: Saudi-led coalition aircraft carried out several airstrikes targeting the telecommunications network on Jabal al-Tulayli in Al-Sud District - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-24T19:52:23.651954+00:00",
+      "tier": "gemini",
+      "article": "No casualties, critical consequences in Energodar following Ukrainian Dec 23 attack"
+    },
+    {
+      "timestamp": "2026-12-24T19:52:44.997448+00:00",
+      "tier": "gemini",
+      "article": "What happens to diplomacy when the world no longer agrees on the rules?"
     }
   ]
 }
