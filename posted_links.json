@@ -1,4 +1,34 @@
 {
+  "922bb371578372f5f9a93ea5d954b9b275997e4082dbfb70b77887908d9c2f95": {
+    "url": "presstv/220333",
+    "title": "Analyst Warns Iran Resilience Threatens US Presence in Persian Gulf",
+    "published": "2026-12-25T05:54:02.462315+00:00"
+  },
+  "c9463d782ee125bfb4f89b8f126a66c66d038f7f10403d3b9eedb683d7c9e9ac": {
+    "url": "warmonitors/47138",
+    "title": "Explosion Reported in Syrian Capital of Damascus",
+    "published": "2026-12-25T05:51:29.662678+00:00"
+  },
+  "e7614cf7a65ce4426cfe57653110d4af05a40478b2df7119415ba99d2c50dc1f": {
+    "url": "warmonitors/47139",
+    "title": "Lebanese Prime Minister Condemns Hezbollah Vandalism Amid Regional Tensions",
+    "published": "2026-12-25T05:50:31.776983+00:00"
+  },
+  "a7aa59b4808b2afe01c14bbc2efefacfa9ab72ea9b6fb621c312cdafc849303a": {
+    "url": "DDGeopolitics/203053",
+    "title": "Ukrainian Military Propaganda Video Features Santa Claus Tasked with Drone Interception",
+    "published": "2026-12-25T05:47:31.889894+00:00"
+  },
+  "7e6d6a7bdcfeef2dc1dd447df407881b2170a1dcb8d80b77e799cfe35195fa70": {
+    "url": "Middle_East_Spectator/38766",
+    "title": "Historical Account of Jesus Christ Detailed in Sermon 160 of Nahjul Balagha",
+    "published": "2026-12-25T05:44:58.435058+00:00"
+  },
+  "720579c4da9f5e9b0edb0eba0f107a175b3a7722a8109c1cb05f53d5c0f20ecf": {
+    "url": "thecradlemedia/72736",
+    "title": "US and China Extend Trade Truce Amid Escalating Semiconductor Export Disputes",
+    "published": "2026-12-25T05:44:55.498382+00:00"
+  },
   "4274deb5b80bae544c4726c6004149d80390e1cef5854ce4f215af2a521eb43c": {
     "url": "DDGeopolitics/203043",
     "title": "Reported US Drone Strike Targets Vehicles North of Babylon Amid Regional Tensions",
@@ -28,6 +58,11 @@
     "url": "thecradlemedia/72749",
     "title": "Suspected US Strike Targets Kataib Hezbollah Vehicles in Jurf al-Sakhar",
     "published": "2026-12-25T00:00:37.715529+00:00"
+  },
+  "89de2f415e9c3d09b958c196ed43b4692c30bae4b81d9e51f489d170f528db2a": {
+    "url": "https://tass.com/world/2240929",
+    "title": "S-400 components ready for being supplied to Indonesia from Turkey \u2014 portal",
+    "published": "2026-12-24T21:59:23+00:00"
   },
   "ae56c8d2611a837e026348b54ee2aaa71be8bfc0ffaf7e7b1276072b85ed78aa": {
     "url": "https://rt-english.com/news/650561-yemen-houthis-saudi-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
@@ -124,6 +159,16 @@
     "title": "Israeli strike kills two in Gaza as children\u2019s hospital generator fails",
     "published": "2026-12-24T10:46:42+00:00"
   },
+  "8435589d13ad097892e20b8a2345f003442a3f7d77c71bd7abdb66ada026548e": {
+    "url": "https://thedefensepost.com/2026/12/24/denmark-reconcraft-combatant-craft/",
+    "title": "Denmark Buys Two US Combatant Craft Medium Boats for $38.9M",
+    "published": "2026-12-24T09:59:38+00:00"
+  },
+  "a2660b564edea852a5121588981bb3874e365357cb48c6219b0f1616974fcdfd": {
+    "url": "https://thedefensepost.com/2026/12/24/ukraine-polish-mig-29-jets/",
+    "title": "Ukraine Expects Two Polish MiG-29 Jets Early Next Year, Envoy Says",
+    "published": "2026-12-24T09:54:14+00:00"
+  },
   "cc88a3455103bb95de393049dd9ef03f4330949d7fa4457817e43dfd0c64fbbd": {
     "url": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/",
     "title": "Qatar Accuses Iran of Hostile Act After Third LNG Carrier Hit This Month",
@@ -133,6 +178,11 @@
     "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
     "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
     "published": "2026-12-24T09:00:45+00:00"
+  },
+  "23884b71f62ded040a871739b89aab88315a2617060c04a525056eb040087c9f": {
+    "url": "https://en.mehrnews.com/news/250323/Iran-destroys-US-GARC-USV-in-Strait-of-Hormuz",
+    "title": "Iran destroys US GARC USV in Strait of Hormuz",
+    "published": "2026-12-24T07:00:06+00:00"
   },
   "f17263202aa163d78de5557d509b63fc7a31160c0573eff0a7e9cf9bc35b06b2": {
     "url": "presstv/220194",
@@ -698,55 +748,5 @@
     "url": "https://thedefensepost.com/2026/12/20/extra-missile-elbits-long-range-artillery-rocket-explained/",
     "title": "EXTRA Missile: Elbit's Long-Range Artillery Rocket Explained",
     "published": "2026-12-20T20:05:02+00:00"
-  },
-  "5271977a44c00837759e3473c08d4dfaac68f1a8a6ecb4d4101c2046d1060f4f": {
-    "url": "https://thedefensepost.com/2026/12/20/norad-modernization-canadas-arctic-defense-overhaul-explained/",
-    "title": "NORAD Modernization: Canada's Arctic Defense Overhaul Explained",
-    "published": "2026-12-20T20:05:02+00:00"
-  },
-  "56901f65e1cc3d9da2db94902340937527b1381f3740a96a60eb48df7bc4ee11": {
-    "url": "DDGeopolitics/202624",
-    "title": "Unreleased Footage Shows UAE Air Force F-16E Desert Falcon Downed Over Qeshm Island",
-    "published": "2026-12-20T19:59:39.684063+00:00"
-  },
-  "a689b225fbf0308d32afeef288ad8676591ef616d41a85b3beae01805f8420f4": {
-    "url": "QudsNen/248945",
-    "title": "Israeli Settlers Block Access to West Bank Town of Deir Istiya Amid Persistent Unrest",
-    "published": "2026-12-20T19:57:06.980771+00:00"
-  },
-  "6c292f4dd52d901ab206848dd849cc037544e31cffdf05f0b424b01734e26ca3": {
-    "url": "QudsNen/248947",
-    "title": "Settler Assault in Burin Leaves Two Injured, Including Child",
-    "published": "2026-12-20T19:56:12.458023+00:00"
-  },
-  "7a9f376630319d02ce474402269034dac283ee1293b0651a094c98ccdc47fc0f": {
-    "url": "Middle_East_Spectator/38708",
-    "title": "Iranian Armed Forces Release Footage Alleging F-16 Shoot-Down Over Qeshm Island",
-    "published": "2026-12-20T19:55:57.444515+00:00"
-  },
-  "ccf1a59fc995ea677d64ec07830ccb0b34b7848c71cf23c9a2bab9c20297ab2c": {
-    "url": "thecradlemedia/72587",
-    "title": "Yemeni Forces Strike Jeddah Gas Facility Following Saudi Port Bombardment",
-    "published": "2026-12-20T19:53:24.210843+00:00"
-  },
-  "2fa72b596daad81527fceba696905ec10a6c6a1354e990740f6542d4ce0c08cb": {
-    "url": "thecradlemedia/72590",
-    "title": "Yemeni Forces Launch Coordinated Missiles and Drones Targeting Saudi Energy Infrastructure and Ports",
-    "published": "2026-12-20T19:53:21.785678+00:00"
-  },
-  "8f33a0a808218a975ac0e022abb19da9651c98b08a5e1f360b172d55488365ee": {
-    "url": "https://tass.com/defense/2238531",
-    "title": "Russian forces strike Dnepr Hydroelectric Power Plant's trestle bridge",
-    "published": "2026-12-20T19:34:46+00:00"
-  },
-  "6e377ca8bbd99451f9be02a324b58d703e3c6acaac8c5802080bab1d01753df3": {
-    "url": "https://tass.com/defense/2238525",
-    "title": "Russian forces use Geran drone to hit three vessels with cargoes for Ukrainian army",
-    "published": "2026-12-20T17:47:31+00:00"
-  },
-  "3d3a57f406dceb8c124e311b88b997c6fef1b8440227b0d1f280b2deafeee712": {
-    "url": "https://thecradle.co/articles-id/41685",
-    "title": "Yemen targets Jeddah gas facility following wave of Saudi strikes",
-    "published": "2026-12-20T17:34:45+00:00"
   }
 }

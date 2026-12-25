@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7606,
+  "total_calls": 7610,
   "tiers": {
     "groq": 6056,
-    "gemini": 1550
+    "gemini": 1554
   },
   "log": [
-    {
-      "timestamp": "2026-12-18T12:14:25.752057+00:00",
-      "tier": "gemini",
-      "article": "Russian troops deliver 14 precision strikes on Ukrainian military sites over week"
-    },
-    {
-      "timestamp": "2026-12-18T12:14:47.913275+00:00",
-      "tier": "gemini",
-      "article": "NATO aircraft resumes reconnaissance flights near Polish-Ukrainian border"
-    },
-    {
-      "timestamp": "2026-12-18T18:41:59.465703+00:00",
-      "tier": "gemini",
-      "article": "Nepalis protest Israeli strike that killed four UN peacekeepers in Syria"
-    },
-    {
-      "timestamp": "2026-12-18T18:42:21.125651+00:00",
-      "tier": "gemini",
-      "article": "Four civilians killed, 28 wounded this week in Ukrainian attacks on Kherson Region"
-    },
     {
       "timestamp": "2026-12-18T18:42:43.509965+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-25T00:00:05.346771+00:00",
       "tier": "gemini",
       "article": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)"
+    },
+    {
+      "timestamp": "2026-12-25T05:43:47.768790+00:00",
+      "tier": "gemini",
+      "article": "S-400 components ready for being supplied to Indonesia from Turkey \u2014 portal"
+    },
+    {
+      "timestamp": "2026-12-25T05:44:14.438778+00:00",
+      "tier": "gemini",
+      "article": "Iran destroys US GARC USV in Strait of Hormuz"
+    },
+    {
+      "timestamp": "2026-12-25T05:44:34.686103+00:00",
+      "tier": "gemini",
+      "article": "Denmark Buys Two US Combatant Craft Medium Boats for $38.9M"
+    },
+    {
+      "timestamp": "2026-12-25T05:44:51.528131+00:00",
+      "tier": "gemini",
+      "article": "Ukraine Expects Two Polish MiG-29 Jets Early Next Year, Envoy Says"
     }
   ]
 }
