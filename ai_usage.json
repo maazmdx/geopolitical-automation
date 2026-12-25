@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7602,
+  "total_calls": 7606,
   "tiers": {
     "groq": 6056,
-    "gemini": 1546
+    "gemini": 1550
   },
   "log": [
-    {
-      "timestamp": "2026-12-18T04:32:35.671435+00:00",
-      "tier": "gemini",
-      "article": "Seven missing after fire breaks out on tanker off Djibouti's coast"
-    },
-    {
-      "timestamp": "2026-12-18T04:32:54.641211+00:00",
-      "tier": "gemini",
-      "article": "IRGC Navy: Four oil tankers explode east and west of Strait of Hormuz"
-    },
-    {
-      "timestamp": "2026-12-18T12:13:44.511701+00:00",
-      "tier": "gemini",
-      "article": "Nepal\u2019s FM to Visit Zionist entity, Syria after UN Peacekeepers Killed in Israeli Strike - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-18T12:14:05.505896+00:00",
-      "tier": "gemini",
-      "article": "US military strike on boat in the Caribbean kills three people"
-    },
     {
       "timestamp": "2026-12-18T12:14:25.752057+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-24T19:52:44.997448+00:00",
       "tier": "gemini",
       "article": "What happens to diplomacy when the world no longer agrees on the rules?"
+    },
+    {
+      "timestamp": "2026-12-24T23:59:10.163381+00:00",
+      "tier": "gemini",
+      "article": "At least three people killed in airstrike on central Iraq \u2014 news outlet"
+    },
+    {
+      "timestamp": "2026-12-24T23:59:28.931778+00:00",
+      "tier": "gemini",
+      "article": "Yemen\u2019s Houthis claim strikes on energy sites across Saudi Arabia"
+    },
+    {
+      "timestamp": "2026-12-24T23:59:46.868838+00:00",
+      "tier": "gemini",
+      "article": "Araghchi: No justification can exempt those responsible for Minab crime from accountability"
+    },
+    {
+      "timestamp": "2026-12-25T00:00:05.346771+00:00",
+      "tier": "gemini",
+      "article": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)"
     }
   ]
 }

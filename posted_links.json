@@ -1,8 +1,53 @@
 {
+  "4274deb5b80bae544c4726c6004149d80390e1cef5854ce4f215af2a521eb43c": {
+    "url": "DDGeopolitics/203043",
+    "title": "Reported US Drone Strike Targets Vehicles North of Babylon Amid Regional Tensions",
+    "published": "2026-12-25T00:04:12.467737+00:00"
+  },
+  "c58b6baadfc7aaf521bce86cd25f0d9f687323c695bbbfedf88471fff8c2f27b": {
+    "url": "QudsNen/249421",
+    "title": "Israeli Settlers Escorted by Military Forces Raid Village South of Nablus",
+    "published": "2026-12-25T00:03:35.889668+00:00"
+  },
+  "979183b8ea7cb0c55745bc4a80addaf8560c5250af17951fad0ef6a78689ce84": {
+    "url": "QudsNen/249423",
+    "title": "Netanyahu Urges Calm at Knesset Amid Protests Against New Government",
+    "published": "2026-12-25T00:02:01.810310+00:00"
+  },
+  "49ec27312d3d3cff5f397337ffd07065c9408f161422d736ddd9e11318ea8d45": {
+    "url": "thecradlemedia/72738",
+    "title": "Yemeni Forces Secure Strategic Heights Overlooking Taiz City",
+    "published": "2026-12-25T00:00:45.404864+00:00"
+  },
+  "587a75ea003a01e501bb364759a9bfb7111663ae229acd538177de00a4a7faa1": {
+    "url": "thecradlemedia/72739",
+    "title": "US Federal Court Blocks Executive Sanctions Against International Criminal Court",
+    "published": "2026-12-25T00:00:41.977706+00:00"
+  },
+  "157d68008779b1cf034c91d24cba55101f16586b91dcee42f59c7119b9d9060c": {
+    "url": "thecradlemedia/72749",
+    "title": "Suspected US Strike Targets Kataib Hezbollah Vehicles in Jurf al-Sakhar",
+    "published": "2026-12-25T00:00:37.715529+00:00"
+  },
+  "ae56c8d2611a837e026348b54ee2aaa71be8bfc0ffaf7e7b1276072b85ed78aa": {
+    "url": "https://rt-english.com/news/650561-yemen-houthis-saudi-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Yemen\u2019s Houthis claim strikes on energy sites across Saudi Arabia",
+    "published": "2026-12-24T21:18:08+00:00"
+  },
+  "b9285d3df1728885121122b1eac8efcb0c502de70997ab7cb40f9bf5c62ef974": {
+    "url": "https://tass.com/emergencies/2240911",
+    "title": "At least three people killed in airstrike on central Iraq \u2014 news outlet",
+    "published": "2026-12-24T20:12:33+00:00"
+  },
   "27cadf8f4b33b5f9988a13013b9b5ebff43f832d9dd34ac91d9e26039afb0fe2": {
     "url": "Middle_East_Spectator/38755",
     "title": "IRGC Reportedly Downs US MQ-9 Reaper Drone Over Jask Airspace",
     "published": "2026-12-24T19:57:34.889599+00:00"
+  },
+  "2c69c2df6417b3ff56eabda2b1ff8105ca0c5a14daccde4576c6edac18ee794d": {
+    "url": "https://en.irna.ir/news/86358375/Araghchi-No-justification-can-exempt-those-responsible-for-Minab",
+    "title": "Araghchi: No justification can exempt those responsible for Minab crime from accountability",
+    "published": "2026-12-24T19:55:48+00:00"
   },
   "389ea1c08324aeaa5e47f9d9cb0896bfe9a3389d3d12954546cd47173ed9979c": {
     "url": "Middle_East_Spectator/38762",
@@ -123,6 +168,11 @@
     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
     "published": "2026-12-24T04:36:40+00:00"
+  },
+  "4a89661f6b8434db11cec500eebe1c76a599b06078d4e53b0b305279296b9751": {
+    "url": "https://rt-english.com/news/650521-lebanon-protests-hezbollah-intesify/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)",
+    "published": "2026-12-24T01:59:59+00:00"
   },
   "82008d149586e272efe7b0cc5078e5090ce90ce726d8ace12d8aef2dacf130db": {
     "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
@@ -698,55 +748,5 @@
     "url": "https://thecradle.co/articles-id/41685",
     "title": "Yemen targets Jeddah gas facility following wave of Saudi strikes",
     "published": "2026-12-20T17:34:45+00:00"
-  },
-  "b8ed175878186d9259e1b1984370a973012598e39b5bf8c4aa8a2dcf89eeb973": {
-    "url": "https://www.tehrantimes.com/news/533364/Two-killed-in-vehicle-explosion-in-Malard",
-    "title": "Two killed in vehicle explosion in Malard\u00a0",
-    "published": "2026-12-20T17:16:29+00:00"
-  },
-  "dc82c771deec219504f1e1bd78cb46238b4fa6538a9282ea9a562d854d4a6979": {
-    "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-    "title": "Explosion near Tehran kills two in suspected assassination",
-    "published": "2026-12-20T14:58:40+00:00"
-  },
-  "809e4347c7b0051c66fa553dba1d60c308d6a07fc463e36da96407ed87aa8095": {
-    "url": "https://tass.com/defense/2238501",
-    "title": "Over 130 ambulances attacked by Ukrainian troops in 2026 \u2014 Russian diplomat",
-    "published": "2026-12-20T14:48:06+00:00"
-  },
-  "7442a06ef0213348724d17eb599d24735cdff9dff534176e6f460fafb8aa4957": {
-    "url": "https://thecradle.co/articles-id/41684",
-    "title": "Resistance supporters flood Lebanese capital in largest protest since start of demonstrations",
-    "published": "2026-12-20T14:43:42+00:00"
-  },
-  "e7ebd44d041c0f465c02d1368b48a258e1bb17ab1ae83e852f0c3c449f02bd9f": {
-    "url": "QudsNen/248924",
-    "title": "French Education Minister \u00c9douard Geffray has launched an official investigation",
-    "published": "2026-12-20T14:16:00.791338+00:00"
-  },
-  "965e935d57f6f0a74262bf5c7146344031f3aac3242fd0b2369ed3085d945d84": {
-    "url": "Middle_East_Spectator/38668",
-    "title": "Mass Pro-Hezbollah Demonstrations Erupt Across Lebanon",
-    "published": "2026-12-20T14:15:53.330214+00:00"
-  },
-  "a4b25b98ee3993ff10d013568976f01e1bd8c32cf55ccce453354607e8eab684": {
-    "url": "Middle_East_Spectator/38677",
-    "title": "Hezbollah Secretary General Sheikh Naim Qassem Outlines Resistance Demands in New Address",
-    "published": "2026-12-20T14:14:58.545843+00:00"
-  },
-  "1ef4c5ab4a5170f5b6adaedba36d44b38019c76a0b1de4a897858f251663fce7": {
-    "url": "Middle_East_Spectator/38678",
-    "title": "Widespread Pro-Hezbollah Demonstrations Erupt Across Lebanon",
-    "published": "2026-12-20T14:14:55.836330+00:00"
-  },
-  "f29051f76a85021b0d7df5920fb8e7628f00483d3acdb20e454b37b763b6be31": {
-    "url": "Middle_East_Spectator/38685",
-    "title": "Gunfire Reported in Sunni Neighborhood of Beirut Following Hezbollah Demonstrations",
-    "published": "2026-12-20T14:13:36.201326+00:00"
-  },
-  "73c148d224f8dd90daa374d63d0636a11ed4cb8b89e2a3e1cea78df3aa69a765": {
-    "url": "Middle_East_Spectator/38690",
-    "title": "Fatal Clashes Erupt Between Armed Residents and Anti-Hezbollah Protesters in Lebanon",
-    "published": "2026-12-20T14:13:15.232025+00:00"
   }
 }
