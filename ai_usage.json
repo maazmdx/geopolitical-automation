@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7617,
+  "total_calls": 7621,
   "tiers": {
     "groq": 6056,
-    "gemini": 1561
+    "gemini": 1565
   },
   "log": [
-    {
-      "timestamp": "2026-12-19T04:26:59.189153+00:00",
-      "tier": "gemini",
-      "article": "Lockheed to Prototype Battle Manager Linking Guam's 22 Missile Defense Systems"
-    },
-    {
-      "timestamp": "2026-12-19T04:27:16.227844+00:00",
-      "tier": "gemini",
-      "article": "Israeli Probe Blames Data Error for Shell That Killed UN Peacekeepers"
-    },
-    {
-      "timestamp": "2026-12-19T04:27:35.311784+00:00",
-      "tier": "gemini",
-      "article": "Iran opens 7th intl. transport, logistics exhibition as cabinet weighs comprehensive plan"
-    },
-    {
-      "timestamp": "2026-12-19T11:40:24.736443+00:00",
-      "tier": "gemini",
-      "article": "Russian forces strike Ukrainian army\u2019s transport, energy sites over past day \u2014 top brass"
-    },
     {
       "timestamp": "2026-12-19T11:40:43.608308+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-25T19:49:37.807455+00:00",
       "tier": "gemini",
       "article": "Powerful storm disrupts Christmas travel across US (VIDEOS)"
+    },
+    {
+      "timestamp": "2026-12-25T23:46:59.926759+00:00",
+      "tier": "gemini",
+      "article": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz"
+    },
+    {
+      "timestamp": "2026-12-25T23:47:19.275285+00:00",
+      "tier": "gemini",
+      "article": "Israeli hostage likely killed in 2023 IDF strike on Gaza \u2014 military"
+    },
+    {
+      "timestamp": "2026-12-25T23:47:42.247926+00:00",
+      "tier": "gemini",
+      "article": "Sudan's Army Says RSF Fighters Crossed From Ethiopia to Attack Gedaref"
+    },
+    {
+      "timestamp": "2026-12-25T23:48:01.459484+00:00",
+      "tier": "gemini",
+      "article": "IRGC spokesman mocks US over loss of 61st MQ-9 drone"
     }
   ]
 }
