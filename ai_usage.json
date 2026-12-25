@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7610,
+  "total_calls": 7614,
   "tiers": {
     "groq": 6056,
-    "gemini": 1554
+    "gemini": 1558
   },
   "log": [
-    {
-      "timestamp": "2026-12-18T18:42:43.509965+00:00",
-      "tier": "gemini",
-      "article": "RTX awards subcontract to GM for Tomahawk missile components"
-    },
-    {
-      "timestamp": "2026-12-18T18:43:02.366746+00:00",
-      "tier": "gemini",
-      "article": "Israel orders West Bank outpost removals, plans detention of violent settlers"
-    },
-    {
-      "timestamp": "2026-12-18T23:26:50.464119+00:00",
-      "tier": "gemini",
-      "article": "Iranian facility beneath Mount Pickaxe can withstand even nuclear strike \u2014 MP"
-    },
-    {
-      "timestamp": "2026-12-18T23:27:15.011759+00:00",
-      "tier": "gemini",
-      "article": "Protesters rally outside Israeli Embassy in Kathmandu"
-    },
     {
       "timestamp": "2026-12-18T23:27:32.092875+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-25T05:44:51.528131+00:00",
       "tier": "gemini",
       "article": "Ukraine Expects Two Polish MiG-29 Jets Early Next Year, Envoy Says"
+    },
+    {
+      "timestamp": "2026-12-25T13:18:47.028135+00:00",
+      "tier": "gemini",
+      "article": "One person, killed, 10 injured in Saudi Arabian strike on port in Yemen"
+    },
+    {
+      "timestamp": "2026-12-25T13:19:08.848439+00:00",
+      "tier": "gemini",
+      "article": "Ukraine Says Homegrown FP-7 Ballistic Missile Hit Russian Target"
+    },
+    {
+      "timestamp": "2026-12-25T13:19:25.973464+00:00",
+      "tier": "gemini",
+      "article": "Israeli Warplanes Strike Mayfadoun, Wadi Zibqin as Artillery, Gunfire Hit Southern Lebanon - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-25T13:19:46.290373+00:00",
+      "tier": "gemini",
+      "article": "Pentagon struggling to build nuclear submarines \u2013 watchdog"
     }
   ]
 }
