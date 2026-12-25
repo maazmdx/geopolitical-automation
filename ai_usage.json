@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7614,
+  "total_calls": 7617,
   "tiers": {
     "groq": 6056,
-    "gemini": 1558
+    "gemini": 1561
   },
   "log": [
-    {
-      "timestamp": "2026-12-18T23:27:32.092875+00:00",
-      "tier": "gemini",
-      "article": "US Army Hires Raytheon for Qatar Patriot Depot Work and Training"
-    },
-    {
-      "timestamp": "2026-12-18T23:27:52.907408+00:00",
-      "tier": "gemini",
-      "article": "Four violating tankers catch fire in Strait of Hormuz in one day: IRGC Navy"
-    },
-    {
-      "timestamp": "2026-12-19T04:26:39.364521+00:00",
-      "tier": "gemini",
-      "article": "Rubicon Center FPV drone crews destroy Ukrainian Paladin self-propelled howitzer"
-    },
     {
       "timestamp": "2026-12-19T04:26:59.189153+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-25T13:19:46.290373+00:00",
       "tier": "gemini",
       "article": "Pentagon struggling to build nuclear submarines \u2013 watchdog"
+    },
+    {
+      "timestamp": "2026-12-25T19:48:58.973486+00:00",
+      "tier": "gemini",
+      "article": "Ukraine \u2018deliberately violated\u2019 Starlink rules \u2013 Musk"
+    },
+    {
+      "timestamp": "2026-12-25T19:49:18.047006+00:00",
+      "tier": "gemini",
+      "article": "IRGC warns it would target enemy AI data centers\u00a0"
+    },
+    {
+      "timestamp": "2026-12-25T19:49:37.807455+00:00",
+      "tier": "gemini",
+      "article": "Powerful storm disrupts Christmas travel across US (VIDEOS)"
     }
   ]
 }
