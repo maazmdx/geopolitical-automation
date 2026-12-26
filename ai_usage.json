@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7628,
+  "total_calls": 7632,
   "tiers": {
     "groq": 6056,
-    "gemini": 1572
+    "gemini": 1576
   },
   "log": [
-    {
-      "timestamp": "2026-12-19T20:59:53.483489+00:00",
-      "tier": "gemini",
-      "article": "Lebanese Health Ministry Reports Two Martyrs in Ongoing Israeli Attacks - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-19T21:00:13.271856+00:00",
-      "tier": "gemini",
-      "article": "Houthis claim strikes on Saudi power stations, urge port evacuations"
-    },
-    {
-      "timestamp": "2026-12-19T21:00:30.092102+00:00",
-      "tier": "gemini",
-      "article": "Lebanese Ministry of Public Health: Two citizens were killed in an Israeli enemy airstrike on the town of Al-Jarmaq, in the Marjeyoun District - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-19T21:00:47.701197+00:00",
-      "tier": "gemini",
-      "article": "Germany grants intelligence agencies sweeping sabotage and surveillance powers"
-    },
     {
       "timestamp": "2026-12-20T00:34:53.418823+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-26T12:39:54.527258+00:00",
       "tier": "gemini",
       "article": "AI is changing nature of nuclear deterrence, adding rung on escalation ladder \u2014 expert"
+    },
+    {
+      "timestamp": "2026-12-26T18:41:32.790360+00:00",
+      "tier": "gemini",
+      "article": "2 women killed, 24 people injured in Riyadh amid fighting between Yemen and Saudi Arabia"
+    },
+    {
+      "timestamp": "2026-12-26T18:41:55.464654+00:00",
+      "tier": "gemini",
+      "article": "The flag still stands\u00a0"
+    },
+    {
+      "timestamp": "2026-12-26T18:42:15.687672+00:00",
+      "tier": "gemini",
+      "article": "Houthi attack on Riyadh leaves two killed, 24 others injured"
+    },
+    {
+      "timestamp": "2026-12-26T18:42:35.207974+00:00",
+      "tier": "gemini",
+      "article": "No Christmas allowed: Islamic nation cracks down non-Muslim festivities"
     }
   ]
 }
