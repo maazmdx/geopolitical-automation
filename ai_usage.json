@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7625,
+  "total_calls": 7628,
   "tiers": {
     "groq": 6056,
-    "gemini": 1569
+    "gemini": 1572
   },
   "log": [
-    {
-      "timestamp": "2026-12-19T16:43:32.345199+00:00",
-      "tier": "gemini",
-      "article": "Russia strikes electrical substation in Budyatichi in Volyn Region"
-    },
-    {
-      "timestamp": "2026-12-19T16:43:56.507281+00:00",
-      "tier": "gemini",
-      "article": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia"
-    },
-    {
-      "timestamp": "2026-12-19T16:44:15.973371+00:00",
-      "tier": "gemini",
-      "article": "Epstein Files Break Trump\u2019s Grip"
-    },
     {
       "timestamp": "2026-12-19T20:59:53.483489+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-26T05:04:55.401074+00:00",
       "tier": "gemini",
       "article": "Two tankers explode near the Strait of Hormuz"
+    },
+    {
+      "timestamp": "2026-12-26T12:39:14.826132+00:00",
+      "tier": "gemini",
+      "article": "Israel\u2019s Defense Minister Seeks Criminal Probe of Netanyahu\u2019s Iran Strike Order"
+    },
+    {
+      "timestamp": "2026-12-26T12:39:34.359726+00:00",
+      "tier": "gemini",
+      "article": "US warship spotted near Cuba as military tensions escalate"
+    },
+    {
+      "timestamp": "2026-12-26T12:39:54.527258+00:00",
+      "tier": "gemini",
+      "article": "AI is changing nature of nuclear deterrence, adding rung on escalation ladder \u2014 expert"
     }
   ]
 }
