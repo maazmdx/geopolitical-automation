@@ -1,4 +1,44 @@
 {
+  "94290fd672f400c8246d233366b5a76963c60c59ad32a4cccfd1bff111911e09": {
+    "url": "intelslava/100652",
+    "title": "Ballistic Missile Barrage Strikes Kyiv Infrastructure and Residential Areas",
+    "published": "2026-12-26T05:11:34.488492+00:00"
+  },
+  "27953e51189d1e6165d4a6241cef9a5f5ef6cba37b51792425b64f7d5ce58309": {
+    "url": "presstv/220468",
+    "title": "IRGC Chief Vahidi Warns Adversaries of Severe Retaliation Amid Nationwide Rallies",
+    "published": "2026-12-26T05:09:56.863074+00:00"
+  },
+  "e27ef765b9e9854e8cdf7e16708396f9ef81b5b4ce6fda2e07d7b807ae412ffa": {
+    "url": "militarywave/26162",
+    "title": "Siberian Truckers Ignite Tires with Fuel to Combat Extreme Minus-50 Celsius Cold in Yakutia",
+    "published": "2026-12-26T05:07:40.907171+00:00"
+  },
+  "6f7077c9b8a9cd49627db718ea4fed88e6cf361515270ff15352802c297a04a9": {
+    "url": "Middle_East_Spectator/38775",
+    "title": "Renewed Clashes Erupt on the Periphery of Contested Yemeni City of Taizz",
+    "published": "2026-12-26T05:07:01.861693+00:00"
+  },
+  "984fa3be3301b6c19ef7bf7e4ddd2e87e2d21195e3383efc984141fcf7e35c85": {
+    "url": "thecradlemedia/72796",
+    "title": "US Airstrike Targets Kataib Hezbollah Vehicles in Iraq's Jurf al-Sakhar",
+    "published": "2026-12-26T05:05:03.737376+00:00"
+  },
+  "fad6a887bf13a00ada1e228eaeb658f19301aa5494b61988a1d2cbffa32a70a8": {
+    "url": "thecradlemedia/72797",
+    "title": "Israel Contracts Washington Think Tank MEMRI to Bolster Global Public Diplomacy Efforts",
+    "published": "2026-12-26T05:05:01.262696+00:00"
+  },
+  "1d6d625c513916d94d4f3b65cfde5b9881e2b7afa93e2ff2a2f488fdcdda1e78": {
+    "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+    "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+    "published": "2026-12-26T04:17:02+00:00"
+  },
+  "b26a9e16711727c2880c1e1e5dd5af43456b85994cfe891d6f65c65ece12744a": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+    "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+    "published": "2026-12-26T03:26:31+00:00"
+  },
   "d6af8badadebeaff78c0172abd9a93c08342b4f6bf668e56d63b441509989aa1": {
     "url": "militarywave/26165",
     "title": "Christmas Night Airstrikes Target Gaza Strip Near Catholic Church and Khan Younis Residence",
@@ -64,6 +104,11 @@
     "title": "IRGC warns it would target enemy AI data centers\u00a0",
     "published": "2026-12-25T18:00:49+00:00"
   },
+  "ddb52fa27e73abf6e82385843414cb39a829eaaaef8101462929c104285019a2": {
+    "url": "https://english.almanar.com.lb/article/167417/",
+    "title": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon",
+    "published": "2026-12-25T17:57:27+00:00"
+  },
   "42b74fba9bce118c546778581c3adfe0a6611b5259814f10d60549aff6fbad1c": {
     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
     "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
@@ -123,6 +168,11 @@
     "url": "https://tass.com/world/2241153",
     "title": "One person, killed, 10 injured in Saudi Arabian strike on port in Yemen",
     "published": "2026-12-25T11:44:54+00:00"
+  },
+  "15d57c0602f2bc1ad4d126bf03220678c2ea53d6ea4b6a5d77106c1835a8de8e": {
+    "url": "https://en.mehrnews.com/news/250342/Two-tankers-explode-near-the-Strait-of-Hormuz",
+    "title": "Two tankers explode near the Strait of Hormuz",
+    "published": "2026-12-25T09:55:05+00:00"
   },
   "2bb830a03337d5c86c00c53be1dea0ad1e57972e0e88734a0317757b7acfe607": {
     "url": "https://english.almanar.com.lb/article/167252/",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72637",
     "title": "US Naval Blockade of Iran Strains Fleet Readiness and Drains Military Resources, Officials Warn",
     "published": "2026-12-22T05:59:22.025545+00:00"
-  },
-  "5c232da11d546cd1403c4062a8783356b14acadd234bcc667f377929b13bbc73": {
-    "url": "thecradlemedia/72639",
-    "title": "Iran Escalates Tensions With UAE at UN Security Council Over Alleged Airstrikes",
-    "published": "2026-12-22T05:59:14.623869+00:00"
-  },
-  "cd89e3cd9b9c86154546c0412ca1db6f72f1d02d6751a1df2ce0f0450e2390e1": {
-    "url": "https://en.mehrnews.com/news/250283/2-more-violating-tankers-catch-fire-in-Hormuz-after-mines-hit",
-    "title": "2 more violating tankers catch fire in Hormuz after mines hit",
-    "published": "2026-12-22T05:14:36+00:00"
-  },
-  "75462b282163bd94dd471e868bce012a969946e8c3885123f8e2b1755d297ba5": {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-    "title": "Iraq condemns drone strike amid suspicion of assassination",
-    "published": "2026-12-21T23:38:01+00:00"
-  },
-  "063421e43c799ebb9ce7c95e7c8479419c1317a043d21b476fb7319cfafe4620": {
-    "url": "Middle_East_Spectator/38727",
-    "title": "Iranian Military Intercepts and Downs US MQ-1 Gray Eagle Drone",
-    "published": "2026-12-21T22:58:35.043001+00:00"
-  },
-  "065c4c16795c5390e044d7d1c77bddf7c0b7474e020c0aff8244b4a0d7e1c8b2": {
-    "url": "Middle_East_Spectator/38728",
-    "title": "Kata'b Hezbollah Leader Abu Hussain al-Hamidawi Emerges in Baghdad Following Targeted Strike",
-    "published": "2026-12-21T22:57:39.805368+00:00"
-  },
-  "be8c1ad3c37fb69009f91a2cb29e84f3f5e0b56a0c08e3e2be5377716cc42a32": {
-    "url": "Middle_East_Spectator/38731",
-    "title": "Iranian Ballistic Missiles and Drones Target US Military Installations in Kuwait",
-    "published": "2026-12-21T22:57:10.304314+00:00"
-  },
-  "53dab97d82ce151bb3e9aff07328dcefa26ab843c535ec2dcd598be81a4332ed": {
-    "url": "thecradlemedia/72626",
-    "title": "Israel Receives 3,700 Tons of US and German Military Supplies via Ashdod and Haifa Ports",
-    "published": "2026-12-21T22:56:49.082041+00:00"
-  },
-  "35fe4e70d56e99f30450a8fb70b231272236ee4454dfb5d6f90a6f005dc657a7": {
-    "url": "thecradlemedia/72640",
-    "title": "Former Lebanese Military and Intelligence Commanders Detained Over 2020 Beirut Port Blast",
-    "published": "2026-12-21T22:54:32.441763+00:00"
-  },
-  "717baf4b697ceed6a241e176780e24086c8c7ba1d8785010a27ca4648b41f4d3": {
-    "url": "thecradlemedia/72641",
-    "title": "Israeli Defense Leadership Issues 90-Day Ultimatum to Disarm Hamas Amid Threat of Renewed Gaza Offensive",
-    "published": "2026-12-21T22:54:30.346358+00:00"
-  },
-  "0fed73e8bd238cf379c3f46cd758bcfba999147e4b5d0963bf5982cc9903f310": {
-    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "published": "2026-12-21T22:44:35+00:00"
   }
 }

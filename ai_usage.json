@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7621,
+  "total_calls": 7625,
   "tiers": {
     "groq": 6056,
-    "gemini": 1565
+    "gemini": 1569
   },
   "log": [
-    {
-      "timestamp": "2026-12-19T11:40:43.608308+00:00",
-      "tier": "gemini",
-      "article": "Houthis strike power distribution station in southwestern Saudi Arabia"
-    },
-    {
-      "timestamp": "2026-12-19T11:41:01.691154+00:00",
-      "tier": "gemini",
-      "article": "E4+R4 countries call for de-escalation around Iran, ensuring free navigation"
-    },
-    {
-      "timestamp": "2026-12-19T11:41:20.392204+00:00",
-      "tier": "gemini",
-      "article": "Russia sees Latvia\u2019s hostility, prepares potential countermeasures \u2014 diplomat"
-    },
-    {
-      "timestamp": "2026-12-19T16:43:10.807018+00:00",
-      "tier": "gemini",
-      "article": "Dozens of Saudi soldiers were killed or injured in three Yemeni strikes on Al-Aqaba Camp, the 11th Saudi Brigade Camp, and the Al-Madaya Power Station in Jizan: military spokesman - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-12-19T16:43:32.345199+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-25T23:48:01.459484+00:00",
       "tier": "gemini",
       "article": "IRGC spokesman mocks US over loss of 61st MQ-9 drone"
+    },
+    {
+      "timestamp": "2026-12-26T05:03:55.306713+00:00",
+      "tier": "gemini",
+      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-26T05:04:15.377039+00:00",
+      "tier": "gemini",
+      "article": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border"
+    },
+    {
+      "timestamp": "2026-12-26T05:04:36.044800+00:00",
+      "tier": "gemini",
+      "article": "Kyiv attacked by missiles as Christmas ceasefire ends"
+    },
+    {
+      "timestamp": "2026-12-26T05:04:55.401074+00:00",
+      "tier": "gemini",
+      "article": "Two tankers explode near the Strait of Hormuz"
     }
   ]
 }
