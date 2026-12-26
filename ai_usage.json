@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7632,
+  "total_calls": 7636,
   "tiers": {
     "groq": 6056,
-    "gemini": 1576
+    "gemini": 1580
   },
   "log": [
-    {
-      "timestamp": "2026-12-20T00:34:53.418823+00:00",
-      "tier": "gemini",
-      "article": "Seven killed as Hasina\u2019s supporters clash with Bangladeshi security forces"
-    },
-    {
-      "timestamp": "2026-12-20T00:35:10.559916+00:00",
-      "tier": "gemini",
-      "article": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise"
-    },
-    {
-      "timestamp": "2026-12-20T00:35:27.707328+00:00",
-      "tier": "gemini",
-      "article": "Three survivors rescued after US boat strike in Pacific"
-    },
-    {
-      "timestamp": "2026-12-20T00:35:44.873124+00:00",
-      "tier": "gemini",
-      "article": "All flights grounded at LA Airport after radar glitch: report"
-    },
     {
       "timestamp": "2026-12-20T07:45:37.980623+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-26T18:42:35.207974+00:00",
       "tier": "gemini",
       "article": "No Christmas allowed: Islamic nation cracks down non-Muslim festivities"
+    },
+    {
+      "timestamp": "2026-12-26T23:27:58.457979+00:00",
+      "tier": "gemini",
+      "article": "Israeli Air Raid on Mount Lebanon Apartment Leaves Martyrs, Injuries - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-26T23:28:20.123095+00:00",
+      "tier": "gemini",
+      "article": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant"
+    },
+    {
+      "timestamp": "2026-12-26T23:28:37.299140+00:00",
+      "tier": "gemini",
+      "article": "Russian forces strictly observed ceasefire regime on December 24-26 \u2014 top brass"
+    },
+    {
+      "timestamp": "2026-12-26T23:28:57.273528+00:00",
+      "tier": "gemini",
+      "article": "Russia ready to build small-scale NPP in Kyrgyzstan, sees positive response \u2014 ambassador"
     }
   ]
 }

@@ -1,4 +1,39 @@
 {
+  "46d394be81a7e2cab0e7d73ead5b8d21c6c0f8f7df6813098fac967464f9c0f3": {
+    "url": "QudsNen/249617",
+    "title": "Israeli Settlers Attack West Bank Village of Abu Falah Leaving Two Wounded",
+    "published": "2026-12-26T23:32:23.067421+00:00"
+  },
+  "e4d05bfe2ff11370cdf5d33c1d02c9d550f9c96d3a494f059f5f6a5f07473b66": {
+    "url": "QudsNen/249618",
+    "title": "Israel Confirms Strike on Senior Hezbollah Commander in Violation of Ceasefire",
+    "published": "2026-12-26T23:31:17.407095+00:00"
+  },
+  "b477ad004c8b276dea089bb7c55ef14bd58d38df5a9e6a41fb6859fb5fb577ef": {
+    "url": "QudsNen/249628",
+    "title": "Palestinian Bus Driver Attacked by Israeli Settlers Near West Bank Settlement",
+    "published": "2026-12-26T23:30:55.032926+00:00"
+  },
+  "17ba187e7baf21ef58a692549dd3faea7dd4d0b313cb43018c9e7f189fab529b": {
+    "url": "thecradlemedia/72844",
+    "title": "Iraqi Forces on Maximum Alert Following Kataib Hezbollah Threats Over U.S. Embassy",
+    "published": "2026-12-26T23:29:16.186536+00:00"
+  },
+  "f1394c81b2856f49a77dd346e8d6dedc14323ab7691bcc4cac440e0364bcdb47": {
+    "url": "thecradlemedia/72845",
+    "title": "Retaliatory Strikes on Riyadh Critical Infrastructure Cause Casualties and Damage",
+    "published": "2026-12-26T23:29:13.751144+00:00"
+  },
+  "b5503777b8213612c4abab6684f6603c1ea363e57fe94edc07e49d70acc4e356": {
+    "url": "thecradlemedia/72852",
+    "title": "Israeli Airstrike Targets Residential Area South of Beirut Amid Rising Regional Tensions",
+    "published": "2026-12-26T23:29:09.959117+00:00"
+  },
+  "728482f31e9b2d48c7db4a3c7fff6e9f1be32fe270b73ee20386474daf1a0649": {
+    "url": "https://english.almanar.com.lb/article/167927/",
+    "title": "Israeli Air Raid on Mount Lebanon Apartment Leaves Martyrs, Injuries - Al-Manar TV Lebanon",
+    "published": "2026-12-26T20:27:52+00:00"
+  },
   "72bca4b9e1b1d14a1119000076350bf593c3ca41b8be096a1789cb85bdb4bfb5": {
     "url": "QudsNen/249592",
     "title": "Israeli Forces Detain Three Family Members During Hebron-Area Raid",
@@ -13,6 +48,11 @@
     "url": "thecradlemedia/72836",
     "title": "Israeli Forces Back Settlement Expansion as Dozens of Olive Trees Destroyed Near Salfit",
     "published": "2026-12-26T18:44:40.386189+00:00"
+  },
+  "ecc68f4d5e7322d023da18924dd79e6f041f1950a05a48ab8b805587e53e350a": {
+    "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "published": "2026-12-26T18:44:12+00:00"
   },
   "0adc159715302d7270c1a24e181cb83e3498f1eecffb5230b6a3535c600f14bd": {
     "url": "thecradlemedia/72846",
@@ -74,6 +114,11 @@
     "title": "Turkiye Initiates S-400 Missile System Transfer to Indonesia Amid F-35 Procurement Talks",
     "published": "2026-12-26T12:40:17.357517+00:00"
   },
+  "b6d7e3e3892f1c2650ead2e4f8c60162e206757e5281fd08b59bda23d7c3a0ce": {
+    "url": "https://tass.com/defense/2241503",
+    "title": "Russian forces strictly observed ceasefire regime on December 24-26 \u2014 top brass",
+    "published": "2026-12-26T11:25:27+00:00"
+  },
   "5f230b7953552f2fac133ebe67bf62bb63aa00c26bbe9dc858e879bcd3721dd7": {
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
     "title": "US warship spotted near Cuba as military tensions escalate",
@@ -123,6 +168,11 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
     "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
     "published": "2026-12-26T03:26:31+00:00"
+  },
+  "0d72f867d48585bac45bd33824088d14107f4c21f09ed919b8b06eec11f994eb": {
+    "url": "https://tass.com/politics/2241431",
+    "title": "Russia ready to build small-scale NPP in Kyrgyzstan, sees positive response \u2014 ambassador",
+    "published": "2026-12-26T00:11:24+00:00"
   },
   "d6af8badadebeaff78c0172abd9a93c08342b4f6bf668e56d63b441509989aa1": {
     "url": "militarywave/26165",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72676",
     "title": "UN Raises 2026 Palestinian Aid Appeal to $4.6 Billion Amid Ongoing Access Barriers",
     "published": "2026-12-23T02:01:34.783883+00:00"
-  },
-  "969f1646f9fdbf521613561f2ad90a9849c93da106501b52b34dbc750011397a": {
-    "url": "thecradlemedia/72686",
-    "title": "Strategic Convergence: Connecting the Middle East Conflict to the African Sahel",
-    "published": "2026-12-23T02:01:32.894476+00:00"
-  },
-  "dc75a281135a5fa2a24265c40e0e3295ccdf55f720f6f9e8a5a258423d7bde28": {
-    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-    "title": "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-    "published": "2026-12-23T00:18:25+00:00"
-  },
-  "69c504753cabe1d42a4c71f74c488f94865027a23f65b0feac1f7b1363946997": {
-    "url": "DDGeopolitics/202847",
-    "title": "Zelensky Assesses Annual Strategic Deadlock at Foreign Ministry Briefing",
-    "published": "2026-12-22T20:21:50.563172+00:00"
-  },
-  "839800a39529202a7b2ff06c721b1a18e7a4f626e81344bcf0e37c434e78a8c0": {
-    "url": "DDGeopolitics/202850",
-    "title": "IRGC Footage Confirms Missile Strike on U.S.-Occupied Ali Al-Salem Airbase in Kuwait",
-    "published": "2026-12-22T20:21:08.237980+00:00"
-  },
-  "1628bc89864b329e7e079b68aa4687a89fe9513e17638a97c984c12c5962b64f": {
-    "url": "thecradlemedia/72674",
-    "title": "Israeli Drone Strikes Target Residential Sector in Southern Lebanese Town of Shoukine",
-    "published": "2026-12-22T20:19:31.059040+00:00"
-  },
-  "1487f2831529c7023908b4f01b2952c3074b3553d4b2a81d3da8071c2ccea84c": {
-    "url": "thecradlemedia/72677",
-    "title": "Netanyahu Pushes for Military Action Against Iran Amid Eisenkot-Trump Meetings",
-    "published": "2026-12-22T20:18:39.633150+00:00"
-  },
-  "9ff803a7f3d85d117462afe8ac008e844ba0e5445c31889c07f15f1b00dc9005": {
-    "url": "thecradlemedia/72680",
-    "title": "Yemeni Retaliatory Strikes Target Saudi Energy Sites Following Deadly Sanaa Airstrikes",
-    "published": "2026-12-22T20:18:05.614766+00:00"
-  },
-  "1c1bc5ac4cde7f4804a6d083276453cbd62ad5e72f7146291891aef1eb617813": {
-    "url": "thecradlemedia/72682",
-    "title": "US Senate Summons Hegseth Over Clandestine 10-Month Military Campaign Against Iran",
-    "published": "2026-12-22T20:17:57.256176+00:00"
-  },
-  "df02c778c4044d1c9c19596a66c03392d3a0abf17a845e77ab51a954d4b1acc3": {
-    "url": "https://rt-english.com/news/650468-merz-refuse-push-ban-afd/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Chancellor Friedrich Merz refuses to join German states\u2019 push for AfD ban",
-    "published": "2026-12-22T18:29:38+00:00"
-  },
-  "786fb9f624731d95c9a3b1d793ae479d8f7991df074cfcc0c893a5261ecff51a": {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-    "title": "Israeli attacks kill five Palestinians across Gaza",
-    "published": "2026-12-22T17:15:14+00:00"
   }
 }
