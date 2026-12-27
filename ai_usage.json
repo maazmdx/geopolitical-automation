@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7640,
+  "total_calls": 7643,
   "tiers": {
     "groq": 6056,
-    "gemini": 1584
+    "gemini": 1587
   },
   "log": [
-    {
-      "timestamp": "2026-12-20T14:10:56.058833+00:00",
-      "tier": "gemini",
-      "article": "Spectrum: The UAE\u2019s \u2018Secret\u2019 War: 900 Strikes, Zero Secrets Left"
-    },
-    {
-      "timestamp": "2026-12-20T14:11:16.312298+00:00",
-      "tier": "gemini",
-      "article": "Saudi-led coalition says Houthi drone hits Jeddah gas facility"
-    },
-    {
-      "timestamp": "2026-12-20T14:11:34.341109+00:00",
-      "tier": "gemini",
-      "article": "Ukraine Flight-Tests Fiber-Optic Strike Drones Against Required Specs"
-    },
     {
       "timestamp": "2026-12-20T14:11:52.687430+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-27T04:53:46.579531+00:00",
       "tier": "gemini",
       "article": "Iran to defeat enemy at all stages: IRGC chief cmdr."
+    },
+    {
+      "timestamp": "2026-12-27T12:51:25.858015+00:00",
+      "tier": "gemini",
+      "article": "Three people injured in Ukrainian missile strike on Russia\u2019s Bryansk Region \u2014 governor"
+    },
+    {
+      "timestamp": "2026-12-27T12:51:51.112489+00:00",
+      "tier": "gemini",
+      "article": "Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh"
+    },
+    {
+      "timestamp": "2026-12-27T12:52:07.889768+00:00",
+      "tier": "gemini",
+      "article": "Hezbollah's top military commander killed in Israeli air strike"
     }
   ]
 }
