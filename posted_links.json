@@ -1,4 +1,44 @@
 {
+  "f342e271a4e4f0d1d496d36a73eee96945954aa7b5d40ec1f7602d64d3b5d814": {
+    "url": "BellumActaNews/179451",
+    "title": "Pro-Hezbollah Demonstrators Block Access Roads to Beirut International Airport Amid Government Tensions",
+    "published": "2026-12-27T04:55:49.553445+00:00"
+  },
+  "13427289e14541b431617aaf265ee0d973db51668428603ee95ac2ad6bd96cff": {
+    "url": "warmonitors/47155",
+    "title": "Hezbollah Roadblocks Disrupt Traffic Leading to Lebanon's Main International Airport",
+    "published": "2026-12-27T04:55:04.445053+00:00"
+  },
+  "a21eee7752025d3d69390245fc800c34c609ce62e50a47077f277fa7973a63e6": {
+    "url": "DDGeopolitics/203243",
+    "title": "Israeli Airstrike Targets Senior Hezbollah Commander South of Beirut",
+    "published": "2026-12-27T04:54:27.707258+00:00"
+  },
+  "1f42e4a2582d1bef4544955e82e78fe9e1e0efa880b593d36681eb97654cae5a": {
+    "url": "DDGeopolitics/203255",
+    "title": "Russian Drone Strikes Target Dnipro River Crossings and Zaporizhzhia District",
+    "published": "2026-12-27T04:54:17.381721+00:00"
+  },
+  "7eeeb79bd73d19b26f01cb712c5ed43ba66a5787cbbac14453b6b3dd5d13d661": {
+    "url": "thecradlemedia/72839",
+    "title": "Netanyahu Calls for Tel Aviv Protests as Security Forces Brace for Unrest",
+    "published": "2026-12-27T04:53:54.526862+00:00"
+  },
+  "99d7630ea7519690173577868b5c7593820b13cdcc4b0ebda1baae42cc16fb1c": {
+    "url": "thecradlemedia/72843",
+    "title": "Security Forces Deploy Across Baghdad Amid Standoff Involving Kataib Hezbollah and Iraqi Government",
+    "published": "2026-12-27T04:53:52.478130+00:00"
+  },
+  "1eaf496266b923dd174e414f95b579e44b4f6aaf28bd5ff92b70940357404da2": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "title": "Israel releases footage of deadly airstrike in southern Syria",
+    "published": "2026-12-27T04:11:01+00:00"
+  },
+  "1ab0dc6a7d71a63495f4656431c0bd3af0b67226f668f7a26c71e1cd2eba7790": {
+    "url": "https://thedefensepost.com/2026/12/26/turkeys-akinci-drone-hits-target-in-first-som-b1-cruise-missile-firing/",
+    "title": "Turkey\u2019s Akinci Drone Hits Target in First SOM-B1 Cruise Missile Firing",
+    "published": "2026-12-27T04:07:02+00:00"
+  },
   "46d394be81a7e2cab0e7d73ead5b8d21c6c0f8f7df6813098fac967464f9c0f3": {
     "url": "QudsNen/249617",
     "title": "Israeli Settlers Attack West Bank Village of Abu Falah Leaving Two Wounded",
@@ -33,6 +73,11 @@
     "url": "https://english.almanar.com.lb/article/167927/",
     "title": "Israeli Air Raid on Mount Lebanon Apartment Leaves Martyrs, Injuries - Al-Manar TV Lebanon",
     "published": "2026-12-26T20:27:52+00:00"
+  },
+  "c91706a3cd0738bb237adaa86c65fa6d068c6c2ceda3610bdab1f082ed6ab640": {
+    "url": "https://tass.com/emergencies/2241537",
+    "title": "Three killed, two others injured in Ukrainian drone attack on Melitopol-Moscow bus",
+    "published": "2026-12-26T19:18:11+00:00"
   },
   "72bca4b9e1b1d14a1119000076350bf593c3ca41b8be096a1789cb85bdb4bfb5": {
     "url": "QudsNen/249592",
@@ -118,6 +163,11 @@
     "url": "https://tass.com/defense/2241503",
     "title": "Russian forces strictly observed ceasefire regime on December 24-26 \u2014 top brass",
     "published": "2026-12-26T11:25:27+00:00"
+  },
+  "f9da393b499b984c354dc1195cf4137b421d16c82508c366d68be7f9b094c53a": {
+    "url": "https://en.mehrnews.com/news/250355/Iran-to-defeat-enemy-at-all-stages-IRGC-chief-cmdr",
+    "title": "Iran to defeat enemy at all stages: IRGC chief cmdr.",
+    "published": "2026-12-26T07:48:14+00:00"
   },
   "5f230b7953552f2fac133ebe67bf62bb63aa00c26bbe9dc858e879bcd3721dd7": {
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72672",
     "title": "Yemeni Forces Launch Drone and Missile Strikes Targeting Saudi Energy Infrastructure and Jizan Port",
     "published": "2026-12-23T08:42:27.106830+00:00"
-  },
-  "3a5bdce11b4fb45c9453f662c74493c4ac9a418c93ee33c14069d82ab1219e01": {
-    "url": "thecradlemedia/72687",
-    "title": "Anti-Government Protesters Block Major Roads and Airport Access Across Beirut",
-    "published": "2026-12-23T08:42:23.098903+00:00"
-  },
-  "c13d2041de4e3471d9d84320dcd5ed89a845ffb892e8a7995f5800680e168351": {
-    "url": "https://en.mehrnews.com/news/250308/IRGC-downs-13th-U-S-MQM-170-drone-near-Qeshm",
-    "title": "IRGC downs 13th US MQM-170 drone near Qeshm",
-    "published": "2026-12-23T08:41:20+00:00"
-  },
-  "df182080b402abc765c37921ee9ef574a23cb918eb9111347add3de4dc07b5e8": {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-    "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-    "published": "2026-12-23T07:55:25+00:00"
-  },
-  "17b5891c8ab829afa455b5191b14a833e8919ca0ad53179844856c9666d6a855": {
-    "url": "https://en.mehrnews.com/news/250305/Donald-Trump-meets-with-Eisenkot-in-Florida",
-    "title": "Donald Trump meets with Eisenkot in Florida",
-    "published": "2026-12-23T07:10:14+00:00"
-  },
-  "516e4a46581d5ba4653606475fc6576a9fd56e9b1c1e00d3c974b2ab9065de18": {
-    "url": "https://rt-english.com/news/650475-us-sale-missile-stations-saudi/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "US approves missile warning equipment sale to Saudi Arabia amid surging Houthi attacks",
-    "published": "2026-12-23T04:34:02+00:00"
-  },
-  "0e2cddda495517cabfb73d0c9a5c6d5190da4ad314f3524c9cb8a3114f9341a5": {
-    "url": "DDGeopolitics/202886",
-    "title": "Missile Strike Damages Critical Energy Infrastructure in Odessa",
-    "published": "2026-12-23T02:04:21.374028+00:00"
-  },
-  "f173d5621b81b8e07dcb101bbe09c4f674cf2a4fbe90507060a412a54f925cf4": {
-    "url": "DDGeopolitics/202891",
-    "title": "Trump Suggests Potential for Virtual Surrender by Iran Amid Ongoing Strategic Tensions",
-    "published": "2026-12-23T02:04:11.404822+00:00"
-  },
-  "19b875c5aafad89943296734290f6a822827534e285297057225a372c2a7ea41": {
-    "url": "QudsNen/249236",
-    "title": "Israeli Forces Raid West Bank Residence in Al-Mughayyir, Assaulting Residents and Vandalizing Property",
-    "published": "2026-12-23T02:02:50.147904+00:00"
-  },
-  "d33c9ee3c7e18e11cb8f17392332441b2473a8b27e6463120085919aacbc09c3": {
-    "url": "QudsNen/249240",
-    "title": "Israeli Forces Detain Palestinians During Al-Fawwar Refugee Camp Raid in West Bank",
-    "published": "2026-12-23T02:02:41.118217+00:00"
-  },
-  "7569f8b5b95829d97065abd74b9a45452e3ea83d94b8a0415d7ef6d0b64578b1": {
-    "url": "thecradlemedia/72676",
-    "title": "UN Raises 2026 Palestinian Aid Appeal to $4.6 Billion Amid Ongoing Access Barriers",
-    "published": "2026-12-23T02:01:34.783883+00:00"
   }
 }

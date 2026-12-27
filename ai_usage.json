@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7636,
+  "total_calls": 7640,
   "tiers": {
     "groq": 6056,
-    "gemini": 1580
+    "gemini": 1584
   },
   "log": [
-    {
-      "timestamp": "2026-12-20T07:45:37.980623+00:00",
-      "tier": "gemini",
-      "article": "\u201cI Wasn\u2019t Even Two\u201d: Iran mourns its youngest war victims on birthday of slain girl"
-    },
-    {
-      "timestamp": "2026-12-20T07:45:57.068133+00:00",
-      "tier": "gemini",
-      "article": "Iranians Rally in Support of Hezbollah - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-20T07:46:16.097787+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian drone kills man, injures five people in Bryansk Region"
-    },
-    {
-      "timestamp": "2026-12-20T07:46:35.583983+00:00",
-      "tier": "gemini",
-      "article": "2 tankers violating navigation restriction exploded in Hormuz"
-    },
     {
       "timestamp": "2026-12-20T14:10:56.058833+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-26T23:28:57.273528+00:00",
       "tier": "gemini",
       "article": "Russia ready to build small-scale NPP in Kyrgyzstan, sees positive response \u2014 ambassador"
+    },
+    {
+      "timestamp": "2026-12-27T04:52:53.650125+00:00",
+      "tier": "gemini",
+      "article": "Israel releases footage of deadly airstrike in southern Syria"
+    },
+    {
+      "timestamp": "2026-12-27T04:53:10.551442+00:00",
+      "tier": "gemini",
+      "article": "Turkey\u2019s Akinci Drone Hits Target in First SOM-B1 Cruise Missile Firing"
+    },
+    {
+      "timestamp": "2026-12-27T04:53:27.935391+00:00",
+      "tier": "gemini",
+      "article": "Three killed, two others injured in Ukrainian drone attack on Melitopol-Moscow bus"
+    },
+    {
+      "timestamp": "2026-12-27T04:53:46.579531+00:00",
+      "tier": "gemini",
+      "article": "Iran to defeat enemy at all stages: IRGC chief cmdr."
     }
   ]
 }
