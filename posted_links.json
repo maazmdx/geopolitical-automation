@@ -1,4 +1,44 @@
 {
+  "0ed7fe18196cae74e96945289a4792c42058d5294e0853ce4915ae79b64df166": {
+    "url": "DDGeopolitics/203330",
+    "title": "Power Station Fire Erupts in Jeddah Following Reported Yemeni Missile Strike",
+    "published": "2026-12-27T18:50:17.063965+00:00"
+  },
+  "f43bd312429578d868b142e78512f89aba011ae1b209973dd46279c562458f9b": {
+    "url": "DDGeopolitics/203333",
+    "title": "Air Raid Sirens Sound in Southeastern Polish Border City",
+    "published": "2026-12-27T18:50:02.715698+00:00"
+  },
+  "4e9d0ce478cf6a563156953d2544f0df24f2838a07452e09a9f9d621270780dc": {
+    "url": "Middle_East_Spectator/38808",
+    "title": "Funeral Procession for Slain Hezbollah Commander Hajj Abu Issa Held in Beirut",
+    "published": "2026-12-27T18:49:33.556993+00:00"
+  },
+  "48dc9c0a14bb6b152b5662e96fe4d60357cb1d8755f302520a8784d58227fac0": {
+    "url": "Middle_East_Spectator/38813",
+    "title": "Yemeni Ballistic Missile and Drone Attack Strikes Jeddah Power Plant",
+    "published": "2026-12-27T18:47:01.338344+00:00"
+  },
+  "96bc714004d2e1408597e84ab3c044d161fd5d58415a62a46e9c184eef522150": {
+    "url": "thecradlemedia/72877",
+    "title": "Israeli Artillery Targets Wadi Saluqi in Southern Lebanon",
+    "published": "2026-12-27T18:46:47.017179+00:00"
+  },
+  "d0ff86f13ecdcc2c60ec309a628cf51b957c20fc488f0d87e60a05c9bfcb11bf": {
+    "url": "thecradlemedia/72878",
+    "title": "Kataib Hezbollah Suspends Operations Amid US Pressure on Iraqi Government",
+    "published": "2026-12-27T18:46:42.628331+00:00"
+  },
+  "1c69442db15b9307a6d3c37081623568cd4ff2a873e9dc0ab283c286b1b6dde3": {
+    "url": "https://english.almanar.com.lb/article/168352/",
+    "title": "Iran\u2019s Foreign Ministry Strongly Condemns Israeli Attack on Mount Lebanon, Assassination of Hezbollah Senior Commander - Al-Manar TV Lebanon",
+    "published": "2026-12-27T13:47:25+00:00"
+  },
+  "37f92ee6829628a6ef00fb00e227087a6cb54e03141d40a2c7f21202fce1c0d8": {
+    "url": "https://english.almanar.com.lb/article/168307/",
+    "title": "Lebanese Speaker Nabih Berri: Israeli Aggression and Assassinations Require Reordering National Priorities - Al-Manar TV Lebanon",
+    "published": "2026-12-27T13:23:37+00:00"
+  },
   "258dcc4be3464a0a0e09aee17015743ce02b126e4510a75b3eabcfdd75fc3856": {
     "url": "QudsNen/249659",
     "title": "Israeli Airstrike in Central Khan Younis Results in Palestinian Fatality",
@@ -28,6 +68,11 @@
     "url": "thecradlemedia/72871",
     "title": "Iran Condemns Israeli Airstrike in Beirut That Killed Senior Hezbollah Commander",
     "published": "2026-12-27T12:52:28.017550+00:00"
+  },
+  "d4018449209cc0cd8bf6b83fe8cda62d8df9604667f90c30208ac25ac7ec3d23": {
+    "url": "https://en.mehrnews.com/news/250401/VIDEO-Funeral-of-Hezbollah-s-military-chief-Bilal-Abu-Issa",
+    "title": "VIDEO: Funeral of Hezbollah's military chief Bilal Abu Issa",
+    "published": "2026-12-27T12:37:20+00:00"
   },
   "c6caf96f59b1a3418f4ad4ec0659c288267a78cb1219d2dc2cbbd1eb4be6c94e": {
     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -83,6 +128,11 @@
     "url": "https://thedefensepost.com/2026/12/26/turkeys-akinci-drone-hits-target-in-first-som-b1-cruise-missile-firing/",
     "title": "Turkey\u2019s Akinci Drone Hits Target in First SOM-B1 Cruise Missile Firing",
     "published": "2026-12-27T04:07:02+00:00"
+  },
+  "98a3bbdf26f345dd8c07bafc560266574f9835eeb6b9cc7d1e411cf921a0153e": {
+    "url": "https://tass.com/world/2241565",
+    "title": "Dialogue with Russia needed to achieve peace in Ukraine \u2014 Finland\u2019s President",
+    "published": "2026-12-27T00:06:57+00:00"
   },
   "46d394be81a7e2cab0e7d73ead5b8d21c6c0f8f7df6813098fac967464f9c0f3": {
     "url": "QudsNen/249617",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72719",
     "title": "Yemeni Missiles Threaten Saudi Economic Ambitions Amid Renewed Border Conflict",
     "published": "2026-12-23T22:42:59.036506+00:00"
-  },
-  "b12697cc0553360acd7723a29012ccb9c7c569dfeb73282d38414bdc9fcd584a": {
-    "url": "https://rt-english.com/news/650516-2026-mark-death-of-diplomacy/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "What happens to diplomacy when the world no longer agrees on the rules?",
-    "published": "2026-12-23T21:27:35+00:00"
-  },
-  "e3f2ccf3b73a0118db4ea1607eed1b4b5f5edbb8b083ad6a7c68c6d875382f8a": {
-    "url": "QudsNen/249288",
-    "title": "Israeli Artillery Strikes Target Municipalities in Southern Lebanon",
-    "published": "2026-12-23T17:09:40.065656+00:00"
-  },
-  "12dac03499f32bfbcb72212aa644f270c2f0941249e77d7b52c7b57e1700417d": {
-    "url": "thecradlemedia/72697",
-    "title": "Israeli Airstrike Ignites Tent Camp Near Khan Yunis Resulting in Casualties",
-    "published": "2026-12-23T17:09:19.763353+00:00"
-  },
-  "714b978982371b1c9e5a2be8b9fc3f49dd0a36a6e4be33932f2cc6d26c35f525": {
-    "url": "thecradlemedia/72699",
-    "title": "Israeli Forces Raid Al-Fawwar Refugee Camp and Detain Dozens in Hebron",
-    "published": "2026-12-23T17:08:11.658055+00:00"
-  },
-  "ef515b74d53db55d53856db00646651b5b0b7acfc384abcc94ca6106e8197484": {
-    "url": "thecradlemedia/72709",
-    "title": "Twin Tanker Attacks Reported in Iraqi Territorial Waters Near Basra",
-    "published": "2026-12-23T17:07:51.023183+00:00"
-  },
-  "394c15c6a0de579290f3285778e662cdeee9f6e265cc9bb5c7b0b1618b85a6d4": {
-    "url": "thecradlemedia/72712",
-    "title": "Mourners Gather in Southern Iraq Following Deadly Drone Strike Targeting IRGC and Kataib Hezbollah Figures",
-    "published": "2026-12-23T17:07:48.188842+00:00"
-  },
-  "b4a7496ab0adf1cc052ad789d57f451f579af32208dfd612283d690065eaca04": {
-    "url": "thecradlemedia/72716",
-    "title": "IRGC Vows Retaliation After US Drone Strike in Iraq Kills Four",
-    "published": "2026-12-23T17:07:00.002446+00:00"
-  },
-  "fd386f30534f9e2402609f50d4830ea568102563c807d2c6c4e38c54479e49bc": {
-    "url": "https://tass.com/politics/2240185",
-    "title": "Kiev steps up attacks on buses in Russia following receipt of EU loan \u2014 MFA",
-    "published": "2026-12-23T16:17:43+00:00"
-  },
-  "fc6a06358d0fa5f933d45e0057bb0498444e459162e971d4961b04ef6a5a392f": {
-    "url": "https://thecradle.co/articles-id/41745",
-    "title": "IRGC vows \u2018harsh, decisive response\u2019 to US drone strike on Iraq",
-    "published": "2026-12-23T16:06:28+00:00"
-  },
-  "caebcd85b3e2f452da98471e7bfb9db90cf12bc6a4b78ea9fe8cc1ac8d7df213": {
-    "url": "https://www.tehrantimes.com/news/533421/Hezbollah-supporters-intensify-protests-in-Lebanon",
-    "title": "Hezbollah supporters intensify protests in Lebanon",
-    "published": "2026-12-23T15:32:15+00:00"
   }
 }

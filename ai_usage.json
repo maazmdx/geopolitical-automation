@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7643,
+  "total_calls": 7647,
   "tiers": {
     "groq": 6056,
-    "gemini": 1587
+    "gemini": 1591
   },
   "log": [
-    {
-      "timestamp": "2026-12-20T14:11:52.687430+00:00",
-      "tier": "gemini",
-      "article": "Russia returned 5,158 people over 18 months through exchanges with Ukraine \u2014 envoy"
-    },
-    {
-      "timestamp": "2026-12-20T19:52:15.120887+00:00",
-      "tier": "gemini",
-      "article": "Two killed in vehicle explosion in Malard\u00a0"
-    },
-    {
-      "timestamp": "2026-12-20T19:52:37.007102+00:00",
-      "tier": "gemini",
-      "article": "Explosion near Tehran kills two in suspected assassination"
-    },
-    {
-      "timestamp": "2026-12-20T19:52:54.593008+00:00",
-      "tier": "gemini",
-      "article": "Yemen targets Jeddah gas facility following wave of Saudi strikes"
-    },
     {
       "timestamp": "2026-12-20T19:53:14.516872+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-27T12:52:07.889768+00:00",
       "tier": "gemini",
       "article": "Hezbollah's top military commander killed in Israeli air strike"
+    },
+    {
+      "timestamp": "2026-12-27T18:45:34.964826+00:00",
+      "tier": "gemini",
+      "article": "Iran\u2019s Foreign Ministry Strongly Condemns Israeli Attack on Mount Lebanon, Assassination of Hezbollah Senior Commander - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-27T18:45:56.195378+00:00",
+      "tier": "gemini",
+      "article": "Lebanese Speaker Nabih Berri: Israeli Aggression and Assassinations Require Reordering National Priorities - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-27T18:46:15.994821+00:00",
+      "tier": "gemini",
+      "article": "VIDEO: Funeral of Hezbollah's military chief Bilal Abu Issa"
+    },
+    {
+      "timestamp": "2026-12-27T18:46:36.713918+00:00",
+      "tier": "gemini",
+      "article": "Dialogue with Russia needed to achieve peace in Ukraine \u2014 Finland\u2019s President"
     }
   ]
 }
