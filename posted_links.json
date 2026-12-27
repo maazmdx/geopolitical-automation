@@ -1,4 +1,34 @@
 {
+  "d94afde1352c1c65a99ebc2b02aae18bbebaeb448646cc6b4ce7ab329fc5e134": {
+    "url": "warmonitors/47180",
+    "title": "Trump Raises Security Concerns Over Expanding Cuban Drone and Missile Arsenal",
+    "published": "2026-12-27T23:37:18.326666+00:00"
+  },
+  "9c66d5ce86ce7f4d7c5551bf7445d18c61426c1bbf844ea337cb39b592bf8e40": {
+    "url": "DDGeopolitics/203350",
+    "title": "Ukrainian Missile Strike on Bryansk Region Damages Civilian Infrastructure in Karachev",
+    "published": "2026-12-27T23:35:51.864599+00:00"
+  },
+  "a8741a3326e53950a045d888f9e356f4f49ac8712b7d0f4ed9166467db6a5151": {
+    "url": "Middle_East_Spectator/38823",
+    "title": "Israeli Airstrikes Target Southern Beirut Suburb Amid Regional Escalation",
+    "published": "2026-12-27T23:35:38.049047+00:00"
+  },
+  "b1d40d2bb1b2696849b6f77bc47990b21d9ae3bda4da4882fdae87be1ee623eb": {
+    "url": "thecradlemedia/72880",
+    "title": "Yemeni Forces Launch Four Missile and Drone Strikes Targeting Critical Saudi Infrastructure",
+    "published": "2026-12-27T23:35:33.063768+00:00"
+  },
+  "6300533dd71b67e680ab55028ebc32e240b858522b3b3f379689b1829e911005": {
+    "url": "thecradlemedia/72881",
+    "title": "Classified US Air Force Study Exposes Severe Strategic and Logistical Failures in Iran Conflict",
+    "published": "2026-12-27T23:35:30.989434+00:00"
+  },
+  "d759dd670056341bd721c91b84a03b2a35b5d4c8842363e8c2fcff4930c29530": {
+    "url": "thecradlemedia/72882",
+    "title": "Israeli Airstrike Targets Beirut Southern Suburb of Dahiyeh",
+    "published": "2026-12-27T23:35:29.304592+00:00"
+  },
   "0ed7fe18196cae74e96945289a4792c42058d5294e0853ce4915ae79b64df166": {
     "url": "DDGeopolitics/203330",
     "title": "Power Station Fire Erupts in Jeddah Following Reported Yemeni Missile Strike",
@@ -28,6 +58,16 @@
     "url": "thecradlemedia/72878",
     "title": "Kataib Hezbollah Suspends Operations Amid US Pressure on Iraqi Government",
     "published": "2026-12-27T18:46:42.628331+00:00"
+  },
+  "8819bf5caeeac8926dbe6545eb819cf5a4db064b49d9c3fb773e01f7ce62b290": {
+    "url": "https://english.almanar.com.lb/article/168522/",
+    "title": "Yemen\u2019s Sayyed Al-Houthi, Army Chief Mourn Senior Hezbollah Commander - Al-Manar TV Lebanon",
+    "published": "2026-12-27T18:18:07+00:00"
+  },
+  "875200cbfbbe6cb7da0e51b2191acf8e9507d6173d87676a56162e8c8a4aaede": {
+    "url": "https://tass.com/world/2241707",
+    "title": "Israeli warplanes deliver at least 10 strikes on Lebanon\u2019s eastern regions",
+    "published": "2026-12-27T16:40:55+00:00"
   },
   "1c69442db15b9307a6d3c37081623568cd4ff2a873e9dc0ab283c286b1b6dde3": {
     "url": "https://english.almanar.com.lb/article/168352/",
@@ -89,6 +129,11 @@
     "title": "Three people injured in Ukrainian missile strike on Russia\u2019s Bryansk Region \u2014 governor",
     "published": "2026-12-27T08:20:45+00:00"
   },
+  "0a0e28c59f8984dc93eb23d8486d8c70d5987942c4ba7f8d2eb776776e1a19b0": {
+    "url": "https://en.mehrnews.com/news/250387/Iran-Iraq-targeting-20b-annual-trade-turnover-Chairman",
+    "title": "Iran-Iraq targeting $20b annual trade turnover: Chairman",
+    "published": "2026-12-27T06:08:09+00:00"
+  },
   "f342e271a4e4f0d1d496d36a73eee96945954aa7b5d40ec1f7602d64d3b5d814": {
     "url": "BellumActaNews/179451",
     "title": "Pro-Hezbollah Demonstrators Block Access Roads to Beirut International Airport Amid Government Tensions",
@@ -128,6 +173,11 @@
     "url": "https://thedefensepost.com/2026/12/26/turkeys-akinci-drone-hits-target-in-first-som-b1-cruise-missile-firing/",
     "title": "Turkey\u2019s Akinci Drone Hits Target in First SOM-B1 Cruise Missile Firing",
     "published": "2026-12-27T04:07:02+00:00"
+  },
+  "55a1ec0cc1808126860a61d0911f339d10bdff29c34c56452216203c367d3003": {
+    "url": "https://thecradle.co/articles-id/41783",
+    "title": "Yemeni forces hit Riyadh power plants, disable radar in southern Saudi Arabia",
+    "published": "2026-12-27T03:07:44+00:00"
   },
   "98a3bbdf26f345dd8c07bafc560266574f9835eeb6b9cc7d1e411cf921a0153e": {
     "url": "https://tass.com/world/2241565",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72701",
     "title": "U.S. President and Israeli Prime Minister Discuss Renewed Gaza Offensive Aimed at Dismantling Hamas",
     "published": "2026-12-24T05:24:30.159922+00:00"
-  },
-  "25e6ca394b0ff2272054d2a7779ea624347da42575e47625fa22a6b2d46157d8": {
-    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-    "published": "2026-12-24T04:36:40+00:00"
-  },
-  "4a89661f6b8434db11cec500eebe1c76a599b06078d4e53b0b305279296b9751": {
-    "url": "https://rt-english.com/news/650521-lebanon-protests-hezbollah-intesify/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)",
-    "published": "2026-12-24T01:59:59+00:00"
-  },
-  "82008d149586e272efe7b0cc5078e5090ce90ce726d8ace12d8aef2dacf130db": {
-    "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-    "published": "2026-12-23T23:37:15+00:00"
-  },
-  "6d0bfd7943be139ae666ac39fc37d7f90f095dac050330ffd411e0d636364a50": {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-    "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-    "published": "2026-12-23T23:23:27+00:00"
-  },
-  "49773bade1b131078bcc3cf971858fb0e702149f63337ebef9fc95c6552b3108": {
-    "url": "BellumActaNews/179427",
-    "title": "Industrial Facility Explosion and Fire Reported in Yuncheng, Shanxi Province",
-    "published": "2026-12-23T22:48:01.320605+00:00"
-  },
-  "b1c08489218912071b017728009e4f8fd11f9df116b204338f354e36720b9156": {
-    "url": "DDGeopolitics/203000",
-    "title": "Sahel Alliance Leaders Conclude Third Summit in Ouagadougou Amid Warnings to Western Powers",
-    "published": "2026-12-23T22:46:11.806974+00:00"
-  },
-  "a7f023a9b3534c4903bf23e18fd24c31866f640fc17866e6a5c726b9780e18d3": {
-    "url": "DDGeopolitics/203001",
-    "title": "Sahel Alliance Leaders Convene in Ouagadougou as Burkina Faso Warns Western Powers",
-    "published": "2026-12-23T22:44:25.148364+00:00"
-  },
-  "d2ba5dd537d7979af77fdd28eb757b268d84ebf281f72e2534d985a781831b2c": {
-    "url": "QudsNen/249306",
-    "title": "Israeli Artillery Strikes Target Jabalia Refugee Camp in Northern Gaza",
-    "published": "2026-12-23T22:43:30.209025+00:00"
-  },
-  "2634da5a91c9b9e68a629d78beca819c2b9bcb104300fcb96de532765d0890c8": {
-    "url": "thecradlemedia/72706",
-    "title": "Israeli Airstrikes Target Eastern Lebanon Amid Escalating Regional Threats",
-    "published": "2026-12-23T22:43:01.946222+00:00"
-  },
-  "a8318be09e5281859532f0e89579ef2269e2313ea4b566850774e869a18e1815": {
-    "url": "thecradlemedia/72719",
-    "title": "Yemeni Missiles Threaten Saudi Economic Ambitions Amid Renewed Border Conflict",
-    "published": "2026-12-23T22:42:59.036506+00:00"
   }
 }

@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7647,
+  "total_calls": 7651,
   "tiers": {
     "groq": 6056,
-    "gemini": 1591
+    "gemini": 1595
   },
   "log": [
-    {
-      "timestamp": "2026-12-20T19:53:14.516872+00:00",
-      "tier": "gemini",
-      "article": "Saudi Arabia intercepts three vessels carrying contraband for Houthis"
-    },
-    {
-      "timestamp": "2026-12-20T23:11:07.836503+00:00",
-      "tier": "gemini",
-      "article": "EXTRA Missile: Elbit's Long-Range Artillery Rocket Explained"
-    },
-    {
-      "timestamp": "2026-12-20T23:11:27.090541+00:00",
-      "tier": "gemini",
-      "article": "NORAD Modernization: Canada's Arctic Defense Overhaul Explained"
-    },
-    {
-      "timestamp": "2026-12-20T23:11:45.680104+00:00",
-      "tier": "gemini",
-      "article": "Over 130 ambulances attacked by Ukrainian troops in 2026 \u2014 Russian diplomat"
-    },
     {
       "timestamp": "2026-12-20T23:12:19.810154+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-27T18:46:36.713918+00:00",
       "tier": "gemini",
       "article": "Dialogue with Russia needed to achieve peace in Ukraine \u2014 Finland\u2019s President"
+    },
+    {
+      "timestamp": "2026-12-27T23:33:56.854638+00:00",
+      "tier": "gemini",
+      "article": "Yemen\u2019s Sayyed Al-Houthi, Army Chief Mourn Senior Hezbollah Commander - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2026-12-27T23:34:18.176061+00:00",
+      "tier": "gemini",
+      "article": "Israeli warplanes deliver at least 10 strikes on Lebanon\u2019s eastern regions"
+    },
+    {
+      "timestamp": "2026-12-27T23:34:37.770199+00:00",
+      "tier": "gemini",
+      "article": "Yemeni forces hit Riyadh power plants, disable radar in southern Saudi Arabia"
+    },
+    {
+      "timestamp": "2026-12-27T23:35:05.125535+00:00",
+      "tier": "gemini",
+      "article": "Iran-Iraq targeting $20b annual trade turnover: Chairman"
     }
   ]
 }
