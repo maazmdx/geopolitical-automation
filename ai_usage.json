@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7655,
+  "total_calls": 7659,
   "tiers": {
     "groq": 6056,
-    "gemini": 1599
+    "gemini": 1603
   },
   "log": [
-    {
-      "timestamp": "2026-12-21T04:41:57.336431+00:00",
-      "tier": "gemini",
-      "article": "Three weeks of Lebanese protests; Hezbollah chief set to speak Sunday"
-    },
-    {
-      "timestamp": "2026-12-21T14:35:43.598216+00:00",
-      "tier": "gemini",
-      "article": "Zelensky Says Another German IRIS-T Air Defense System Has Arrived"
-    },
-    {
-      "timestamp": "2026-12-21T14:36:04.500105+00:00",
-      "tier": "gemini",
-      "article": "Iranian \u2018expert\u2019 killed in a \u2018targeted assassination\u2019: What do we know?"
-    },
-    {
-      "timestamp": "2026-12-21T14:36:21.304150+00:00",
-      "tier": "gemini",
-      "article": "Resistance supporters flood Lebanese capital in largest protest since start of demonstrations"
-    },
     {
       "timestamp": "2026-12-21T22:53:24.241327+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-28T05:21:41.636012+00:00",
       "tier": "gemini",
       "article": "Iran Army reports more tanker blasts in Strait of Hormuz"
+    },
+    {
+      "timestamp": "2026-12-28T15:52:31.534370+00:00",
+      "tier": "gemini",
+      "article": "Trump says US launched strike against Cuba"
+    },
+    {
+      "timestamp": "2026-12-28T15:52:50.905161+00:00",
+      "tier": "gemini",
+      "article": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles"
+    },
+    {
+      "timestamp": "2026-12-28T15:53:10.672455+00:00",
+      "tier": "gemini",
+      "article": "US attacks Cuba \u2013 Trump"
+    },
+    {
+      "timestamp": "2026-12-28T15:53:31.815927+00:00",
+      "tier": "gemini",
+      "article": "After Lebanon\u2019s latest protests, nothing will ever be the same"
     }
   ]
 }
