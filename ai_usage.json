@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7651,
+  "total_calls": 7655,
   "tiers": {
     "groq": 6056,
-    "gemini": 1595
+    "gemini": 1599
   },
   "log": [
-    {
-      "timestamp": "2026-12-20T23:12:19.810154+00:00",
-      "tier": "gemini",
-      "article": "Netanyahu vows to topple Israeli government as Tel Aviv protests turn violent (VIDEOS)"
-    },
-    {
-      "timestamp": "2026-12-21T04:40:59.611978+00:00",
-      "tier": "gemini",
-      "article": "Russian forces use Geran drone to hit three vessels with cargoes for Ukrainian army"
-    },
-    {
-      "timestamp": "2026-12-21T04:41:18.030546+00:00",
-      "tier": "gemini",
-      "article": "Russian forces strike Dnepr Hydroelectric Power Plant's trestle bridge"
-    },
-    {
-      "timestamp": "2026-12-21T04:41:39.507148+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian troops attack Crimean Bridge, launch over 200 drones and missiles"
-    },
     {
       "timestamp": "2026-12-21T04:41:57.336431+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-27T23:35:05.125535+00:00",
       "tier": "gemini",
       "article": "Iran-Iraq targeting $20b annual trade turnover: Chairman"
+    },
+    {
+      "timestamp": "2026-12-28T05:20:41.712188+00:00",
+      "tier": "gemini",
+      "article": "Deadly riots rock Bangladesh ahead of Sheikh Hasina\u2019s anticipated return"
+    },
+    {
+      "timestamp": "2026-12-28T05:21:00.904913+00:00",
+      "tier": "gemini",
+      "article": "Ukrainian forces attack Energodar\u2019s heating system overnight \u2014 Zaporozhye NPP"
+    },
+    {
+      "timestamp": "2026-12-28T05:21:23.109640+00:00",
+      "tier": "gemini",
+      "article": "Houthis deliver strikes on facilities in Riyadh, Jeddah, Jizan"
+    },
+    {
+      "timestamp": "2026-12-28T05:21:41.636012+00:00",
+      "tier": "gemini",
+      "article": "Iran Army reports more tanker blasts in Strait of Hormuz"
     }
   ]
 }
