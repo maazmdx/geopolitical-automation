@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7663,
+  "total_calls": 7666,
   "tiers": {
     "groq": 6056,
-    "gemini": 1607
+    "gemini": 1610
   },
   "log": [
-    {
-      "timestamp": "2026-12-22T05:58:03.639733+00:00",
-      "tier": "gemini",
-      "article": "Iraq condemns drone strike amid suspicion of assassination"
-    },
-    {
-      "timestamp": "2026-12-22T05:58:23.150509+00:00",
-      "tier": "gemini",
-      "article": "Kuwait\u2019s air defenses thwart missile, drone attacks \u2014 General Staff"
-    },
-    {
-      "timestamp": "2026-12-22T05:58:42.600008+00:00",
-      "tier": "gemini",
-      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
-    },
     {
       "timestamp": "2026-12-22T05:59:01.749137+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-29T00:32:26.278187+00:00",
       "tier": "gemini",
       "article": "Press conference held ahead of seventh anniversary of General Soleimani\u2019s martyrdom"
+    },
+    {
+      "timestamp": "2026-12-29T09:17:50.496879+00:00",
+      "tier": "gemini",
+      "article": "US strikes four warehouses in Cuba, destroys two \u2014 newspaper"
+    },
+    {
+      "timestamp": "2026-12-29T09:18:10.018570+00:00",
+      "tier": "gemini",
+      "article": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says"
+    },
+    {
+      "timestamp": "2026-12-29T09:18:46.469636+00:00",
+      "tier": "gemini",
+      "article": "US nightmare of Cuba\u2019s refusal to surrender"
     }
   ]
 }
