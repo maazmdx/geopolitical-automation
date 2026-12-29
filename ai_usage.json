@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7670,
+  "total_calls": 7674,
   "tiers": {
     "groq": 6056,
-    "gemini": 1614
+    "gemini": 1618
   },
   "log": [
-    {
-      "timestamp": "2026-12-22T13:49:00.157755+00:00",
-      "tier": "gemini",
-      "article": "Eisenkot, Sisi seek closer ties amid push to disarm Hamas, advance Trump Gaza plan"
-    },
-    {
-      "timestamp": "2026-12-22T20:16:48.367552+00:00",
-      "tier": "gemini",
-      "article": "Houthis and Yemen government trade blame after strike kills 17"
-    },
-    {
-      "timestamp": "2026-12-22T20:17:10.547783+00:00",
-      "tier": "gemini",
-      "article": "Israeli Strikes Kill Six in Gaza Ahead of Eisenkot-Trump Talks"
-    },
-    {
-      "timestamp": "2026-12-22T20:17:33.136983+00:00",
-      "tier": "gemini",
-      "article": "Israeli attacks kill five Palestinians across Gaza"
-    },
     {
       "timestamp": "2026-12-22T20:17:50.738936+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-29T17:52:55.810073+00:00",
       "tier": "gemini",
       "article": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+    },
+    {
+      "timestamp": "2026-12-29T23:15:04.431348+00:00",
+      "tier": "gemini",
+      "article": "Why has Trump attacked Cuba now?"
+    },
+    {
+      "timestamp": "2026-12-29T23:15:21.589732+00:00",
+      "tier": "gemini",
+      "article": "Two killed, 12 wounded in Ukrainian attack on bus in Zaporozhye Region"
+    },
+    {
+      "timestamp": "2026-12-29T23:15:40.728823+00:00",
+      "tier": "gemini",
+      "article": "US will not tolerate Cuba having offensive military capabilities \u2014 envoy to UN"
+    },
+    {
+      "timestamp": "2026-12-29T23:15:59.341114+00:00",
+      "tier": "gemini",
+      "article": "3 violating oil tankers explode in north Khasab, west Hormuz"
     }
   ]
 }
