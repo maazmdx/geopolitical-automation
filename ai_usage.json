@@ -2,27 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7678,
+  "total_calls": 7681,
   "tiers": {
     "groq": 6056,
-    "gemini": 1622
+    "gemini": 1625
   },
   "log": [
-    {
-      "timestamp": "2026-12-23T08:40:57.832361+00:00",
-      "tier": "gemini",
-      "article": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?"
-    },
-    {
-      "timestamp": "2026-12-23T08:41:14.770409+00:00",
-      "tier": "gemini",
-      "article": "US approves missile warning equipment sale to Saudi Arabia amid surging Houthi attacks"
-    },
-    {
-      "timestamp": "2026-12-23T08:41:35.224720+00:00",
-      "tier": "gemini",
-      "article": "Ukrainian attacks kill three, wound seven Alyoshki district residents this week \u2014 envoy"
-    },
     {
       "timestamp": "2026-12-23T08:41:55.252133+00:00",
       "tier": "gemini",
@@ -507,6 +492,21 @@
       "timestamp": "2026-12-30T05:32:18.437752+00:00",
       "tier": "gemini",
       "article": "Three oil tankers explode west of Strait of Hormuz, north of Khasab"
+    },
+    {
+      "timestamp": "2026-12-30T13:52:25.846533+00:00",
+      "tier": "gemini",
+      "article": "Saudi Arabia launches 1,054 strikes on Yemen in one week"
+    },
+    {
+      "timestamp": "2026-12-30T13:52:57.189716+00:00",
+      "tier": "gemini",
+      "article": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations"
+    },
+    {
+      "timestamp": "2026-12-30T13:53:22.751347+00:00",
+      "tier": "gemini",
+      "article": "Bangladesh turns to China for fighter jets to modernize its Air Force"
     }
   ]
 }
