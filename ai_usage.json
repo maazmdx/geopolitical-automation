@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7674,
+  "total_calls": 7678,
   "tiers": {
     "groq": 6056,
-    "gemini": 1618
+    "gemini": 1622
   },
   "log": [
-    {
-      "timestamp": "2026-12-22T20:17:50.738936+00:00",
-      "tier": "gemini",
-      "article": "Rosatom head accuses Kiev of \u2018nuclear terrorism\u2019 over attacks on Europe\u2019s biggest nuclear power plant"
-    },
-    {
-      "timestamp": "2026-12-23T02:00:33.638296+00:00",
-      "tier": "gemini",
-      "article": "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
-    },
-    {
-      "timestamp": "2026-12-23T02:00:52.721108+00:00",
-      "tier": "gemini",
-      "article": "Democrats Call Pete Hegseth to Testify before Congress over Handling of Iran War - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-23T02:01:12.382696+00:00",
-      "tier": "gemini",
-      "article": "2 more violating tankers catch fire in Hormuz after mines hit"
-    },
     {
       "timestamp": "2026-12-23T08:40:57.832361+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-29T23:15:59.341114+00:00",
       "tier": "gemini",
       "article": "3 violating oil tankers explode in north Khasab, west Hormuz"
+    },
+    {
+      "timestamp": "2026-12-30T05:31:08.406151+00:00",
+      "tier": "gemini",
+      "article": "Iran warns UN of 'dangerous' unchecked use of military force by US"
+    },
+    {
+      "timestamp": "2026-12-30T05:31:32.117301+00:00",
+      "tier": "gemini",
+      "article": "Cuba strike most unpopular US intervention in history \u2013 poll"
+    },
+    {
+      "timestamp": "2026-12-30T05:31:55.700257+00:00",
+      "tier": "gemini",
+      "article": "Italy urges US to stop strikes on Cuba"
+    },
+    {
+      "timestamp": "2026-12-30T05:32:18.437752+00:00",
+      "tier": "gemini",
+      "article": "Three oil tankers explode west of Strait of Hormuz, north of Khasab"
     }
   ]
 }
