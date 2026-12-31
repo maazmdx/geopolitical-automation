@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7689,
+  "total_calls": 7693,
   "tiers": {
     "groq": 6056,
-    "gemini": 1633
+    "gemini": 1637
   },
   "log": [
-    {
-      "timestamp": "2026-12-23T22:42:42.450273+00:00",
-      "tier": "gemini",
-      "article": "Donald Trump meets with Eisenkot in Florida"
-    },
-    {
-      "timestamp": "2026-12-24T05:23:34.011022+00:00",
-      "tier": "gemini",
-      "article": "Saudi forces down missile, drones as Houthis claim hits on energy sites"
-    },
-    {
-      "timestamp": "2026-12-24T05:23:51.176853+00:00",
-      "tier": "gemini",
-      "article": "Myanmar to pause offensives over Christmas as air strikes continue"
-    },
-    {
-      "timestamp": "2026-12-24T05:24:07.960783+00:00",
-      "tier": "gemini",
-      "article": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire"
-    },
     {
       "timestamp": "2026-12-24T05:24:24.503221+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2026-12-31T02:18:44.838306+00:00",
       "tier": "gemini",
       "article": "Taiwanese F-16s damaged in ground collision in Arizona"
+    },
+    {
+      "timestamp": "2026-12-31T12:00:21.667320+00:00",
+      "tier": "gemini",
+      "article": "Havana residents recount horror of US strikes"
+    },
+    {
+      "timestamp": "2026-12-31T12:00:39.746862+00:00",
+      "tier": "gemini",
+      "article": "Saudi air defenses shoot down missile launched from Yemen"
+    },
+    {
+      "timestamp": "2026-12-31T12:00:58.723884+00:00",
+      "tier": "gemini",
+      "article": "Trump Meets Top Aides on Whether to Resume Major Iran Strikes: Report"
+    },
+    {
+      "timestamp": "2026-12-31T12:01:17.030785+00:00",
+      "tier": "gemini",
+      "article": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges"
     }
   ]
 }
