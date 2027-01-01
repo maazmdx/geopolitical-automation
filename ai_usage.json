@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7708,
+  "total_calls": 7712,
   "tiers": {
     "groq": 6056,
-    "gemini": 1652
+    "gemini": 1656
   },
   "log": [
-    {
-      "timestamp": "2026-12-25T05:44:34.686103+00:00",
-      "tier": "gemini",
-      "article": "Denmark Buys Two US Combatant Craft Medium Boats for $38.9M"
-    },
-    {
-      "timestamp": "2026-12-25T05:44:51.528131+00:00",
-      "tier": "gemini",
-      "article": "Ukraine Expects Two Polish MiG-29 Jets Early Next Year, Envoy Says"
-    },
-    {
-      "timestamp": "2026-12-25T13:18:47.028135+00:00",
-      "tier": "gemini",
-      "article": "One person, killed, 10 injured in Saudi Arabian strike on port in Yemen"
-    },
-    {
-      "timestamp": "2026-12-25T13:19:08.848439+00:00",
-      "tier": "gemini",
-      "article": "Ukraine Says Homegrown FP-7 Ballistic Missile Hit Russian Target"
-    },
     {
       "timestamp": "2026-12-25T13:19:25.973464+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2027-01-01T18:02:31.657345+00:00",
       "tier": "gemini",
       "article": "US distributes $475 million in confiscated Iranian cryptocurrency to American troops and families"
+    },
+    {
+      "timestamp": "2027-01-01T23:29:20.446450+00:00",
+      "tier": "gemini",
+      "article": "General Saree Reports More Saudi Attacks on Yemen - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2027-01-01T23:29:40.022333+00:00",
+      "tier": "gemini",
+      "article": "US, Israel Resume Major Strikes on Iran in Joint Operation \u2018True Alliance\u2019"
+    },
+    {
+      "timestamp": "2027-01-01T23:29:57.408244+00:00",
+      "tier": "gemini",
+      "article": "Head of Institute for Latin American Studies sees three key scenarios for Cuba"
+    },
+    {
+      "timestamp": "2027-01-01T23:30:16.595067+00:00",
+      "tier": "gemini",
+      "article": "Trump orders crackdown on Cuba supporters under Cold War-era law"
     }
   ]
 }
