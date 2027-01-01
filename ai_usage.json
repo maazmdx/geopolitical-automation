@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7700,
+  "total_calls": 7704,
   "tiers": {
     "groq": 6056,
-    "gemini": 1644
+    "gemini": 1648
   },
   "log": [
-    {
-      "timestamp": "2026-12-24T19:52:23.651954+00:00",
-      "tier": "gemini",
-      "article": "No casualties, critical consequences in Energodar following Ukrainian Dec 23 attack"
-    },
-    {
-      "timestamp": "2026-12-24T19:52:44.997448+00:00",
-      "tier": "gemini",
-      "article": "What happens to diplomacy when the world no longer agrees on the rules?"
-    },
-    {
-      "timestamp": "2026-12-24T23:59:10.163381+00:00",
-      "tier": "gemini",
-      "article": "At least three people killed in airstrike on central Iraq \u2014 news outlet"
-    },
-    {
-      "timestamp": "2026-12-24T23:59:28.931778+00:00",
-      "tier": "gemini",
-      "article": "Yemen\u2019s Houthis claim strikes on energy sites across Saudi Arabia"
-    },
     {
       "timestamp": "2026-12-24T23:59:46.868838+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2027-01-01T01:33:55.199801+00:00",
       "tier": "gemini",
       "article": "Xi Jinping expresses readiness to maintain close contact with Putin in 2027"
+    },
+    {
+      "timestamp": "2027-01-01T09:45:21.222947+00:00",
+      "tier": "gemini",
+      "article": "Pakistan Says Drone-Backed Militant Assault Left 18 Soldiers Dead in Balochistan"
+    },
+    {
+      "timestamp": "2027-01-01T09:45:38.419475+00:00",
+      "tier": "gemini",
+      "article": "Kim Jong Un urges Cuba to \u2018safeguard its sovereignty\u2019 following US strikes"
+    },
+    {
+      "timestamp": "2027-01-01T09:45:55.993547+00:00",
+      "tier": "gemini",
+      "article": "In photos: Foreign minister pays tribute to Minab martyrs"
+    },
+    {
+      "timestamp": "2027-01-01T09:46:15.390904+00:00",
+      "tier": "gemini",
+      "article": "Russia, Ukraine completed prisoner swap"
     }
   ]
 }
