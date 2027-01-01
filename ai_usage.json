@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7704,
+  "total_calls": 7708,
   "tiers": {
     "groq": 6056,
-    "gemini": 1648
+    "gemini": 1652
   },
   "log": [
-    {
-      "timestamp": "2026-12-24T23:59:46.868838+00:00",
-      "tier": "gemini",
-      "article": "Araghchi: No justification can exempt those responsible for Minab crime from accountability"
-    },
-    {
-      "timestamp": "2026-12-25T00:00:05.346771+00:00",
-      "tier": "gemini",
-      "article": "Hezbollah demands expulsion of US envoy amid Lebanon unrest (VIDEO)"
-    },
-    {
-      "timestamp": "2026-12-25T05:43:47.768790+00:00",
-      "tier": "gemini",
-      "article": "S-400 components ready for being supplied to Indonesia from Turkey \u2014 portal"
-    },
-    {
-      "timestamp": "2026-12-25T05:44:14.438778+00:00",
-      "tier": "gemini",
-      "article": "Iran destroys US GARC USV in Strait of Hormuz"
-    },
     {
       "timestamp": "2026-12-25T05:44:34.686103+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2027-01-01T09:46:15.390904+00:00",
       "tier": "gemini",
       "article": "Russia, Ukraine completed prisoner swap"
+    },
+    {
+      "timestamp": "2027-01-01T18:01:35.681394+00:00",
+      "tier": "gemini",
+      "article": "Israel greets 2027 with fresh bloodshed in Gaza, killing 18 including two children"
+    },
+    {
+      "timestamp": "2027-01-01T18:01:56.335437+00:00",
+      "tier": "gemini",
+      "article": "How Israeli Intelligence Fed Trump\u2019s Pretext for the US Airstrike on Cuba: Yedioth Ahronoth - Al-Manar TV Lebanon"
+    },
+    {
+      "timestamp": "2027-01-01T18:02:14.854867+00:00",
+      "tier": "gemini",
+      "article": "US Says Ukraine Truce Holding as Kyiv, Moscow Report Thousands of Violations"
+    },
+    {
+      "timestamp": "2027-01-01T18:02:31.657345+00:00",
+      "tier": "gemini",
+      "article": "US distributes $475 million in confiscated Iranian cryptocurrency to American troops and families"
     }
   ]
 }
