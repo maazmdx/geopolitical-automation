@@ -2,22 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7716,
+  "total_calls": 7718,
   "tiers": {
     "groq": 6056,
-    "gemini": 1660
+    "gemini": 1662
   },
   "log": [
-    {
-      "timestamp": "2026-12-25T19:49:37.807455+00:00",
-      "tier": "gemini",
-      "article": "Powerful storm disrupts Christmas travel across US (VIDEOS)"
-    },
-    {
-      "timestamp": "2026-12-25T23:46:59.926759+00:00",
-      "tier": "gemini",
-      "article": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz"
-    },
     {
       "timestamp": "2026-12-25T23:47:19.275285+00:00",
       "tier": "gemini",
@@ -507,6 +497,16 @@
       "timestamp": "2027-01-02T05:31:37.913046+00:00",
       "tier": "gemini",
       "article": "Top diplomats from five countries to visit Iran for talks \u2014 journalist"
+    },
+    {
+      "timestamp": "2027-01-02T13:24:48.136306+00:00",
+      "tier": "gemini",
+      "article": "Israeli army attacks air defense systems, missile launchers in Iran"
+    },
+    {
+      "timestamp": "2027-01-02T13:25:14.129633+00:00",
+      "tier": "gemini",
+      "article": "US, Israel renew war on Iran with attempted assassination of supreme leader"
     }
   ]
 }
