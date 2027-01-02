@@ -1,4 +1,44 @@
 {
+  "f5ba90ab79aa8b1f7384b92c5c34089b9d35f9b1a8b11f07a02d113db5a54e29": {
+    "url": "QudsNen/250225",
+    "title": "Retaliatory Iranian Missile Strike Hits Tel Aviv",
+    "published": "2027-01-02T05:35:40.626293+00:00"
+  },
+  "80a744e3e5b920c4dd45c8f235af3f4d3a8c20c342f33ff8050aeae535041d72": {
+    "url": "QudsNen/250228",
+    "title": "Air Defense Interceptions Reported Over Nablus Amid Iranian Missile Barrage",
+    "published": "2027-01-02T05:35:20.361178+00:00"
+  },
+  "a2723649c8710c107243827f2221df01787c3ded0f23785398873fcd20a9fed0": {
+    "url": "QudsNen/250235",
+    "title": "Israeli Forces Detain West Bank Mother in Apparent Pressure Tactic to Force Husband's Surrender",
+    "published": "2027-01-02T05:33:25.696511+00:00"
+  },
+  "9f7fa96178a6968b545e5e795245e04961dc2a31ddcceaf07e716ee19c965647": {
+    "url": "thecradlemedia/73105",
+    "title": "Explosions Reported in Amman Amid Regional Air Defense Alerts Across Jordan, Saudi Arabia, and UAE",
+    "published": "2027-01-02T05:32:22.309673+00:00"
+  },
+  "ccf52fa2e8eb31fedf3b6313b91d1b5b17ac56953090d2614969c641c1635c71": {
+    "url": "thecradlemedia/73107",
+    "title": "Unverified Reports Claim Strikes Target Residences of Senior Iranian Officials and Mashhad Bunker",
+    "published": "2027-01-02T05:31:51.175810+00:00"
+  },
+  "9b8666c74e923cf22223702aef3d87a51f0457affff04f4e7fe7dd0230c96820": {
+    "url": "thecradlemedia/73111",
+    "title": "Iran Launches Fresh Missile Salvo Toward Israel Amid Escalating Regional Tensions",
+    "published": "2027-01-02T05:31:43.601518+00:00"
+  },
+  "df9995dcf9b7c3d0485977797c65ddba27da44ec88725f8be4f51ec9664b3f07": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+    "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "published": "2027-01-02T01:29:08+00:00"
+  },
+  "95b2500332fba656b0a5347830122865bbfcaaca719d8f2f552121b650f84ad5": {
+    "url": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/",
+    "title": "Iran Launches Missiles at Israel After US, Israeli Strikes, IDF Says",
+    "published": "2027-01-02T00:15:02+00:00"
+  },
   "fb57ee98e2fc87229c2dbf4f2c7a53b40cd2f08d118faa1fada8074c72c3d9c5": {
     "url": "QudsNen/250213",
     "title": "Airstrikes Target Northeastern Iranian City of Mashhad Amid Renewed Regional Escalation",
@@ -33,6 +73,11 @@
     "url": "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/",
     "title": "US, Israel Resume Major Strikes on Iran in Joint Operation \u2018True Alliance\u2019",
     "published": "2027-01-01T23:27:02+00:00"
+  },
+  "19337846d08f39cbbaf1ad9c511f61d66d63f3458b3825cd40f17b9472d6d22b": {
+    "url": "https://rt-english.com/news/650895-iran-mashhad-multiple-explosions/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "title": "Iran retaliates against massive US-Israeli attack (LIVE UPDATES, VIDEOS)",
+    "published": "2027-01-01T22:38:11+00:00"
   },
   "7b9c032d654cbc2dd4cc4cbbdfbcde080fd3e35e06ef85591ef00cf0bf399c5e": {
     "url": "https://tass.com/society/2244149",
@@ -118,6 +163,11 @@
     "url": "thecradlemedia/73054",
     "title": "Unidentified Projectile Strikes Tanker off Omani Coast Near Sohar",
     "published": "2027-01-01T09:46:21.102138+00:00"
+  },
+  "fcda8ee5b20c5030361e277705ab0de3178630d7832267406157842207f5c849": {
+    "url": "https://tass.com/world/2244027",
+    "title": "Top diplomats from five countries to visit Iran for talks \u2014 journalist",
+    "published": "2027-01-01T08:43:33+00:00"
   },
   "79789e9de73ed7ba79d6bd51112918d23e00536b80074c3f99800ce71e1053d7": {
     "url": "https://thedefensepost.com/2026/12/31/pakistan-says-drone-backed-militant-assault-left-18-soldiers-dead-in-balochistan/",
@@ -698,55 +748,5 @@
     "url": "thecradlemedia/72897",
     "title": "Iran Rejects U.S. Peace Proposal, Demands End to Sanctions and Naval Blockade",
     "published": "2026-12-28T15:53:39.967078+00:00"
-  },
-  "90c8327882e5ab59db6cab4669ec6057b25ec203be5e452b8919114f1598389b": {
-    "url": "https://rt-english.com/news/650670-cubans-challenge-us-claims/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "Cubans reject claims of missile and drone stockpiles",
-    "published": "2026-12-28T15:28:37+00:00"
-  },
-  "5df4765f0bff0a96cb19eb3b479a0c587d84ae7ae19900a0ffcfd0f959638265": {
-    "url": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/",
-    "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
-    "published": "2026-12-28T15:03:08+00:00"
-  },
-  "798a24539400d9ba2bc49076b1b799e51036af97c2d26548d107c38dff259dcb": {
-    "url": "https://en.mehrnews.com/news/250422/US-nightmare-of-Cuba-s-refusal-to-surrender",
-    "title": "US nightmare of Cuba\u2019s refusal to surrender",
-    "published": "2026-12-28T09:30:15+00:00"
-  },
-  "8697a1f79b3bef6e27c6a0dc53dd41555b2b363ba2f9f4d300fbee0bf0e21396": {
-    "url": "https://en.mehrnews.com/news/250420/Trump-says-US-launched-strike-against-Cuba",
-    "title": "Trump says US launched strike against Cuba",
-    "published": "2026-12-28T08:06:22+00:00"
-  },
-  "ff054208eb35dc28ae471cc00340c308435a1aba5bacd44497d2b3c8a2b65ea7": {
-    "url": "https://rt-english.com/news/650643-us-attacks-cuba-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "title": "US attacks Cuba \u2013 Trump",
-    "published": "2026-12-28T07:39:03+00:00"
-  },
-  "7e3820b8dab52c2422ca9eb6090558b74b3ddb1029ce41b62f9d2742f4e3696a": {
-    "url": "QudsNen/249708",
-    "title": "Former IDF Spokesman Daniel Hagari Appointed Israel National Director of Public Diplomacy",
-    "published": "2026-12-28T05:23:12.295045+00:00"
-  },
-  "f57ecc2cbd7a04d80127abe62423981d479d63987f4f1c989249f4b3113af91e": {
-    "url": "QudsNen/249712",
-    "title": "Anti-War Demonstration Held in Kobe Denouncing Israeli Operations in Gaza",
-    "published": "2026-12-28T05:23:10.102391+00:00"
-  },
-  "d2d639dac2bb35d11bf2a355d193f26d05c1593997d270604197594bcc7dfa2b": {
-    "url": "Middle_East_Spectator/38831",
-    "title": "Multiple Airstrikes Hit Southern Suburbs of Beirut Amid Escalating Cross-Border Tensions",
-    "published": "2026-12-28T05:23:06.299919+00:00"
-  },
-  "3444256638392cf94d21b55a2c17eee405ae85e0fda84328831cb50e62ae4e3f": {
-    "url": "Middle_East_Spectator/38832",
-    "title": "Hezbollah Leadership Targeted in Suspected Israeli Bunker-Buster Strike",
-    "published": "2026-12-28T05:22:52.740131+00:00"
-  },
-  "833df6c52f779e03198e78cc1b3d24639b6d6c788c293afb8d9323c204c4a499": {
-    "url": "Middle_East_Spectator/38834",
-    "title": "Visuals capture second Israeli airstrike striking Beirut amid escalating regional tensions",
-    "published": "2026-12-28T05:22:30.246867+00:00"
   }
 }

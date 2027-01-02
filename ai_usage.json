@@ -2,32 +2,12 @@
   "date": "2026-03-02",
   "gemini_calls": 0,
   "hf_calls": 0,
-  "total_calls": 7712,
+  "total_calls": 7716,
   "tiers": {
     "groq": 6056,
-    "gemini": 1656
+    "gemini": 1660
   },
   "log": [
-    {
-      "timestamp": "2026-12-25T13:19:25.973464+00:00",
-      "tier": "gemini",
-      "article": "Israeli Warplanes Strike Mayfadoun, Wadi Zibqin as Artillery, Gunfire Hit Southern Lebanon - Al-Manar TV Lebanon"
-    },
-    {
-      "timestamp": "2026-12-25T13:19:46.290373+00:00",
-      "tier": "gemini",
-      "article": "Pentagon struggling to build nuclear submarines \u2013 watchdog"
-    },
-    {
-      "timestamp": "2026-12-25T19:48:58.973486+00:00",
-      "tier": "gemini",
-      "article": "Ukraine \u2018deliberately violated\u2019 Starlink rules \u2013 Musk"
-    },
-    {
-      "timestamp": "2026-12-25T19:49:18.047006+00:00",
-      "tier": "gemini",
-      "article": "IRGC warns it would target enemy AI data centers\u00a0"
-    },
     {
       "timestamp": "2026-12-25T19:49:37.807455+00:00",
       "tier": "gemini",
@@ -507,6 +487,26 @@
       "timestamp": "2027-01-01T23:30:16.595067+00:00",
       "tier": "gemini",
       "article": "Trump orders crackdown on Cuba supporters under Cold War-era law"
+    },
+    {
+      "timestamp": "2027-01-02T05:30:45.780117+00:00",
+      "tier": "gemini",
+      "article": "Iran Launches Missiles at Israel After US, Israeli Strikes, IDF Says"
+    },
+    {
+      "timestamp": "2027-01-02T05:31:02.477531+00:00",
+      "tier": "gemini",
+      "article": "Iran retaliates against massive US-Israeli attack (LIVE UPDATES, VIDEOS)"
+    },
+    {
+      "timestamp": "2027-01-02T05:31:21.563876+00:00",
+      "tier": "gemini",
+      "article": "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
+    },
+    {
+      "timestamp": "2027-01-02T05:31:37.913046+00:00",
+      "tier": "gemini",
+      "article": "Top diplomats from five countries to visit Iran for talks \u2014 journalist"
     }
   ]
 }
